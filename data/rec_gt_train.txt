@@ -1,0 +1,770 @@
+img_000000.png	山涧 sn33 kn42 两山间的小水诚
+img_000001.png	地方 ti31 fn33
+img_000002.png	壕沟 xɑu13 kəu33
+img_000003.png	平档 pin13 tn45 平地
+img_000004.png	水 ɕyei42
+img_000005.png	山里 sn33 li0 山区
+img_000006.png	井 tɕin42
+img_000007.png	荒地 fn33 ti31
+img_000008.png	井水 tɕin42 ɕyei42
+img_000009.png	田垄 ti13 lən13 有大片田地的地方
+img_000010.png	泉水 tɕi13 ɕyei42
+img_000011.png	沁水 tɕʰin45 ɕyei42 石糖中海出的
+img_000012.png	塘 tn13 池塘
+img_000013.png	塘坳 tn13 kʰ45 池塘岸
+img_000014.png	溪水 ɕi33 ɕyei42
+img_000015.png	泥巴 ȵi13 pᴀ0 泥
+img_000016.png	清水 tɕʰin33 ɕyei42
+img_000017.png	泻泥巴 ɕiᴀ45 ȵi13 pᴀ0 烂泥
+img_000018.png	浑水 ɸən33/ɸən13 ɕyei42
+img_000019.png	烂泥巴 ln31 ȵi13 pᴀ0
+img_000020.png	江河 tɕin33 xo13 宽如湘资远液一类
+img_000021.png	并眼 pn31 ŋn42 烂泥田容易陷进去的烂泥地
+img_000022.png	小河道 ɕiɑu42 xo13 tɑu45 在至效米炎的
+img_000023.png	田 ti13 田地
+img_000024.png	河汊口 xo13 tsʰᴀ33 kʰəu42 河口
+img_000025.png	水田 ɕyei42 ti13
+img_000026.png	河圳 xo13 tɕyn45 圳用于灌溅的自然水道
+img_000027.png	干地 kn33 ti31 旱地
+img_000028.png	水渠 ɕyei42 tɕy13 人工水道
+img_000029.png	菜土 tsʰai45 tʰəu42 菜地
+img_000030.png	渡槽 təu31 tsɑu13 架在空中的水架
+img_000031.png	田腾间子 ti13 sən13 kn45 tsɿ0 田埂
+img_000032.png	湖 fu13
+img_000033.png	地上 ti31 sn31
+img_000034.png	海 xai42
+img_000035.png	山 sn33
+img_000036.png	水幽 ɕyei42 t31 水坑积水的
+img_000037.png	山顶上 sn33 tin42 sn31 山顶
+img_000038.png	水沟 ɕyei42 kəu33
+img_000039.png	山脊 sn33 tɕi24 山的高处像售类的舒梁情(仪的而起部分
+img_000040.png	排水沟 pai13 ɕyei42 kəu33 且前层后的
+img_000041.png	山坡 sn33 pʰo33
+img_000042.png	流 liəu13
+img_000043.png	山脚下 sn33 tɕio24 xᴀ0 山脚
+img_000044.png	浮 pɑu13
+img_000045.png	半山腰 p45 sn33 iɑu33 山腰
+img_000046.png	河岸上 xo13 ŋn31 sn0 河岸自然形成的
+img_000047.png	山坳 sn33 ŋɑu45 山间的平地
+img_000048.png	河堤 xo13 ti13 人工修该的
+img_000049.png	山洞 sn33 tən31
+img_000050.png	坝 pᴀ45
+img_000051.png	山冲 sn33 tsʰən33 山的深处
+img_000052.png	岛 tɑu42 近四形
+img_000053.png	洲 tsəu33 长条状
+img_000054.png	青瓦 tɕʰin33 uᴀ42
+img_000055.png	滩 tʰn33
+img_000056.png	亮瓦 lin31 uᴀ42 玻璃瓦果光的
+img_000057.png	洞眼 təŋ31 ŋn42 窟隆
+img_000058.png	大瓦 tai31 uᴀ42 机瓦
+img_000059.png	眼 ŋn42
+img_000060.png	砖窑 tɕy33 iɑu13
+img_000061.png	圻 tsʰɤ24 裂纹未裂开的
+img_000062.png	瓦窑 uᴀ42 iɑu13
+img_000063.png	缝 xən31 缝儿已裂开的
+img_000064.png	煤 mei13
+img_000065.png	石头 sᴀ24/sɿ24 təu0
+img_000066.png	煤研石 mei13 kn33 sɿ24 从巢所类石块，不易燃烧
+img_000067.png	石头牯 sɿ24 təu0 ku0 石子
+img_000068.png	木炭 mo24 tʰn45 核称
+img_000069.png	石板 sɿ24 pn42
+img_000070.png	烟木脑壳 i33 mo24 lɑu42 kʰo24 白炭
+img_000071.png	肉石头 zəu24 sɿ24 təu0 鹅卵石
+img_000072.png	火屎子 xo42 sɿ0 tsɿ0 火炽炭木柴烧过的较碎的
+img_000073.png	磨卵牯 mo13 lun42 ku0
+img_000074.png	藕煤 ŋəu42 mei13
+img_000075.png	土 tʰəu42
+img_000076.png	煤饼 mei13 pin42
+img_000077.png	土堆 tʰəu42 tei33
+img_000078.png	煤渣 mei13 tsᴀ33
+img_000079.png	一坨土 i24 to13 tʰəu42 一块土
+img_000080.png	石灰 sɿ24 fei33 烧后的
+img_000081.png	黄土 fn13 tʰəu42
+img_000082.png	灰 fei33 萃木灰
+img_000083.png	沙土 sᴀ33 tʰəu42
+img_000084.png	灰尘 fei33 tsən13
+img_000085.png	沙子 sᴀ33 tsɿ0
+img_000086.png	屑子 ɕiɛ24 tsɿ0 垃圾
+img_000087.png	金子 tɕin33 tsɿ0
+img_000088.png	砖 tɕy33
+img_000089.png	银子 in13 tsɿ0
+img_000090.png	红砖 xən13 tɕy33
+img_000091.png	铜 tən13
+img_000092.png	青砖 tɕʰin33 tɕy33
+img_000093.png	铁 tʰiɛ24
+img_000094.png	土砖 tʰəu42 tɕy33
+img_000095.png	锡 ɕi24
+img_000096.png	砖坏 tɕy33 pʰei33
+img_000097.png	轻飘 tɕʰin33 pʰiɑu33
+img_000098.png	砖夹子 tɕy33 kᴀ24 tsɿ0 挑砖的夹子
+img_000099.png	镔铁 pin33 tʰiɛ24
+img_000100.png	砖模子 tɕy33 mo13 tsɿ0 做砖的模子
+img_000101.png	铝 lei42
+img_000102.png	瓦 uᴀ42
+img_000103.png	吸铁石 ɕi24 tʰiɛ24 sɿ24 磁铁
+img_000104.png	瓦片子 uᴀ42 pʰi45 tsɿ0 碎瓦
+img_000105.png	砧 ləu33 锈
+img_000106.png	碣干哒 ləu33 kn0 tᴀ0 生锈
+img_000107.png	烟 i33
+img_000108.png	木头 mo24 təu0
+img_000109.png	起火 tɕʰi42 xo42 失火
+img_000110.png	锯木屑 kɤ45 mo24 ɕiɛ24 锯木灰
+img_000111.png	街道 kai33 tɑu45
+img_000112.png	路 ləu31
+img_000113.png	火 xo42
+img_000114.png	先前天 ɕi42 tɕi13 tʰi33 大前天
+img_000115.png	前几年 tɕi13 tɕi42 ȵi13
+img_000116.png	前去日 tɕi13 kʰɤ45 i24
+img_000117.png	明年子 min13 ȵi13 tsɿ0
+img_000118.png	前天 tɕi13 tʰi33
+img_000119.png	明年 min13 ȵi13
+img_000120.png	昨日子 tso13 zɿ24 tsɿ0
+img_000121.png	后年子 xəu31 ȵi13 tsɿ0
+img_000122.png	昨天 tso13 tʰi33
+img_000123.png	后年 xəu31 ȵi13
+img_000124.png	今日子 tɕin33 zɿ24 tsɿ0
+img_000125.png	今天 tɕin33 tʰi33
+img_000126.png	大后年 tai31 xəu31 ȵi13
+img_000127.png	明日子 min13 zɿ24 tsɿ0
+img_000128.png	往年子 un42 ȵi13 tsɿ0 过去的年份
+img_000129.png	明天 min13 tʰi33
+img_000130.png	往年 un42 ȵi13
+img_000131.png	后天 xəu31 tʰi33
+img_000132.png	年初 ȵi13 tsʰəu33
+img_000133.png	外后天 ŋn31 xəu31 tʰi33
+img_000134.png	年底 ȵi13 ti42
+img_000135.png	大后天 tai31 xəu31 tʰi33
+img_000136.png	上半年 sn31 p45 ȵi13
+img_000137.png	今年子 tɕin33 ȵi13 tsɿ0
+img_000138.png	下半年 xᴀ31 p45 ȵi13
+img_000139.png	今年 tɕin33 ȵi13
+img_000140.png	整个一年 tsən42 ko45 i24 ȵi13 整年
+img_000141.png	去年子 kʰɤ45 ȵi13 tsɿ0
+img_000142.png	全年 tsi13 ȵi13
+img_000143.png	去年 kʰɤ45 ȵi13
+img_000144.png	日子 zɿ24 tsɿ0
+img_000145.png	前年子 tɕi13 ȵi13 tsɿ0
+img_000146.png	过日子 ko45 zɿ24 tsɿ0
+img_000147.png	前年 tɕi13 ȵi13
+img_000148.png	天天 tʰi33 tʰi33 每天
+img_000149.png	先前年 ɕi33 tɕi13 ȵi13
+img_000150.png	春天 tɕʰyn33 tʰi33
+img_000151.png	大前年 tai31 tɕi13 ȵi13
+img_000152.png	夏天 ɕiᴀ31 tʰi33
+img_000153.png	秋天 tɕʰiəu33 tʰi33
+img_000154.png	晚上 un42 sn31
+img_000155.png	冬天 tən33 tʰi33
+img_000156.png	半夜下子 p45 iᴀ31 xᴀ31 tsɿ0
+img_000157.png	二四八月 ɤ31 sɿ45 pᴀ24 yɛ24 容状天的总称
+img_000158.png	半夜 p45 iᴀ31
+img_000159.png	月初 yɛ24 tsʰəu33
+img_000160.png	通晚 tʰəŋ33 un42 通宵
+img_000161.png	月半 yɛ24 p45
+img_000162.png	礼拜 li42 pai45
+img_000163.png	月底 yɛ24 ti42
+img_000164.png	星期 ɕin33 tɕi13
+img_000165.png	三伏天 sn33 fu24 tʰi33
+img_000166.png	礼拜天 li42 pai45 tʰi33
+img_000167.png	天亮哒 tʰi33 lin31 tᴀ0 天亮了
+img_000168.png	星期天 ɕin33 tɕi13 tʰi33
+img_000169.png	断黑哒 t31 xɤ24 tᴀ0 天黑了
+img_000170.png	时候 sɿ13 xəu31 时间
+img_000171.png	天黑哒 tʰi33 xɤ24 tᴀ0
+img_000172.png	笛个时候 kai24/ko24 ko45 sɿ13 xəu31 现
+img_000173.png	白天 pɤ24 tʰi33
+img_000174.png	清早 tɕʰin33 tsɑu42
+img_000175.png	于至今 y13 tsɿ45 tɕin33 时间段，与过去相对
+img_000176.png	早上 tsɑu42 sn31
+img_000177.png	现在 ɕi31 tsai31
+img_000178.png	早晨 tsɑu42 sən13
+img_000179.png	筒气子 kai24 tɕʰi45 tsɿ0
+img_000180.png	上昼 sn31 tsəu45
+img_000181.png	才前 tsai13 tɕi13 刚才
+img_000182.png	上午 sn31 u42
+img_000183.png	以前 i42 tɕi13
+img_000184.png	半上昼 p45 sn31 tsəu24
+img_000185.png	以后 i42 xəu31
+img_000186.png	上昼半子 sn31 tsəu24 p45 tsɿ0
+img_000187.png	从前 tsən13 tɕi13
+img_000188.png	半上午 p45 sn31 u42
+img_000189.png	后来 xəu31 lai13
+img_000190.png	中午 tsəŋ33 u42
+img_000191.png	一世 i24 sɿ45 一辈子
+img_000192.png	下昼 xᴀ31 tsəu24
+img_000193.png	大年三十 tai31 ȵi13 sn33 sɿ24 除夕-年
+img_000194.png	下午 ɕiᴀ31 u42
+img_000195.png	下昼半子 xᴀ31 tsəu24 p45 tsɿ0 半下午
+img_000196.png	年三十夜 ȵi13 sn33 sɿ24 iᴀ31 除夕夜
+img_000197.png	晚边子 un42 pi33 tsɿ0 傍晚
+img_000198.png	年饭 ȵi13 fn31
+img_000199.png	夜下子 iᴀ31 xᴀ45 tsɿ0 晚上
+img_000200.png	团年饭 t13 ȵi13 fn31
+img_000201.png	夜里 iᴀ31 li0
+img_000202.png	拜年饭 pai45 ȵi13 fn31 新年里出于儿节销客吃饭
+img_000203.png	大年初一 tai31 ȵi13 tsʰəu33 i24
+img_000204.png	中秋 tsən33 tɕʰiəu33
+img_000205.png	正月 tsən33 yɛ24
+img_000206.png	重阳 tsən13 in13
+img_000207.png	元宵节 y13 ɕiɑu33 tɕiɛ24
+img_000208.png	冬至 tən33 tsɿ45
+img_000209.png	花灯节 ɸᴀ33 tən33 tɕiɛ24
+img_000210.png	腊月 lᴀ24 yɛ24
+img_000211.png	龙灯节 lən13 tən33 tɕiɛ24
+img_000212.png	历书 li24 ɕy33
+img_000213.png	清明 tɕʰin33 min13
+img_000214.png	阴历 in33 li24
+img_000215.png	春社 tɕʰyn33 sɤ45
+img_000216.png	农历 lən13 li24
+img_000217.png	端午 t33 u42
+img_000218.png	黄历 fn13 li24
+img_000219.png	端阳 t33 in13
+img_000220.png	阳历 iɑŋ13 li24
+img_000221.png	七月半 tɕʰi24 yɛ24 p45 七月十五
+img_000222.png	公历 kən33 li24
+img_000223.png	做事 tsəu45 sɿ31 干活儿
+img_000224.png	割禾 ko24 o13 割稻
+img_000225.png	种田 tsən45 ti13
+img_000226.png	挑禾 pn45 o13 收割稻子
+img_000227.png	育种 iəu24 tsən42
+img_000228.png	晒谷 sai45 ku24 晒稻谷
+img_000229.png	播种 po24 tsən42
+img_000230.png	晒禾 sai45 o13
+img_000231.png	秧苗 in33 miɑu13
+img_000232.png	禾场 o13 tsn13 晒谷坪
+img_000233.png	插秧 tsʰᴀ24 in33
+img_000234.png	碾子 ȵi42 tsɿ0 碌磷-种用以碾压的畜力农具
+img_000235.png	锄草 tsəu13 tsʰɑu42
+img_000236.png	晒谷耙 sai45 ku24 pᴀ13 带性的
+img_000237.png	磷草 xɑu33 tsʰɑu42
+img_000238.png	板耙 pn42 pᴀ13 收谷耙平板的
+img_000239.png	挖土 uᴀ24 tʰəu42
+img_000240.png	柴火耙 tsai13 xo42 pᴀ13
+img_000241.png	松土 sən33 tʰəu42
+img_000242.png	折皮子 tsɤ24 pi13 tsɿ0 晒谷席
+img_000243.png	稻子 tɑu45 tsɿ0
+img_000244.png	晒算 sai45 ti31
+img_000245.png	禾线子 o13 ɕi45 tsɿ0 稻穗
+img_000246.png	打谷机 tᴀ42 ku24 tɕi33 打稻机
+img_000247.png	稻草 tɑu31 tsʰɑu42
+img_000248.png	披禾桶 pn45 o13 tʰən42 收稻桶
+img_000249.png	稻草苑 tɑu31 tsʰɑu42 təu33 稻茬相于收制完
+img_000250.png	收成 səu33 tsən13 年成
+img_000251.png	谷子 ku24 tsɿ0 稻谷
+img_000252.png	概秕子 iɛ24 pʰi42 tsɿ0 秕谷
+img_000253.png	铁锹 tʰiɛ24 tɕʰiɑu33
+img_000254.png	发芽 fᴀ24 ŋᴀ13
+img_000255.png	铲子 tsʰn42 tsɿ0
+img_000256.png	撒种 sᴀ42 tsən42 点籽种
+img_000257.png	钩子扁担 kəu33 tsɿ0 pi42 tn45 扁担
+img_000258.png	移苑 i13 təu33 移栽
+img_000259.png	扁担 pi42 tn45 关细无的
+img_000260.png	返青 fn42 tɕʰin33 拉物移救后恢复活力
+img_000261.png	扦担 tɕʰi33 tn45 柴扁担
+img_000262.png	分叶 fən33 iɛ24 分冀禾木科拉物单苗分技
+img_000263.png	箩筐 lo13 kʰun33
+img_000264.png	灌浆 ku45 tɕiɑŋ33
+img_000265.png	筛子 sai33 tsɿ0
+img_000266.png	灌田 ku45 ti13 灌溉稻田
+img_000267.png	簸箕 po45 tɕi33
+img_000268.png	放水 fɑŋ45 ɕyei42
+img_000269.png	宛箕 y33 tɕi33 竹编的担土工具
+img_000270.png	肥 i31 fei13 施肥
+img_000271.png	系 ɕi31 氨策、福等农具上的
+img_000272.png	打药 tᴀ42 io24
+img_000273.png	提手 tiᴀ13 səu42
+img_000274.png	犁 li13
+img_000275.png	尿桶 ȵiɑu31 tʰən42
+img_000276.png	耙 pᴀ31
+img_000277.png	確子 tei45 tsɿ0 確
+img_000278.png	桶箍 tʰən42 ku33
+img_000279.png	篮盘 ln13 p13 竹盘竹燃编的用来脂东西的
+img_000280.png	粪函 fən45 t31 粪坑
+img_000281.png	篮子 ln13 tsɿ0
+img_000282.png	板车 pn42 tsʰɤ33
+img_000283.png	种菜 tsən45 tsʰai45
+img_000284.png	土车子 tʰəu42 tsʰɤ33 tsɿ0 独轮车
+img_000285.png	榨油 tsᴀ45 iəu13
+img_000286.png	轮盘 lən13 p13 旧式的
+img_000287.png	黏饼 kʰu33 pin42 茶籽饼、菜籽饼浆籽、
+img_000288.png	车轱子 tsʰɤ33 ku42 tsɿ0
+img_000289.png	轮子 lən13 tsɿ0
+img_000290.png	锄头 tsəu13 təu0
+img_000291.png	风车 xən33 tsʰɤ33
+img_000292.png	一齿锄 i24 tsʰɿ42 tsəu13 挖锄挖硬地的头
+img_000293.png	水车 ɕyei42 tsʰɤ33
+img_000294.png	栽耙子 tsai33 pᴀ13 tsɿ0 栽菜锄妆菜的小锈头
+img_000295.png	鞭子 pi33 tsɿ0
+img_000296.png	耙头 pᴀ13 təu0 耙子
+img_000297.png	喂猪 uei45 tɕy33 养猪
+img_000298.png	四齿耙 sɿ45 tsʰɿ42 pᴀ13
+img_000299.png	喂 uei45
+img_000300.png	二齿锄 ɤ31 tsʰɿ42 tsəu13 两齿耙
+img_000301.png	啰啰啰啰啰 lo33 lo33 lo33 lo33 lo33 唤猪
+img_000302.png	墨斗 mo24 təu42
+img_000303.png	柴刀 tsai13 tɑu33 砍柴刀
+img_000304.png	杀猪刀 sᴀ24 tɕy33 tɑu33 屠刀
+img_000305.png	侧刀 tsᴀ24 tɑu33
+img_000306.png	磨刀石 mo13 tɑu33 sɿ24
+img_000307.png	子 tsn31 tsɿ0 凿子
+img_000308.png	刨子 pɑu31 tsɿ0
+img_000309.png	钻子 ts45 tsɿ0
+img_000310.png	钳子 tɕi13 tsɿ0
+img_000311.png	扳手 pn33 səu42
+img_000312.png	老虎钳 lɑu42 fu42 tɕi13
+img_000313.png	虎口钳 fu42 kʰəu42 tɕi13
+img_000314.png	打鱼 tᴀ42 y13 捕鱼
+img_000315.png	起子 tɕʰi42 tsɿ0 螺丝刀
+img_000316.png	洒网 sai42 un42 手抛网
+img_000317.png	砌刀 tɕʰi45 tɑu33
+img_000318.png	烫子 tʰn45 tsɿ0 抹泥板
+img_000319.png	鱼捞子 y13 lɑu33 tsɿ0 虾扒带长竹柄的网状捕捞
+img_000320.png	灰桶 fei33 tʰən42 砌桶
+img_000321.png	烫子 tʰn45 tsɿ0 抹子说工用的平填工具
+img_000322.png	鱼篓子 y13 ləu42 tsɿ0 鱼篓
+img_000323.png	洋钉子 in13 tin33 tsɿ0 钉子
+img_000324.png	驾船 kᴀ45 tɕy13 撑船
+img_000325.png	机眼 sən42 ŋn42
+img_000326.png	打铁 tᴀ42 tʰiɛ24
+img_000327.png	棍子 kuən45 tsɿ0
+img_000328.png	家伙 kᴀ33 xo0 工匠用的工具总称
+img_000329.png	桩 tʃun33
+img_000330.png	手艺 səu42 ȵi31
+img_000331.png	把 pᴀ45 把儿
+img_000332.png	锤子 tɕyei13 tsɿ0
+img_000333.png	底座 ti42 tso31
+img_000334.png	开山子 kʰai33 sn33 tsɿ0 斧子
+img_000335.png	底盒 ti42 xo24
+img_000336.png	锯子 kɤ45 tsɿ0 锯
+img_000337.png	马灯 mᴀ42 tən33
+img_000338.png	树 ɕy31
+img_000339.png	转栗子 tɕy45 li24 tsɿ0 橡实
+img_000340.png	松树 sən33 ɕy31
+img_000341.png	树苗 ɕy31 miɑu13
+img_000342.png	柏树 pɤ24 ɕy31
+img_000343.png	果树 ko42 ɕy31
+img_000344.png	杉树 sᴀ33 ɕy31
+img_000345.png	杨树 in13 ɕy31
+img_000346.png	树梢 ɕy31 sɑu33
+img_000347.png	柳树 liəu42 ɕy31
+img_000348.png	树丫子 ɕy31 ŋᴀ33 tsɿ0 树枝
+img_000349.png	桐油树 tən13 iəu13 ɕy31 桐子树
+img_000350.png	樟树 tsn33 ɕy31
+img_000351.png	树根 ɕy31 kən33 地下的望
+img_000352.png	檀树 tn13 ɕy31
+img_000353.png	树叶子 ɕy31 iɛ24 tsɿ0 树叶
+img_000354.png	骨 ku24 核
+img_000355.png	枫树 xən33 ɕy31
+img_000356.png	竹子 tsəu24 tsɿ0
+img_000357.png	茶叶子树 tsᴀ13 iɛ24 tsɿ0 ɕy31 茶叶树
+img_000358.png	毛竹 mɑu13 tsəu24
+img_000359.png	油茶树 iəu13 tsᴀ13 ɕy31
+img_000360.png	楠竹 ln13 tsəu24
+img_000361.png	桑叶子树 sn33 iɛ24 tsɿ0 ɕy31 桑树
+img_000362.png	花 fᴀ33
+img_000363.png	桑甚子 sn33 sən45 tsɿ0 桑甚儿
+img_000364.png	开花 kʰai33 fᴀ33
+img_000365.png	花燕干哒 fᴀ33 ȵi33 kn0 tᴀ0 花谢了
+img_000366.png	香椿芽 ɕin33 tɕʰyn33 iᴀ13
+img_000367.png	花苞子 fᴀ33 pɑu33 tsɿ0 花蕾
+img_000368.png	花心 fᴀ33 ɕin33 花蕊
+img_000369.png	板栗子树 pn42 li45 tsɿ0 ɕy31
+img_000370.png	花粉 fᴀ33 fən42
+img_000371.png	板栗树 pn42 li45 ɕy31
+img_000372.png	花瓣 fᴀ33 pn31
+img_000373.png	转栗子树 tɕy45 li45 tsɿ0 ɕy31
+img_000374.png	蜡梅花 lᴀ24 mei13 fᴀ33
+img_000375.png	橡树 ɕin45 ɕy31
+img_000376.png	梅花 mei13 fᴀ33
+img_000377.png	榆树 y13 ɕy31
+img_000378.png	月季花 yɛ24 tɕi45 ɸᴀ33
+img_000379.png	白果树 pɤ24 ko42 ɕy31 银杏
+img_000380.png	月月红 yɛ24 yɛ24 xən13
+img_000381.png	银杏树 in13 ɕin45 ɕy31
+img_000382.png	桃花 tɑu13 fᴀ33
+img_000383.png	栀子花 tsɿ33 tsɿ0 fᴀ33
+img_000384.png	青苔 tɕʰin33 tai33
+img_000385.png	桂花 kuei45 fᴀ33
+img_000386.png	竹叶子 tsəu24 iɛ24 tsɿ0 竹叶
+img_000387.png	荷花 xo13 fᴀ33
+img_000388.png	笋子 sən42 tsɿ0 竹笋
+img_000389.png	映山红 in45 sn33 xən13 杜鹃花
+img_000390.png	笋子壳 sən42 tsɿ0 kʰo24 笋壳
+img_000391.png	芙蓉花 ɸu13 in13 fᴀ33
+img_000392.png	笋壳叶 sən42 kʰo24 iɛ24
+img_000393.png	山茶花 sn33 tsᴀ13 fᴀ33
+img_000394.png	竹节巴 tsəu24 tɕiɛ24 pᴀ0 竹节
+img_000395.png	菊花 tɕy24 fᴀ33
+img_000396.png	竹篱子 tsəu24 miɛ24 tsɿ0
+img_000397.png	玫瑰花 mei13 kuei45 ɸᴀ33
+img_000398.png	篱片子 miɛ24 pʰi45 tsɿ0 篱片
+img_000399.png	青簸子 tɕʰin33 miɛ24 tsɿ0 青
+img_000400.png	草 tsʰɑu42
+img_000401.png	黄蔑子 un13 miɛ24 tsɿ0 黄笈
+img_000402.png	艾叶子 ŋai31 iɛ24 tsɿ0 艾草
+img_000403.png	扎路刺 tsᴀ24 ləu31 tsʰɿ45 荆棘
+img_000404.png	茅草子 mɑu13 tsʰɑu42 tsɿ0 茅草
+img_000405.png	猫公刺 mɑu33 kən33 tsʰɿ45 八角刺
+img_000406.png	芦茅 ləu13 mɑu13 芦苇
+img_000407.png	羊角刺 in13 ko24 tsʰɿ45
+img_000408.png	马屎苋 mᴀ42 sɿ42 xn31 马齿苋
+img_000409.png	地菜子 ti31 tsʰai45 tsɿ0 荠菜
+img_000410.png	刺 tsʰɿ45
+img_000411.png	木刺 mo24 tsʰɿ45
+img_000412.png	蕨子 tɕyɛ24 tsɿ0 蕨
+img_000413.png	稗子 pᴀ31 tsɿ0
+img_000414.png	海带 xai42 tai45
+img_000415.png	棉花 mi13 ɸᴀ33
+img_000416.png	藤 tən13
+img_000417.png	家禽 tɕiᴀ33 tɕin13
+img_000418.png	鸡 tɕi33
+img_000419.png	抱鸡婆 pɑu31 tɕi33 po13 抱窝鸡
+img_000420.png	叫鸡 tɕiɑu45 tɕi33 公鸡
+img_000421.png	鸡婆子 tɕi33 po13 tsɿ0 母鸡下过强的
+img_000422.png	鸡冠子 tɕi33 ku33 tsɿ0 鸡冠
+img_000423.png	鸡翼胳 tɕi33 iɛ45 kᴀ24
+img_000424.png	鸡把子 tɕi33 pᴀ45 tsɿ0 鸡腿
+img_000425.png	马公子 mᴀ42 kən33 tsɿ0 公马
+img_000426.png	叫鸡叫 tɕiɑu45 tɕi33 tɕiɑu45 公鸡叫
+img_000427.png	马婆子 mᴀ42 po13 tsɿ0 母马
+img_000428.png	抱 pɑu31 孵
+img_000429.png	马患子 mᴀ42 tsai42 tsɿ0 马驹
+img_000430.png	尾巴 uei42 pᴀ0
+img_000431.png	马蹄子 mᴀ42 ti13 tsɿ0 马蹄
+img_000432.png	鸭子 ŋᴀ24 tsɿ0 鸭
+img_000433.png	牛 ȵiəu13
+img_000434.png	公牛 kən33 ȵiəu13 已间制的
+img_000435.png	牛婆子 ȵiəu13 po13 tsɿ0 母牛生有过的
+img_000436.png	鸭崽子 ŋᴀ24 tsai42 tsɿ0 小鸭
+img_000437.png	柠牛子 tsɿ31 ȵiəu13 tsɿ0柠牛未生育过的母牛
+img_000438.png	旱鸭子 xn31 ŋᴀ24 tsɿ0
+img_000439.png	牛患子 ȵiəu13 tsai42 tsɿ0 牛犊子
+img_000440.png	鹅 o13
+img_000441.png	黄牛 un13 ȵiəu13
+img_000442.png	狗 kəu42
+img_000443.png	水牛 ɕyei42 ȵiəu13
+img_000444.png	龙狗子 lən13 kəu42 tsɿ0 公狗未成年雄别
+img_000445.png	狗公子 kəu42 kən33 tsɿ0 公狗成年堆列
+img_000446.png	牛轭 ȵiəu13 ŋᴀ45 牛拉根时架在胖子上的曲术
+img_000447.png	草狗子 tsʰɑu42 kəu42 tsɿ0 母狗未生育过的
+img_000448.png	牛类 ȵiəu13 tɕy31 穿在牛募子上的小木根或小铁环
+img_000449.png	牛算子 ȵiəu13 pi31 tsɿ0
+img_000450.png	看牛 kʰn45 ȵiəu13 放牛
+img_000451.png	狗患子 kəu42 tsai42 tsɿ0 小狗儿
+img_000452.png	叫驴子 tɕiɑu45 li13 tsɿ0 驴
+img_000453.png	疯狗子 xəŋ33 kəu42 tsɿ0 疯狗
+img_000454.png	倔骤子 tɕyɛ45 lo13 tsɿ0 骤
+img_000455.png	猎狗子 liɛ24 kəu42 tsɿ0 猎狗
+img_000456.png	羊 in13
+img_000457.png	狗叫 kəu42 tɕiɑu45
+img_000458.png	山羊 sn33 in13
+img_000459.png	猫 mɑu33
+img_000460.png	羊崽子 in13 tsai42 tsɿ0 羊羔
+img_000461.png	猫公子 mɑu33 kən33 tsɿ0 雄猫
+img_000462.png	猪 tɕy33
+img_000463.png	猫婆子 mɑu33 po13 tsɿ0 雌猫
+img_000464.png	脚猪患 tɕio24 tɕy33 tsai42 公猪未成年的公猪
+img_000465.png	细猫唧 ɕi45 mɑu33 tɕi0 小猫儿
+img_000466.png	脚猪子 tɕio24 tɕy33 tsɿ0 种猪配种的公张
+img_000467.png	猫患子 mɑu33 tsai42 tsɿ0
+img_000468.png	猪婆子 tɕy33 po13 tsɿ0 母猪生有过的
+img_000469.png	兔子 tʰəu45 tsɿ0
+img_000470.png	猪娘子 tsʰɑu45 tɕy33 ȵin13 tsɿ0 母猪
+img_000471.png	家畜 tɕiᴀ33 tsʰəu24 牲口
+img_000472.png	猪惠子 tɕy33 tsai42 tsɿ0 猪患儿
+img_000473.png	喜鹊子 ɕi42 tɕʰio24 tsɿ0 喜鹊
+img_000474.png	猪 tɕy33 sɑu45 猪食
+img_000475.png	老鹰 lɑu42 in33
+img_000476.png	消水 sɑu45 ɕyei42 潜水
+img_000477.png	老哇子 lɑu42 uᴀ33 tsɿ0 乌鸦
+img_000478.png	猫头鹰 mɑu33 təu13 in33
+img_000479.png	野物 iᴀ42 u24 野兽
+img_000480.png	燕子 i45 tsɿ0
+img_000481.png	大雁 tai31 ŋn45 雁
+img_000482.png	野猪 iᴀ42 tɕy33
+img_000483.png	鸽子 ko24 tsɿ0
+img_000484.png	狼 ln13
+img_000485.png	斑鸠子 pn33 tɕy31 tsɿ0 斑鸠
+img_000486.png	豺狗子 tsai13 kəu42 tsɿ0 豺
+img_000487.png	野鸡 iᴀ42 tɕi33
+img_000488.png	八哥子 pᴀ24 ko33 tsɿ0 八哥
+img_000489.png	黄竹筒 un13 tsəu24 tən13 黄鼠狼
+img_000490.png	白鹭簧 pɤ24 ləu31 sɿ33 白鹭
+img_000491.png	鹿 ləu24
+img_000492.png	鹭鲨 ləu31 sɿ33
+img_000493.png	魔子 tɕi42 tsɿ0
+img_000494.png	鸿鹅 ləu13 tsɿ13
+img_000495.png	钻地龙 ts33 ti31 lən13 穿山甲
+img_000496.png	翠鸟 tsʰei45 ȵiɑu42
+img_000497.png	老鼠子 lɑu42 ɕy42 tsɿ0 老鼠
+img_000498.png	布谷鸟 pu45 ku24 ȵiɑu42
+img_000499.png	巴壁虎 pᴀ33 pi24 fu42 壁虎
+img_000500.png	啄木鸟 tsᴀ24 mo24 ȵiɑu42
+img_000501.png	四脚蛇 sɿ45 tɕio24 sɤ13 蜥蜴
+img_000502.png	鸟嘴巴 ȵiɑu42 tsei42 pᴀ0 鸟喙
+img_000503.png	翼胳 iɛ45 kᴀ24 翅膀的
+img_000504.png	蛇 sɤ13
+img_000505.png	鸟爪子 ȵiɑu42 tsɑu42 tsɿ0 爪子的
+img_000506.png	百节蛇 pɤ24 tɕiɛ24 sɤ13 银环蛇
+img_000507.png	鸟毛 ȵiɑu42 mɑu13 羽毛
+img_000508.png	眼镜蛇 ŋn42 tɕin45 sɤ13
+img_000509.png	食袋子 sɿ24 tai31 tsɿ0 嗪囊岛类销存物的（Q形
+img_000510.png	菜花蛇 tsʰai45 fᴀ33 sɤ13
+img_000511.png	土皮子蛇 tʰəu42 pi13 tsɿ0 sɤ13 蛇
+img_000512.png	窠 kʰo33 的
+img_000513.png	乌蛇 u33 sɤ13
+img_000514.png	窝 o33
+img_000515.png	水蛇 ɕyei42 sɤ13
+img_000516.png	虫子 tsən13 tsɿ0
+img_000517.png	鸟 tiɑu42/ȵiɑu42
+img_000518.png	蚕子 tsn13 tsɿ0 蚕
+img_000519.png	蚕子子 tsn13 tsɿ42 tsɿ0 蚕子兹绑
+img_000520.png	蜘蛛子 tsɿ24 tɕy0 tsɿ0 蜘蛛
+img_000521.png	蚕蛹 tsn13 in42
+img_000522.png	蜘蛛网 tsɿ24 tɕy33 un42
+img_000523.png	大红袍 tai31 xən13 pɑu13 菜名
+img_000524.png	蚂蚁子 mᴀ42 ȵi31 tsɿ0 蚂蚁
+img_000525.png	蚕沙子 tsn13 sᴀ33 tsɿ0 蚕沙蛋果
+img_000526.png	白蚂蚁 pɤ24 mᴀ42 ȵi31 白蚁
+img_000527.png	蚕子屎 tsn13 tsɿ0 sɿ42
+img_000528.png	鳝子 tɕʰəu24 s45 tsɿ0 蚯蚓
+img_000529.png	蚕茧子 tsn13 tɕi42 tsɿ0 蚕茧
+img_000530.png	阳咩咩 in13 miɛ33 miɛ33 蜻蜓
+img_000531.png	蚂 mᴀ42 un13
+img_000532.png	蜜蜂子 mi24 xən33 tsɿ0
+img_000533.png	蚊子 mən33 tsɿ0 苍蝇铁称
+img_000534.png	蜜峰 mi24 xən33
+img_000535.png	绿头蚊子 ləu24 təu13 mən13 tsɿ0 绿头
+img_000536.png	马蜂 mᴀ42 xən33
+img_000537.png	蜂窝子 xən33 o33 tsɿ0 蜂窝
+img_000538.png	饭蚊子 fn31 mən33 tsɿ0 饭蝇
+img_000539.png	毛毛虫 mɑu13 mɑu0 tsən13
+img_000540.png	虱婆子 sɤ24 po13 tsɿ0 蜱虫业伏于本丛中或牲
+img_000541.png	蓝 xo24 毛主组人
+img_000542.png	蛆婆子 tɕʰi33 po13 tsɿ0 蛆
+img_000543.png	振 ts42 螯峰、姚子等用毒刺刺
+img_000544.png	牛蚊子 ȵiəu13 mən33 tsɿ0 牛蛇
+img_000545.png	萤火虫 in13 xo42 tsən13
+img_000546.png	蚊子 mən33 tsɿ0
+img_000547.png	蝴蝶子 fu13 tʰiɛ24 tsɿ0
+img_000548.png	啮 ŋᴀ45 咬
+img_000549.png	蝴蝶 fu13 tʰiɛ24
+img_000550.png	飞蛾子 fei33 o13 tsɿ0 蛾子
+img_000551.png	悬岭子 ɕy24 lin13 tsɿ0 知了
+img_000552.png	虱婆子 sɤ24 po13 tsɿ0 虱子
+img_000553.png	悬岭子 ɕy24 lin13 tsɿ0 蝉个头、叫μ与知了不同
+img_000554.png	蛇蚤子 kɤ13 tsɑu42 tsɿ0 跳蚤
+img_000555.png	天螺陀 tʰi33 lo13 to13
+img_000556.png	臭虫 tsʰəu45 tsən13
+img_000557.png	蜗牛 o33 ȵiəu13
+img_000558.png	偷油婆 tʰəu33 iəu13 po13 蟑螂
+img_000559.png	土狗子 tʰəu42 kəu42 tsɿ0 地下民虫，又名
+img_000560.png	灶蛐蛐 tsɑu45 tɕʰi33 tɕʰi33 灶蟋蟀
+img_000561.png	鼻大龙 pi24 tai31 lən13
+img_000562.png	禾老虫 o13 lɑu42 tsən13 螳螂
+img_000563.png	鼻涕虫 pi24 tʰi45 tsən13
+img_000564.png	打屁虫 tᴀ42 pʰi45 tsən13 蝽象
+img_000565.png	瓢虫 piɑu13 tsən13
+img_000566.png	鱼嫩子 y13 lən31 tsɿ0 小鱼仔咳称
+img_000567.png	米虫子 mi42 tsən13 tsɿ0 肉虫*里的肉色虫
+img_000568.png	鱼苗 y13 miɑu13
+img_000569.png	鱼y13
+img_000570.png	螃蟹 pn13 xai42
+img_000571.png	鲤鱼 li42 y13
+img_000572.png	乌龟 u33 kuei33
+img_000573.png	草鱼 tsʰɑu42 y13
+img_000574.png	脚鱼 tɕio24 y13 鳖
+img_000575.png	黄鳝 ɸn13 s31
+img_000576.png	水鱼 ɕyei42 y13
+img_000577.png	鳝鱼 s31 y13
+img_000578.png	团鱼 t13 y13
+img_000579.png	鲢子壳 li13 tsɿ42 kʰo24
+img_000580.png	虾公子 xᴀ33 kən33 tsɿ0 虾
+img_000581.png	鲢鱼 li13 y13
+img_000582.png	虾子 xᴀ33 tsɿ0
+img_000583.png	雄鱼 ɕin13 y13 鳞鱼胖失鱼
+img_000584.png	细螺陀 ɕi45 lo13 to13 螺蛳个头小的
+img_000585.png	鲫鱼 tɕi24 y13
+img_000586.png	大螺陀 tai31 lo13 to13 田螺个头大的
+img_000587.png	泥鳅 ȵi13 tɕʰiəu33
+img_000588.png	蚌壳 pn31 kʰo24 河蚌
+img_000589.png	沙鳅 sᴀ33 tɕʰiəu33 体奥色
+img_000590.png	蛤蟆嫩子 kɤ13 mᴀ0 lən45 tsɿ0 蝌蚪
+img_000591.png	鲇鱼 ȵi13 y13
+img_000592.png	蛤蟆 kɤ13 mᴀ0青蛙
+img_000593.png	黄鸭叫 ɸn13 ŋᴀ24 tɕiɑu45 黄刺鱼效鱼
+img_000594.png	田鸡 ti13 tɕi33
+img_000595.png	边鱼 pi33 y13 编鱼武昌鱼
+img_000596.png	泥蛙 ȵi13 uᴀ33 虎纹蛙
+img_000597.png	财鱼 tsai13 y13 乌照鱼
+img_000598.png	癞头蛤蟆 lai31 təu13 kɤ13 mᴀ0 癞蛤蟆
+img_000599.png	屋 u24 房子
+img_000600.png	桃屋 tɑu13 u24 堂屋
+img_000601.png	屋场 u24 tsn13 自然村
+img_000602.png	厢房 ɕin33 fn13
+img_000603.png	围墙 uei13 tɕin13
+img_000604.png	偏房 pʰi33 fn13 偏厦正尿两翼察近用方的历于
+img_000605.png	围墙大门 uei13 tɕin13 tai31 mən31
+img_000606.png	房间 fɑŋ13 kn33
+img_000607.png	院子 y45 tsɿ0
+img_000608.png	村子 tsʰən33 tsɿ0 村庄
+img_000609.png	屋子 u24 tsɿ0
+img_000610.png	巷子 xn31 tsɿ0 巷
+img_000611.png	正屋 tsən45 u24
+img_000612.png	家 tɕiᴀ33
+img_000613.png	杂屋 tsᴀ24 u24
+img_000614.png	大门 tai31 mən31
+img_000615.png	房门 fn13 mən13
+img_000616.png	楼板 ləu13 pn42
+img_000617.png	气窗 tɕʰi45 tʃʰun33 风窗上用米采光的格子、
+img_000618.png	天花板 tʰi33 fᴀ33 pn42
+img_000619.png	篱笆 li13 pᴀ0
+img_000620.png	天井 tʰi33 tɕin42
+img_000621.png	地板 ti31 pn42
+img_000622.png	门把手 mən31 pᴀ42 səu42
+img_000623.png	楼梯 ləu13 tʰi33 老式梯子杆为边。中间横穿
+img_000624.png	门簪子 mən31 tsn33 tsɿ0 门簪传统大门上的
+img_000625.png	板楼梯 pn42 ləu13 tʰi33 楼梯吸梯
+img_000626.png	门搭子 mən31 tᴀ24 tsɿ0 铺首传统大门上的金
+img_000627.png	楼梯等子 ləu13 tʰi33 tən42 tsɿ0
+img_000628.png	台阶 tai13 kai33
+img_000629.png	门框子 mən13 kʰun33 tsɿ0 门框
+img_000630.png	亮窗 lin45 tʃʰun33 窗户
+img_000631.png	天窗 tʰi33 tʃʰun33
+img_000632.png	门门 mən31 ʃun33
+img_000633.png	砌屋 tɕʰi45 u24 盖房子
+img_000634.png	门板 mən31 pn42
+img_000635.png	破土 pʰo45 tʰəu42 奠基建册仪式
+img_000636.png	腰门 iɑu33 mən31 半截门，用米拦鸡狗等
+img_000637.png	上梁 sn31 liɑŋ13 封顶四垛.建房仪式
+img_000638.png	门斗子 mən13 təu42 tsɿ0 门枢
+img_000639.png	洋灰 in13 fei33 水泥
+img_000640.png	屋顶 u24 tin42 房顶
+img_000641.png	睡房 ɕyei45 fn13 卧室
+img_000642.png	屋脊 u24 tɕi24 房脊
+img_000643.png	巷子 xn31 tsɿ0 过道
+img_000644.png	屋檐u24 i13房檐
+img_000645.png	晒楼 sai45 ləu13 阳台
+img_000646.png	阶基 kai33 tɕi33 走廊历输下的
+img_000647.png	露台 ləu31 tai13
+img_000648.png	柱子 tɕy31 tsɿ0
+img_000649.png	茅司 mɑu13 sɿ33 厕所
+img_000650.png	茅房 mɑu13 fn13
+img_000651.png	屋垛子 u24 to42 tsɿ0屋垛
+img_000652.png	平房 pin13 fn13
+img_000653.png	山字垛 sn33 tsɿ31 to42
+img_000654.png	楼房 ləu13 fn13
+img_000655.png	屋子 u24 lin42 tsɿ0 标左右方间的
+img_000656.png	鸡茨 tɕi33 tsʰɿ45 鸡舍
+img_000657.png	屋梁子 u24 lin13 tsɿ0 梁前后方向的
+img_000658.png	鸡笼子 tɕi33 lən13 tsɿ0 鸡笼
+img_000659.png	橡笔 ɕy13 pi24 橡子
+img_000660.png	鸭笼子 ŋᴀ24 lən13 tsɿ0 鸭笼
+img_000661.png	楼 ləu13 fu0 用米牵拉两面瑞的树末，上可桐模板
+img_000662.png	牛栏屋 ȵiəu13 ln13 u24 牛舍
+img_000663.png	猪栏屋 tɕy33 ln13 u24 猪舍
+img_000664.png	席子 ɕi24 tsɿ0
+img_000665.png	茅屋子 mɑu13 u24 tsɿ0 茅草屋
+img_000666.png	帐子 tsn45 tsɿ0 蚊帐
+img_000667.png	土砖屋 tʰəu42 tɕy33 u24
+img_000668.png	帐帘子 tsn45 li13 tsɿ0 帐慢
+img_000669.png	红砖屋 xən13 tɕy33 u24
+img_000670.png	帐钩子 tsn45 kəu33 tsɿ0 帐钩
+img_000671.png	吊脚楼 tiɑu45 tɕio24 ləu13
+img_000672.png	帐竿子 tsn45 kn42 tsɿ0 帐竹竿
+img_000673.png	床 tʃun13
+img_000674.png	窗帘布 tʃʰun33 li13 pu45 窗帘
+img_000675.png	床板子 tʃun13 pn42 tsɿ0 床板
+img_000676.png	门帘子 mən31 li13 tsɿ0 门帘
+img_000677.png	床架子 tʃun13 kᴀ45 tsɿ0 床架
+img_000678.png	床横子 tʃun13 un31 tsɿ0 老式床用米搭床板的
+img_000679.png	涮口杯 sn45 kʰəu42 pei33 漱口杯
+img_000680.png	涮口缸 sn45 kʰəu42 kn33
+img_000681.png	棕绷子 tsən33 pən13 tsɿ0 木制的，睡觉用
+img_000682.png	脸盆 li42 pən13
+img_000683.png	被窝 pei31 o33 被子
+img_000684.png	洗脸水 ɕi42 li42 ɕyei42
+img_000685.png	印心 in45 ɕin33 被面
+img_000686.png	洗脚盆 ɕi42 tɕio24 pən13
+img_000687.png	被窝里子 pei31 o33 li42 tsɿ0 被里
+img_000688.png	脚盆 tɕio24 pən13
+img_000689.png	套被 tʰɑu45 pei31 被套
+img_000690.png	细脚盆 ɕi45 tɕio24 pən13 妇女专用盆小
+img_000691.png	絮被 ɕi45 pei31
+img_000692.png	棉絮 mi13 ɕi45
+img_000693.png	洗脸架子 ɕi42 li42 kᴀ45 tsɿ0 洗脸架
+img_000694.png	枕头 tsən42 təu0
+img_000695.png	大脚盆 tai31 tɕio24 pən13 澡盆
+img_000696.png	枕套 tsən42 tʰɑu45
+img_000697.png	胰子油 i13 tsɿ42 iəu13 肥皂胰子
+img_000698.png	枕心 tsən42 ɕin33
+img_000699.png	香肥皂 ɕiɑŋ33 fei13 tsɑu45 香皂
+img_000700.png	枕巾 tsən42 tɕin33
+img_000701.png	洗衣粉 ɕi42 i33 fən42
+img_000702.png	床铺毯子 tʃun13 pʰu33 tʰn42 tsɿ0 床单
+img_000703.png	洗脸手巾 ɕi42 li42 səu42 tɕin33 毛巾
+img_000704.png	热水瓶 yɛ24 ɕyei42 pin13
+img_000705.png	筑子 tsəu24 tsɿ0 瓶塞子
+img_000706.png	棕垫子 tsən33 ti31 tsɿ0棕垫
+img_000707.png	灶屋 tsɑu45 u24 厨房
+img_000708.png	草垫子 tsʰɑu42 ti31 tsɿ0 稻草垫
+img_000709.png	案板 ŋn45 pn42 案几国功中用米放日常用品的
+img_000710.png	垫子 ti31 tsɿ0
+img_000711.png	灶 tsɑu45
+img_000712.png	盖子 kai45 tsɿ0
+img_000713.png	柴 tsai13
+img_000714.png	瓶子 pin13 tsɿ0
+img_000715.png	柴草堆 tsai13 tsʰɑu42 tɕiɑu33 柴草垛
+img_000716.png	炊壶 tɕʰyei33 fu13 烧水壶
+img_000717.png	劈柴 pʰi24 tsai13 名词
+img_000718.png	引火柴 in42 xo42 tsai13
+img_000719.png	茶壶 tsᴀ13 fu13
+img_000720.png	烟肉 i33 tsʰən33
+img_000721.png	碗 u42
+img_000722.png	风眼 xən33 ŋn42
+img_000723.png	饭碗 fn31 u42
+img_000724.png	炉条 ləu13 tiɑu13
+img_000725.png	菜碗 tsʰai45 u42
+img_000726.png	火钳 xo42 tɕi13 柴火钳夹柴火用
+img_000727.png	海碗 xai42 u42 容量很大的碗
+img_000728.png	茶碗 tsᴀ13 u42
+img_000729.png	火叉子 xo42 tsʰᴀ33 tsɿ0 烧火叉
+img_000730.png	钵子 po24 tsɿ0 钵
+img_000731.png	火炉子 xo42 ləu13 tsɿ0 火炉
+img_000732.png	酒壶 tɕiəu42 fu13
+img_000733.png	火盆子 xo42 pən13 tsɿ0 火盆
+img_000734.png	酒杯子 tɕiəu42 pei33 tsɿ0 酒杯
+img_000735.png	火筷子 xo42 kʰuai45 tsɿ0 用米翻火盆里的炭
+img_000736.png	盘子 p13 tsɿ0
+img_000737.png	烘灶 xən33 tsɑu45 特色烤火用具
+img_000738.png	碟子 tiɛ24 tsɿ0
+img_000739.png	烘炉子 xən33 ləu13 tsɿ0
+img_000740.png	饭瓢子 fn31 piɑu13 tsɿ0 饭勺
+img_000741.png	烘衣架 xən33 i33 kᴀ45 烘干衣服用的
+img_000742.png	角筒子 ko24 tən13 tsɿ0 量米筒
+img_000743.png	升子 sən33 tsɿ0 升时量米用具
+img_000744.png	锅ko33
+img_000745.png	斗 təu42 旧时最米用具
+img_000746.png	炉锅 ləu13 ko33 饭锅
+img_000747.png	饭篓子 fn31 ləu42 tsɿ0 饭篓时装制级用具
+img_000748.png	菜锅 tsʰai45 ko33 炒菜锅
+img_000749.png	补锅 pu42 ko33
+img_000750.png	汤瓢子 tʰn33 piɑu13 tsɿ0 大汤勺
+img_000751.png	锅盖子 ko33 kai45 tsɿ0 锅盖
+img_000752.png	蒸笼 tsən33 lən13 算子制燕具
+img_000753.png	锅铲子 ko33 tsʰn42 tsɿ0 锅铲
+img_000754.png	沥子 li24tsɿ0 漏勺
+img_000755.png	锅耳子 ko33 ɤ42 tsɿ0 锅耳
+img_000756.png	漏瓢 ləu31 piɑu13
+img_000757.png	锅末烟子 ko33 mo33 i33 tsɿ0 锅烟
+img_000758.png	宵箕 sɑu33 tɕi33
+img_000759.png	桌子 l13 tso24 tsɿ0 圆桌
+img_000760.png	瓜瓢 kuᴀ33 piɑu13 水瓢开口大而淡
+img_000761.png	月桌 yɛ24 tso24 半圆桌
+img_000762.png	水端子 ɕyei42 t33 tsɿ0 水勺的。,开口小面深
+img_000763.png	抽屉 tsʰəu33 tʰi45
+img_000764.png	刷把 ʃuᴀ24 pᴀ0炊帚
+img_000765.png	屉子 tʰi45 tsɿ0
+img_000766.png	绳子 sən13 tsɿ0
+img_000767.png	剪刀 tɕi42 tɑu33
+img_000768.png	菜刀 tsʰai45 tɑu33
+img_000769.png	砧板 tin33 pn42

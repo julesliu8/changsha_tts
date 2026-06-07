@@ -1,0 +1,18 @@
+# Re-downloadable upstream repository and model files
+PaddleOCR/
+pretrain_models/
+
+# Generated model output and runtime caches
+output/
+.runtime-home/
+**/__pycache__/
+*.pyc
+
+# Local environment/config exports
+*.yml
+!configs/rec_changsha.yml
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db

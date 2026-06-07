@@ -1,0 +1,571 @@
+{
+  "verified": 893,
+  "valid_for_training": 856,
+  "invalid": 37,
+  "invalid_crop_paths": [
+    "e:\\changsha_tts\\data\\crops\\page_0002\\crop_0015.png",
+    "e:\\changsha_tts\\data\\crops\\page_0002\\crop_0020.png",
+    "e:\\changsha_tts\\data\\crops\\page_0002\\crop_0024.png",
+    "e:\\changsha_tts\\data\\crops\\page_0008\\crop_0026.png",
+    "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0009.png",
+    "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0015.png",
+    "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0032.png",
+    "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0036.png",
+    "e:\\changsha_tts\\data\\crops\\page_0011\\crop_0044.png",
+    "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0011.png",
+    "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0013.png",
+    "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0024.png",
+    "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0031.png",
+    "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0007.png",
+    "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0011.png",
+    "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0012.png",
+    "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0013.png",
+    "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0021.png",
+    "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0037.png",
+    "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0012.png",
+    "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0025.png",
+    "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0046.png",
+    "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0052.png",
+    "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0054.png",
+    "e:\\changsha_tts\\data\\crops\\page_0016\\crop_0021.png",
+    "e:\\changsha_tts\\data\\crops\\page_0016\\crop_0041.png",
+    "e:\\changsha_tts\\data\\crops\\page_0017\\crop_0016.png",
+    "e:\\changsha_tts\\data\\crops\\page_0017\\crop_0045.png",
+    "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0002.png",
+    "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0003.png",
+    "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0010.png",
+    "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0021.png",
+    "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0044.png",
+    "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0054.png",
+    "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0009.png",
+    "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0011.png",
+    "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0014.png"
+  ],
+  "issue_counts": {
+    "missing-ipa:": 4,
+    "illegal-final:oŋ": 4,
+    "illegal-tone:3": 4,
+    "unparsed:1": 3,
+    "illegal-final:cy": 2,
+    "illegal-initial-or-core:cy": 2,
+    "illegal-final:ua": 2,
+    "missing-syllable:（": 2,
+    "illegal-final:au": 2,
+    "missing-syllable:=": 1,
+    "illegal-final:ian": 1,
+    "missing-syllable:kau\"pol'ts°": 1,
+    "missing-syllable:tey\"tsau'’": 1,
+    "unparsed:-": 1,
+    "illegal-tone:4": 1,
+    "unparsed:ma'3ts°": 1,
+    "illegal-final:chio": 1,
+    "missing-syllable:xou'3ts°": 1,
+    "illegal-final:iɪ̃l": 1,
+    "illegal-initial-or-core:iɪ̃l": 1,
+    "unparsed:man\"sts°": 1,
+    "illegal-final:A": 1,
+    "illegal-final:an": 1,
+    "missing-syllable:tir'pei?l": 1,
+    "illegal-tone:44": 1,
+    "illegal-final:ãnl": 1,
+    "illegal-final:ul": 1,
+    "unparsed:to\"xo*²": 1,
+    "illegal-tone:2": 1,
+    "illegal-final:on": 1,
+    "illegal-final:iau": 1,
+    "illegal-final:uᴀi": 1,
+    "unparsed:Φ": 1,
+    "illegal-final:iaŋ": 1
+  },
+  "issues": [
+    {
+      "page": 2,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0002\\crop_0015.png",
+      "text": "在=雨 tsai31 y42 淋雨",
+      "code": "missing-syllable",
+      "value": "=",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 2,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0002\\crop_0020.png",
+      "text": "iãn13 日食",
+      "code": "missing-ipa",
+      "value": "",
+      "detail": "无法提取 IPA 字段"
+    },
+    {
+      "page": 2,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0002\\crop_0024.png",
+      "text": "liãn45 月食",
+      "code": "missing-ipa",
+      "value": "",
+      "detail": "无法提取 IPA 字段"
+    },
+    {
+      "page": 8,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0008\\crop_0026.png",
+      "text": "粪桶 fən45 tʰoŋ42",
+      "code": "illegal-final",
+      "value": "oŋ",
+      "detail": "音节 tʰoŋ42 的韵母不合法"
+    },
+    {
+      "page": 10,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0009.png",
+      "text": "树杆 cy31 kãn42 树干",
+      "code": "illegal-final",
+      "value": "cy",
+      "detail": "音节 cy31 的韵母不合法"
+    },
+    {
+      "page": 10,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0009.png",
+      "text": "树杆 cy31 kãn42 树干",
+      "code": "illegal-initial-or-core",
+      "value": "cy",
+      "detail": "音节核心 cy 无法按合法声母韵母切分"
+    },
+    {
+      "page": 10,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0015.png",
+      "text": "树苑 cy31 təu33 树的根部统称",
+      "code": "illegal-final",
+      "value": "cy",
+      "detail": "音节 cy31 的韵母不合法"
+    },
+    {
+      "page": 10,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0015.png",
+      "text": "树苑 cy31 təu33 树的根部统称",
+      "code": "illegal-initial-or-core",
+      "value": "cy",
+      "detail": "音节核心 cy 无法按合法声母韵母切分"
+    },
+    {
+      "page": 10,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0032.png",
+      "text": "香椿树 ɕian33 tɕʰyn33 ɕy31 椿树",
+      "code": "illegal-final",
+      "value": "ian",
+      "detail": "音节 ɕian33 的韵母不合法"
+    },
+    {
+      "page": 10,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0010\\crop_0036.png",
+      "text": "棕叶子树 tsoŋ33 iɛ24 tsɿ0 ɕy31 棕榈树",
+      "code": "illegal-final",
+      "value": "oŋ",
+      "detail": "音节 tsoŋ33 的韵母不合法"
+    },
+    {
+      "page": 11,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0011\\crop_0044.png",
+      "text": "鸡爪子 tɕi33 tʃua42 tsɿ0",
+      "code": "illegal-final",
+      "value": "ua",
+      "detail": "音节 tʃua42 的韵母不合法"
+    },
+    {
+      "page": 12,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0011.png",
+      "text": "鸭公（子）ŋᴀ24 kən33（tsɿ0）公鸭",
+      "code": "missing-syllable",
+      "value": "（",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 12,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0013.png",
+      "text": "鸭婆（子）ŋᴀ24 po13（tsɿ0）母鸭",
+      "code": "missing-syllable",
+      "value": "（",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 12,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0024.png",
+      "text": "牛绚 ȵiəu13 tau13 牵牛绳",
+      "code": "illegal-final",
+      "value": "au",
+      "detail": "音节 tau13 的韵母不合法"
+    },
+    {
+      "page": 12,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0012\\crop_0031.png",
+      "text": "狗婆子 kau\"pol'ts° 母狗生有过的雌列",
+      "code": "missing-syllable",
+      "value": "kau\"pol'ts°",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0007.png",
+      "text": "猪槽 tey\"tsau'’ 猪食槽",
+      "code": "missing-syllable",
+      "value": "tey\"tsau'’",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0011.png",
+      "text": "老虎 lau4-fu42",
+      "code": "unparsed",
+      "value": "-",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0011.png",
+      "text": "老虎 lau4-fu42",
+      "code": "illegal-final",
+      "value": "au",
+      "detail": "音节 lau4 的韵母不合法"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0011.png",
+      "text": "老虎 lau4-fu42",
+      "code": "illegal-tone",
+      "value": "4",
+      "detail": "音节 lau4 的声调不合法"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0012.png",
+      "text": "麻雀子 ma'3tchio24ts°麻雀",
+      "code": "unparsed",
+      "value": "ma'3ts°",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0012.png",
+      "text": "麻雀子 ma'3tchio24ts°麻雀",
+      "code": "illegal-final",
+      "value": "chio",
+      "detail": "音节 tchio24 的韵母不合法"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0013.png",
+      "text": "猴子xou'3ts°",
+      "code": "missing-syllable",
+      "value": "xou'3ts°",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0021.png",
+      "text": "狐狸 fu13 1i0",
+      "code": "unparsed",
+      "value": "1",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0037.png",
+      "text": "檐老鼠 iɪ̃l3 lɑu42 ɕy42 蝙蝠",
+      "code": "illegal-final",
+      "value": "iɪ̃l",
+      "detail": "音节 iɪ̃l3 的韵母不合法"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0037.png",
+      "text": "檐老鼠 iɪ̃l3 lɑu42 ɕy42 蝙蝠",
+      "code": "illegal-tone",
+      "value": "3",
+      "detail": "音节 iɪ̃l3 的声调不合法"
+    },
+    {
+      "page": 13,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0013\\crop_0037.png",
+      "text": "檐老鼠 iɪ̃l3 lɑu42 ɕy42 蝙蝠",
+      "code": "illegal-initial-or-core",
+      "value": "iɪ̃l",
+      "detail": "音节核心 iɪ̃l 无法按合法声母韵母切分"
+    },
+    {
+      "page": 14,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0012.png",
+      "text": "蜈蚣 u3 kən33",
+      "code": "illegal-tone",
+      "value": "3",
+      "detail": "音节 u3 的声调不合法"
+    },
+    {
+      "page": 14,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0025.png",
+      "text": "辣子 xo24 1ᴀ24 tsɿ0 刺蛾幼虫",
+      "code": "unparsed",
+      "value": "1",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 14,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0046.png",
+      "text": "tɕʰi33 tɕʰi33 蟋蟀",
+      "code": "missing-ipa",
+      "value": "",
+      "detail": "无法提取 IPA 字段"
+    },
+    {
+      "page": 14,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0052.png",
+      "text": "蚱子 tsA24man\"sts°蚱",
+      "code": "unparsed",
+      "value": "man\"sts°",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 14,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0052.png",
+      "text": "蚱子 tsA24man\"sts°蚱",
+      "code": "illegal-final",
+      "value": "A",
+      "detail": "音节 tsA24 的韵母不合法"
+    },
+    {
+      "page": 14,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0014\\crop_0054.png",
+      "text": "蝗虫 fãn13 tsoŋ13",
+      "code": "illegal-final",
+      "value": "oŋ",
+      "detail": "音节 tsoŋ13 的韵母不合法"
+    },
+    {
+      "page": 16,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0016\\crop_0021.png",
+      "text": "门槛 man13 kʰãn42",
+      "code": "illegal-final",
+      "value": "an",
+      "detail": "音节 man13 的韵母不合法"
+    },
+    {
+      "page": 16,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0016\\crop_0041.png",
+      "text": "sãn42 tən42 柱石性子下的基石",
+      "code": "missing-ipa",
+      "value": "",
+      "detail": "无法提取 IPA 字段"
+    },
+    {
+      "page": 17,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0017\\crop_0016.png",
+      "text": "牙刷子 iᴀ13 ʃua45 tsɿ0 牙刷",
+      "code": "illegal-final",
+      "value": "ua",
+      "detail": "音节 ʃua45 的韵母不合法"
+    },
+    {
+      "page": 17,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0017\\crop_0045.png",
+      "text": "垫被 tir'pei?l 褥子",
+      "code": "missing-syllable",
+      "value": "tir'pei?l",
+      "detail": "没有可解析音节"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0002.png",
+      "text": "把缸子 pᴀ44 kãn33 tsɿ0 糖瓷茶红Tte儿的",
+      "code": "illegal-tone",
+      "value": "44",
+      "detail": "音节 pᴀ44 的声调不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0003.png",
+      "text": "瓮坛 uən45 tãnl3 烧水罐时灶边烧水用的铁键",
+      "code": "illegal-final",
+      "value": "ãnl",
+      "detail": "音节 tãnl3 的韵母不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0003.png",
+      "text": "瓮坛 uən45 tãnl3 烧水罐时灶边烧水用的铁键",
+      "code": "illegal-tone",
+      "value": "3",
+      "detail": "音节 tãnl3 的声调不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0010.png",
+      "text": "吊壶 tiɑu45 ful3",
+      "code": "illegal-final",
+      "value": "ul",
+      "detail": "音节 ful3 的韵母不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0010.png",
+      "text": "吊壶 tiɑu45 ful3",
+      "code": "illegal-tone",
+      "value": "3",
+      "detail": "音节 ful3 的声调不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0021.png",
+      "text": "吹火筒 to\"yei2xo*²ton13",
+      "code": "unparsed",
+      "value": "to\"xo*²",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0021.png",
+      "text": "吹火筒 to\"yei2xo*²ton13",
+      "code": "illegal-tone",
+      "value": "2",
+      "detail": "音节 yei2 的声调不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0021.png",
+      "text": "吹火筒 to\"yei2xo*²ton13",
+      "code": "illegal-final",
+      "value": "on",
+      "detail": "音节 ton13 的韵母不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0044.png",
+      "text": "调羹 tiau13 kən33",
+      "code": "illegal-final",
+      "value": "iau",
+      "detail": "音节 tiau13 的韵母不合法"
+    },
+    {
+      "page": 18,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0018\\crop_0054.png",
+      "text": "沥箕 1i24 tɕi33",
+      "code": "unparsed",
+      "value": "1",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 19,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0009.png",
+      "text": "筷子 kʰuᴀi45 tsɿ0",
+      "code": "illegal-final",
+      "value": "uᴀi",
+      "detail": "音节 kʰuᴀi45 的韵母不合法"
+    },
+    {
+      "page": 19,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0011.png",
+      "text": "筷笼子 kʰuai45 loŋ13 tsɿ0 筷笼",
+      "code": "illegal-final",
+      "value": "oŋ",
+      "detail": "音节 loŋ13 的韵母不合法"
+    },
+    {
+      "page": 19,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0014.png",
+      "text": "浆糊 tɕiaŋ33 Φu13 糊",
+      "code": "unparsed",
+      "value": "Φ",
+      "detail": "存在无法解析字符"
+    },
+    {
+      "page": 19,
+      "crop_path": "e:\\changsha_tts\\data\\crops\\page_0019\\crop_0014.png",
+      "text": "浆糊 tɕiaŋ33 Φu13 糊",
+      "code": "illegal-final",
+      "value": "iaŋ",
+      "detail": "音节 tɕiaŋ33 的韵母不合法"
+    }
+  ],
+  "legal_initials": [
+    "tɕʰ",
+    "tʃʰ",
+    "tsʰ",
+    "pʰ",
+    "tʰ",
+    "kʰ",
+    "tɕ",
+    "tʃ",
+    "ts",
+    "p",
+    "m",
+    "f",
+    "t",
+    "n",
+    "l",
+    "ȵ",
+    "ɕ",
+    "ɸ",
+    "k",
+    "x",
+    "ŋ",
+    "s",
+    "z",
+    "ʃ"
+  ],
+  "legal_finals": [
+    "ai",
+    "ã",
+    "ãn",
+    "ei",
+    "ẽ",
+    "i",
+    "iai",
+    "iãn",
+    "in",
+    "io",
+    "iɑu",
+    "iɑŋ",
+    "iəu",
+    "iəŋ",
+    "iɛ",
+    "iɪ̃",
+    "ĩ",
+    "iᴀ",
+    "o",
+    "õ",
+    "u",
+    "uai",
+    "uãn",
+    "uei",
+    "uo",
+    "uõ",
+    "uɑŋ",
+    "uən",
+    "uəŋ",
+    "uɤ",
+    "ũ",
+    "uᴀ",
+    "y",
+    "yei",
+    "yẽ",
+    "yn",
+    "yɛ",
+    "ỹ",
+    "ɑ",
+    "ɑu",
+    "ɑŋ",
+    "ə",
+    "ən",
+    "əu",
+    "əŋ",
+    "ɛ",
+    "ɛ̃",
+    "ɤ",
+    "ɤ̃",
+    "ɪ̃",
+    "ɿ",
+    "ᴀ"
+  ],
+  "legal_tones": [
+    "0",
+    "13",
+    "24",
+    "31",
+    "33",
+    "42",
+    "45"
+  ]
+}

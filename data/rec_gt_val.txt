@@ -1,0 +1,86 @@
+img_000000.png	天 tʰi33
+img_000001.png	龙卷风 lən13 tɕy42 xən33 破坏性大的
+img_000002.png	太阳 tʰai45 iɑŋ13
+img_000003.png	毁窝子风 tɕiəu45 o33 tsɿ0 xən33 旋风小的
+img_000004.png	日头 zɿ24 təu13
+img_000005.png	刮风 kuᴀ24 xən33
+img_000006.png	当阳 tn33 in13 太阳地儿太阳照到的地方
+img_000007.png	起风 tɕʰi42 xən33
+img_000008.png	阴增 in33 tn45 背阴处太阳照不到的地方
+img_000009.png	顺风 ɕyn31 xən33
+img_000010.png	背阴 pei31 in33
+img_000011.png	斗风 təu42 xən33 逆风
+img_000012.png	月亮 yɛ24 lin31
+img_000013.png	晒 sai45
+img_000014.png	娥眉月 o13 mei13 yɛ24 农历初三初四的月亮
+img_000015.png	闪电 s42 ti45 名词
+img_000016.png	星 ɕin33 星星
+img_000017.png	扯闪 tsʰɤ42 s42 打闪动实斑语
+img_000018.png	扫把星 sɑu45 pᴀ42 ɕin33 彗星
+img_000019.png	雷 lei13
+img_000020.png	流星 liəu13 ɕin33
+img_000021.png	雷公 lei13 kəŋ33
+img_000022.png	天河 tʰi33 xo13 银河
+img_000023.png	打雷 tᴀ42 lei13
+img_000024.png	霞 ɕiᴀ13
+img_000025.png	炸雷 tsᴀ45 lei13 霹雳很响的雷
+img_000026.png	红霞 xən13 ɕiᴀ13
+img_000027.png	雨 y42
+img_000028.png	风 xən33
+img_000029.png	落雨 lo24 y42 下雨
+img_000030.png	细雨 ɕi45 y42 小雨
+img_000031.png	回潮 fei13 tsɑu13
+img_000032.png	大雨 tai31 y42
+img_000033.png	起潮 tɕʰi42 tsɑu13
+img_000034.png	暴雨 pɑu45 y42
+img_000035.png	云 yn13
+img_000036.png	麻喷子雨 mᴀ13 fən45 tsɿ0 y42 毛毛雨
+img_000037.png	黑云 xɤ24 yn13 乌云
+img_000038.png	麻麻雨 mᴀ13 mᴀ13 y42
+img_000039.png	罩子 tsɑu45 tsɿ0
+img_000040.png	毛雨子 mɑu13 y42 tsɿ0
+img_000041.png	雾 u31
+img_000042.png	雷阵雨 lei13 tsən45 y42
+img_000043.png	起罩子 tɕʰi42 tsɑu45 tsɿ0 起雾
+img_000044.png	虹 kn45
+img_000045.png	雨停干哒 y42 tin13 kn0 tᴀ0 停雨了
+img_000046.png	天狗吃太阳 tʰi33 kəu42 tɕʰiᴀ24 tʰai45
+img_000047.png	雪 ɕiɛ24
+img_000048.png	落雪 lo24 ɕiɛ24 下雪
+img_000049.png	天狗吃月亮 tʰi33 kəu42 tɕʰiᴀ24 yɛ24
+img_000050.png	雪子 ɕiɛ24 tsɿ42 雪珠拉状
+img_000051.png	泡雪 pʰɑu33 ɕiɛ24 鹅毛雪
+img_000052.png	地震 ti31 tsən45
+img_000053.png	鹅毛大雪 o13 mɑu13 tai31 ɕiɛ24
+img_000054.png	天干 tʰi33 kn33 旱
+img_000055.png	融 in13 化
+img_000056.png	遭干 tsɑu33 kn33
+img_000057.png	冰 pin33
+img_000058.png	淹 ŋn33
+img_000059.png	构凌 kəu45 lin31 结冰
+img_000060.png	大水 tai31 ɕyei42 洪水
+img_000061.png	下凌 xᴀ31 lin13
+img_000062.png	山洪 sn33 xən13
+img_000063.png	凌构子 lin13 kəu45 tsɿ0 冰凌屋输上往下垂挂的
+img_000064.png	天气 tʰi33 tɕʰi45
+img_000065.png	凌冰 lin31 pin33 冰锥地上降起的
+img_000066.png	晴 tɕin13
+img_000067.png	冰霍 pin33 pʰɑu45
+img_000068.png	晴天 tɕin13 tʰi33
+img_000069.png	苞子 pʰɑu45 tsɿ0
+img_000070.png	好天 xɑu42 tʰi33
+img_000071.png	霜 ʃun33
+img_000072.png	阴天子 in33 tʰi33 tsɿ0 阴天
+img_000073.png	打霜 tᴀ42 ʃun33
+img_000074.png	落雨天 lo24 y42 tʰi33 雨天
+img_000075.png	露水 ləu31 ɕyei42
+img_000076.png	连哒阴雨 li13 tᴀ0 in33 y42 连阴雨
+img_000077.png	打露水 tᴀ42 ləu31 ɕyei42 下露
+img_000078.png	开天 kʰai33 tʰi33
+img_000079.png	放晴 fn31 tɕin13
+img_000080.png	半截砖 p45 tɕʰiɛ24 tɕy33 砖头不完整的转
+img_000081.png	刨木花 pɑu31 mo24 fᴀ33 刨花
+img_000082.png	外后年 ŋn31 xəu31 ȵi13
+img_000083.png	苦栋子树 kʰu42 li45 tsɿ0 ɕy31 苦树
+img_000084.png	喇叭花 lᴀ31 pᴀ33 ɸᴀ33 牵牛花
+img_000085.png	褥被 zəu24 pei31

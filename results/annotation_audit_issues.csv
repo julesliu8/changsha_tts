@@ -1,0 +1,51 @@
+﻿page,crop_path,text,code,value,detail
+2,e:\changsha_tts\data\crops\page_0002\crop_0015.png,在=雨 tsai31 y42 淋雨,missing-syllable,=,没有可解析音节
+2,e:\changsha_tts\data\crops\page_0002\crop_0020.png,iãn13 日食,missing-ipa,,无法提取 IPA 字段
+2,e:\changsha_tts\data\crops\page_0002\crop_0024.png,liãn45 月食,missing-ipa,,无法提取 IPA 字段
+8,e:\changsha_tts\data\crops\page_0008\crop_0026.png,粪桶 fən45 tʰoŋ42,illegal-final,oŋ,音节 tʰoŋ42 的韵母不合法
+10,e:\changsha_tts\data\crops\page_0010\crop_0009.png,树杆 cy31 kãn42 树干,illegal-final,cy,音节 cy31 的韵母不合法
+10,e:\changsha_tts\data\crops\page_0010\crop_0009.png,树杆 cy31 kãn42 树干,illegal-initial-or-core,cy,音节核心 cy 无法按合法声母韵母切分
+10,e:\changsha_tts\data\crops\page_0010\crop_0015.png,树苑 cy31 təu33 树的根部统称,illegal-final,cy,音节 cy31 的韵母不合法
+10,e:\changsha_tts\data\crops\page_0010\crop_0015.png,树苑 cy31 təu33 树的根部统称,illegal-initial-or-core,cy,音节核心 cy 无法按合法声母韵母切分
+10,e:\changsha_tts\data\crops\page_0010\crop_0032.png,香椿树 ɕian33 tɕʰyn33 ɕy31 椿树,illegal-final,ian,音节 ɕian33 的韵母不合法
+10,e:\changsha_tts\data\crops\page_0010\crop_0036.png,棕叶子树 tsoŋ33 iɛ24 tsɿ0 ɕy31 棕榈树,illegal-final,oŋ,音节 tsoŋ33 的韵母不合法
+11,e:\changsha_tts\data\crops\page_0011\crop_0044.png,鸡爪子 tɕi33 tʃua42 tsɿ0,illegal-final,ua,音节 tʃua42 的韵母不合法
+12,e:\changsha_tts\data\crops\page_0012\crop_0011.png,鸭公（子）ŋᴀ24 kən33（tsɿ0）公鸭,missing-syllable,（,没有可解析音节
+12,e:\changsha_tts\data\crops\page_0012\crop_0013.png,鸭婆（子）ŋᴀ24 po13（tsɿ0）母鸭,missing-syllable,（,没有可解析音节
+12,e:\changsha_tts\data\crops\page_0012\crop_0024.png,牛绚 ȵiəu13 tau13 牵牛绳,illegal-final,au,音节 tau13 的韵母不合法
+12,e:\changsha_tts\data\crops\page_0012\crop_0031.png,"狗婆子 kau""pol'ts° 母狗生有过的雌列",missing-syllable,"kau""pol'ts°",没有可解析音节
+13,e:\changsha_tts\data\crops\page_0013\crop_0007.png,"猪槽 tey""tsau'’ 猪食槽",missing-syllable,"tey""tsau'’",没有可解析音节
+13,e:\changsha_tts\data\crops\page_0013\crop_0011.png,老虎 lau4-fu42,unparsed,-,存在无法解析字符
+13,e:\changsha_tts\data\crops\page_0013\crop_0011.png,老虎 lau4-fu42,illegal-final,au,音节 lau4 的韵母不合法
+13,e:\changsha_tts\data\crops\page_0013\crop_0011.png,老虎 lau4-fu42,illegal-tone,4,音节 lau4 的声调不合法
+13,e:\changsha_tts\data\crops\page_0013\crop_0012.png,麻雀子 ma'3tchio24ts°麻雀,unparsed,ma'3ts°,存在无法解析字符
+13,e:\changsha_tts\data\crops\page_0013\crop_0012.png,麻雀子 ma'3tchio24ts°麻雀,illegal-final,chio,音节 tchio24 的韵母不合法
+13,e:\changsha_tts\data\crops\page_0013\crop_0013.png,猴子xou'3ts°,missing-syllable,xou'3ts°,没有可解析音节
+13,e:\changsha_tts\data\crops\page_0013\crop_0021.png,狐狸 fu13 1i0,unparsed,1,存在无法解析字符
+13,e:\changsha_tts\data\crops\page_0013\crop_0037.png,檐老鼠 iɪ̃l3 lɑu42 ɕy42 蝙蝠,illegal-final,iɪ̃l,音节 iɪ̃l3 的韵母不合法
+13,e:\changsha_tts\data\crops\page_0013\crop_0037.png,檐老鼠 iɪ̃l3 lɑu42 ɕy42 蝙蝠,illegal-tone,3,音节 iɪ̃l3 的声调不合法
+13,e:\changsha_tts\data\crops\page_0013\crop_0037.png,檐老鼠 iɪ̃l3 lɑu42 ɕy42 蝙蝠,illegal-initial-or-core,iɪ̃l,音节核心 iɪ̃l 无法按合法声母韵母切分
+14,e:\changsha_tts\data\crops\page_0014\crop_0012.png,蜈蚣 u3 kən33,illegal-tone,3,音节 u3 的声调不合法
+14,e:\changsha_tts\data\crops\page_0014\crop_0025.png,辣子 xo24 1ᴀ24 tsɿ0 刺蛾幼虫,unparsed,1,存在无法解析字符
+14,e:\changsha_tts\data\crops\page_0014\crop_0046.png,tɕʰi33 tɕʰi33 蟋蟀,missing-ipa,,无法提取 IPA 字段
+14,e:\changsha_tts\data\crops\page_0014\crop_0052.png,"蚱子 tsA24man""sts°蚱",unparsed,"man""sts°",存在无法解析字符
+14,e:\changsha_tts\data\crops\page_0014\crop_0052.png,"蚱子 tsA24man""sts°蚱",illegal-final,A,音节 tsA24 的韵母不合法
+14,e:\changsha_tts\data\crops\page_0014\crop_0054.png,蝗虫 fãn13 tsoŋ13,illegal-final,oŋ,音节 tsoŋ13 的韵母不合法
+16,e:\changsha_tts\data\crops\page_0016\crop_0021.png,门槛 man13 kʰãn42,illegal-final,an,音节 man13 的韵母不合法
+16,e:\changsha_tts\data\crops\page_0016\crop_0041.png,sãn42 tən42 柱石性子下的基石,missing-ipa,,无法提取 IPA 字段
+17,e:\changsha_tts\data\crops\page_0017\crop_0016.png,牙刷子 iᴀ13 ʃua45 tsɿ0 牙刷,illegal-final,ua,音节 ʃua45 的韵母不合法
+17,e:\changsha_tts\data\crops\page_0017\crop_0045.png,垫被 tir'pei?l 褥子,missing-syllable,tir'pei?l,没有可解析音节
+18,e:\changsha_tts\data\crops\page_0018\crop_0002.png,把缸子 pᴀ44 kãn33 tsɿ0 糖瓷茶红Tte儿的,illegal-tone,44,音节 pᴀ44 的声调不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0003.png,瓮坛 uən45 tãnl3 烧水罐时灶边烧水用的铁键,illegal-final,ãnl,音节 tãnl3 的韵母不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0003.png,瓮坛 uən45 tãnl3 烧水罐时灶边烧水用的铁键,illegal-tone,3,音节 tãnl3 的声调不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0010.png,吊壶 tiɑu45 ful3,illegal-final,ul,音节 ful3 的韵母不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0010.png,吊壶 tiɑu45 ful3,illegal-tone,3,音节 ful3 的声调不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0021.png,"吹火筒 to""yei2xo*²ton13",unparsed,"to""xo*²",存在无法解析字符
+18,e:\changsha_tts\data\crops\page_0018\crop_0021.png,"吹火筒 to""yei2xo*²ton13",illegal-tone,2,音节 yei2 的声调不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0021.png,"吹火筒 to""yei2xo*²ton13",illegal-final,on,音节 ton13 的韵母不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0044.png,调羹 tiau13 kən33,illegal-final,iau,音节 tiau13 的韵母不合法
+18,e:\changsha_tts\data\crops\page_0018\crop_0054.png,沥箕 1i24 tɕi33,unparsed,1,存在无法解析字符
+19,e:\changsha_tts\data\crops\page_0019\crop_0009.png,筷子 kʰuᴀi45 tsɿ0,illegal-final,uᴀi,音节 kʰuᴀi45 的韵母不合法
+19,e:\changsha_tts\data\crops\page_0019\crop_0011.png,筷笼子 kʰuai45 loŋ13 tsɿ0 筷笼,illegal-final,oŋ,音节 loŋ13 的韵母不合法
+19,e:\changsha_tts\data\crops\page_0019\crop_0014.png,浆糊 tɕiaŋ33 Φu13 糊,unparsed,Φ,存在无法解析字符
+19,e:\changsha_tts\data\crops\page_0019\crop_0014.png,浆糊 tɕiaŋ33 Φu13 糊,illegal-final,iaŋ,音节 tɕiaŋ33 的韵母不合法

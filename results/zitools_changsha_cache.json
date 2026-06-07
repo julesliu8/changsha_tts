@@ -1,0 +1,10275 @@
+{
+  "一": [
+    {
+      "reading": "ɕi24",
+      "book_candidate": "ɕi24",
+      "source_char": "一",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "七": [
+    {
+      "reading": "tsʰi24",
+      "book_candidate": "tɕʰi24",
+      "source_char": "七",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "丈": [
+    {
+      "reading": "tʂan11",
+      "book_candidate": "tsãn31",
+      "source_char": "丈",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tʂan55",
+      "book_candidate": "tsãn45",
+      "source_char": "丈",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "三": [
+    {
+      "reading": "san33",
+      "book_candidate": "sãn33",
+      "source_char": "三",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "上": [
+    {
+      "reading": "ʂan11",
+      "book_candidate": "sãn31",
+      "source_char": "上",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ʂan55",
+      "book_candidate": "sãn45",
+      "source_char": "上",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "下": [
+    {
+      "reading": "xa11",
+      "book_candidate": "xᴀ31",
+      "source_char": "下",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕia11",
+      "book_candidate": "ɕiᴀ31",
+      "source_char": "下",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕia55",
+      "book_candidate": "ɕiᴀ45",
+      "source_char": "下",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "不": [
+    {
+      "reading": "pu24",
+      "book_candidate": "pu24",
+      "source_char": "不",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "世": [
+    {
+      "reading": "ʂʅ55",
+      "book_candidate": "sɿ45",
+      "source_char": "世",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "东": [
+    {
+      "reading": "toŋ33",
+      "book_candidate": "təŋ33",
+      "source_char": "東",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "丢": [
+    {
+      "reading": "tiəu33",
+      "book_candidate": "tiəu33",
+      "source_char": "丢",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "两": [
+    {
+      "reading": "lian41",
+      "book_candidate": "liãn42",
+      "source_char": "兩",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "个": [
+    {
+      "reading": "ko55",
+      "book_candidate": "ko45",
+      "source_char": "個",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "丫": [
+    {
+      "reading": "ŋa33",
+      "book_candidate": "ŋᴀ33",
+      "source_char": "丫",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "ia33",
+      "book_candidate": "iᴀ33",
+      "source_char": "丫",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "ŋa33",
+      "book_candidate": "ŋᴀ33",
+      "source_char": "椏",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "中": [
+    {
+      "reading": "tʂoŋ33",
+      "book_candidate": "tsəŋ33",
+      "source_char": "中",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tʂoŋ55",
+      "book_candidate": "tsəŋ45",
+      "source_char": "中",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "么": [
+    {
+      "reading": "iau33",
+      "book_candidate": "iɑu33",
+      "source_char": "么",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "mo41",
+      "book_candidate": "mo42",
+      "source_char": "麽",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "乌": [
+    {
+      "reading": "u33",
+      "book_candidate": "u33",
+      "source_char": "烏",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "乙": [
+    {
+      "reading": "ie24",
+      "book_candidate": "iɛ24",
+      "source_char": "乙",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "九": [
+    {
+      "reading": "tɕiəu41",
+      "book_candidate": "tɕiəu42",
+      "source_char": "九",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "乡": [
+    {
+      "reading": "ɕian33",
+      "book_candidate": "ɕiãn33",
+      "source_char": "鄉",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "书": [
+    {
+      "reading": "ɕy33",
+      "book_candidate": "ɕy33",
+      "source_char": "書",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "买": [
+    {
+      "reading": "mai41",
+      "book_candidate": "mai42",
+      "source_char": "買",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "事": [
+    {
+      "reading": "sɿ11",
+      "book_candidate": "sɿ31",
+      "source_char": "事",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "sɿ55",
+      "book_candidate": "sɿ45",
+      "source_char": "事",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "二": [
+    {
+      "reading": "ə11",
+      "book_candidate": "ɤ31",
+      "source_char": "二",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ə55",
+      "book_candidate": "ɤ45",
+      "source_char": "二",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "于": [
+    {
+      "reading": "y13",
+      "book_candidate": "y13",
+      "source_char": "于",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "y13",
+      "book_candidate": "y13",
+      "source_char": "於",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "云": [
+    {
+      "reading": "yn13",
+      "book_candidate": "yn13",
+      "source_char": "云",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "yn13",
+      "book_candidate": "yn13",
+      "source_char": "雲",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "五": [
+    {
+      "reading": "u41",
+      "book_candidate": "u42",
+      "source_char": "五",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "井": [
+    {
+      "reading": "tsin41",
+      "book_candidate": "tɕin42",
+      "source_char": "井",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "些": [
+    {
+      "reading": "sia33",
+      "book_candidate": "ɕiᴀ33",
+      "source_char": "些",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "sie33",
+      "book_candidate": "ɕiɛ33",
+      "source_char": "些",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "亮": [
+    {
+      "reading": "lian11",
+      "book_candidate": "liãn31",
+      "source_char": "亮",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "lian55",
+      "book_candidate": "liãn45",
+      "source_char": "亮",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "亲": [
+    {
+      "reading": "tsʰin33",
+      "book_candidate": "tɕʰin33",
+      "source_char": "親",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tsʰin55",
+      "book_candidate": "tɕʰin45",
+      "source_char": "親",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "人": [
+    {
+      "reading": "ʐən13",
+      "book_candidate": "zən13",
+      "source_char": "人",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "什": [
+    {
+      "reading": "ʂʅ24",
+      "book_candidate": "sɿ24",
+      "source_char": "什",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "今": [
+    {
+      "reading": "tɕin33",
+      "book_candidate": "tɕin33",
+      "source_char": "今",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "从": [
+    {
+      "reading": "tsʰoŋ33",
+      "book_candidate": "tsʰəŋ33",
+      "source_char": "從",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tsoŋ13",
+      "book_candidate": "tsəŋ13",
+      "source_char": "從",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "他": [
+    {
+      "reading": "tʰa33",
+      "book_candidate": "tʰᴀ33",
+      "source_char": "他",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "令": [
+    {
+      "reading": "lin55",
+      "book_candidate": "lin45",
+      "source_char": "令",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "以": [
+    {
+      "reading": "ɕi41",
+      "book_candidate": "ɕi42",
+      "source_char": "以",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "们": [],
+  "件": [
+    {
+      "reading": "tɕiẽ11",
+      "book_candidate": "tɕiɪ̃31",
+      "source_char": "件",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕiẽ55",
+      "book_candidate": "tɕiɪ̃45",
+      "source_char": "件",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "伏": [
+    {
+      "reading": "fu24",
+      "book_candidate": "fu24",
+      "source_char": "伏",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "伙": [
+    {
+      "reading": "xo41",
+      "book_candidate": "xo42",
+      "source_char": "夥",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "伞": [
+    {
+      "reading": "san41",
+      "book_candidate": "sãn42",
+      "source_char": "傘",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "伢": [
+    {
+      "reading": "ŋa13",
+      "book_candidate": "ŋᴀ13",
+      "source_char": "伢",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "伤": [
+    {
+      "reading": "ʂan33",
+      "book_candidate": "sãn33",
+      "source_char": "傷",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "伯": [
+    {
+      "reading": "pə24",
+      "book_candidate": "pɤ24",
+      "source_char": "伯",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "体": [
+    {
+      "reading": "tʰi41",
+      "book_candidate": "tʰi42",
+      "source_char": "體",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "何": [
+    {
+      "reading": "o13",
+      "book_candidate": "o13",
+      "source_char": "何",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "xo13",
+      "book_candidate": "xo13",
+      "source_char": "何",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "作": [
+    {
+      "reading": "tso24",
+      "book_candidate": "tso24",
+      "source_char": "作",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "你": [
+    {
+      "reading": "n41",
+      "book_candidate": "n42",
+      "source_char": "你",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "ȵi41",
+      "book_candidate": "ȵi42",
+      "source_char": "你",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "佬": [],
+  "侄": [
+    {
+      "reading": "tʂʅ24",
+      "book_candidate": "tsʅ24",
+      "source_char": "姪",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "侧": [
+    {
+      "reading": "tsə24",
+      "book_candidate": "tsɤ24",
+      "source_char": "側",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "信": [
+    {
+      "reading": "sin55",
+      "book_candidate": "ɕin45",
+      "source_char": "信",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "倔": [
+    {
+      "reading": "tɕye55",
+      "book_candidate": "tɕyɛ45",
+      "source_char": "倔",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "候": [
+    {
+      "reading": "xəu11",
+      "book_candidate": "xəu31",
+      "source_char": "候",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "xəu55",
+      "book_candidate": "xəu45",
+      "source_char": "候",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "偏": [
+    {
+      "reading": "pʰiẽ33",
+      "book_candidate": "pʰiɪ̃33",
+      "source_char": "偏",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "做": [
+    {
+      "reading": "tsəu55",
+      "book_candidate": "tsəu45",
+      "source_char": "做",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "停": [
+    {
+      "reading": "tin13",
+      "book_candidate": "tin13",
+      "source_char": "停",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "偷": [
+    {
+      "reading": "tʰəu33",
+      "book_candidate": "tʰəu33",
+      "source_char": "偷",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "傅": [
+    {
+      "reading": "fu55",
+      "book_candidate": "fu45",
+      "source_char": "傅",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "儿": [
+    {
+      "reading": "ə13",
+      "book_candidate": "ɤ13",
+      "source_char": "兒",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "元": [
+    {
+      "reading": "yẽ13",
+      "book_candidate": "yẽ13",
+      "source_char": "元",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "兄": [
+    {
+      "reading": "ɕioŋ33",
+      "book_candidate": "ɕioŋ33",
+      "source_char": "兄",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "先": [
+    {
+      "reading": "siẽ33",
+      "book_candidate": "ɕiɪ̃33",
+      "source_char": "先",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "光": [
+    {
+      "reading": "kuan33",
+      "book_candidate": "kuãn33",
+      "source_char": "光",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "兑": [
+    {
+      "reading": "tei55",
+      "book_candidate": "tei45",
+      "source_char": "兑",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "兔": [
+    {
+      "reading": "tʰəu55",
+      "book_candidate": "tʰəu45",
+      "source_char": "兔",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "全": [
+    {
+      "reading": "tsiẽ13",
+      "book_candidate": "tɕiɪ̃13",
+      "source_char": "全",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "八": [
+    {
+      "reading": "pa24",
+      "book_candidate": "pᴀ24",
+      "source_char": "八",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "公": [
+    {
+      "reading": "koŋ33",
+      "book_candidate": "kəŋ33",
+      "source_char": "公",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "六": [
+    {
+      "reading": "ləu24",
+      "book_candidate": "ləu24",
+      "source_char": "六",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "共": [
+    {
+      "reading": "koŋ55",
+      "book_candidate": "kəŋ45",
+      "source_char": "共",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "koŋ11",
+      "book_candidate": "kəŋ31",
+      "source_char": "共",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "具": [
+    {
+      "reading": "tɕy55",
+      "book_candidate": "tɕy45",
+      "source_char": "具",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "养": [
+    {
+      "reading": "ian41",
+      "book_candidate": "iãn42",
+      "source_char": "養",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "写": [
+    {
+      "reading": "sia41",
+      "book_candidate": "ɕiᴀ42",
+      "source_char": "寫",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "sie41",
+      "book_candidate": "ɕiɛ42",
+      "source_char": "寫",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "农": [
+    {
+      "reading": "loŋ13",
+      "book_candidate": "ləŋ13",
+      "source_char": "農",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "冠": [
+    {
+      "reading": "kõ33",
+      "book_candidate": "kõ33",
+      "source_char": "冠",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "kõ55",
+      "book_candidate": "kõ45",
+      "source_char": "冠",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "冬": [
+    {
+      "reading": "toŋ33",
+      "book_candidate": "təŋ33",
+      "source_char": "冬",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "冰": [
+    {
+      "reading": "pin33",
+      "book_candidate": "pin33",
+      "source_char": "冰",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "冲": [
+    {
+      "reading": "tʂʰoŋ55",
+      "book_candidate": "tsʰəŋ45",
+      "source_char": "衝",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tʂʰoŋ33",
+      "book_candidate": "tsʰəŋ33",
+      "source_char": "衝",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "凌": [
+    {
+      "reading": "lin13",
+      "book_candidate": "lin13",
+      "source_char": "凌",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "几": [
+    {
+      "reading": "tɕi33",
+      "book_candidate": "tɕi33",
+      "source_char": "几",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "tɕi33",
+      "book_candidate": "tɕi33",
+      "source_char": "幾",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "tɕi41",
+      "book_candidate": "tɕi42",
+      "source_char": "幾",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "凳": [
+    {
+      "reading": "tən55",
+      "book_candidate": "tən45",
+      "source_char": "凳",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "函": [
+    {
+      "reading": "xan13",
+      "book_candidate": "xãn13",
+      "source_char": "函",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "刀": [
+    {
+      "reading": "tau33",
+      "book_candidate": "tɑu33",
+      "source_char": "刀",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "分": [
+    {
+      "reading": "fən33",
+      "book_candidate": "fən33",
+      "source_char": "分",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "刘": [
+    {
+      "reading": "liəu13",
+      "book_candidate": "liəu13",
+      "source_char": "劉",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "初": [
+    {
+      "reading": "tsʰəu33",
+      "book_candidate": "tsʰəu33",
+      "source_char": "初",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "刨": [
+    {
+      "reading": "pau11",
+      "book_candidate": "pɑu31",
+      "source_char": "刨",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "别": [
+    {
+      "reading": "pʰie24",
+      "book_candidate": "pʰiɛ24",
+      "source_char": "别",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "刮": [
+    {
+      "reading": "kua24",
+      "book_candidate": "kuᴀ24",
+      "source_char": "刮",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "到": [
+    {
+      "reading": "tau55",
+      "book_candidate": "tɑu45",
+      "source_char": "到",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "制": [
+    {
+      "reading": "tʂʅ55",
+      "book_candidate": "tsʅ45",
+      "source_char": "制",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "刷": [
+    {
+      "reading": "ɕya55",
+      "book_candidate": "ɕya45",
+      "source_char": "刷",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕya24",
+      "book_candidate": "ɕya24",
+      "source_char": "刷",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "刺": [
+    {
+      "reading": "tsʰɿ55",
+      "book_candidate": "tsʰɿ45",
+      "source_char": "刺",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "剃": [
+    {
+      "reading": "tʰi55",
+      "book_candidate": "tʰi45",
+      "source_char": "剃",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "前": [
+    {
+      "reading": "tsiẽ13",
+      "book_candidate": "tɕiɪ̃13",
+      "source_char": "前",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "剩": [
+    {
+      "reading": "ʂən11",
+      "book_candidate": "sən31",
+      "source_char": "剩",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ʂən55",
+      "book_candidate": "sən45",
+      "source_char": "剩",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "剪": [
+    {
+      "reading": "tsiẽ41",
+      "book_candidate": "tɕiɪ̃42",
+      "source_char": "剪",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "割": [
+    {
+      "reading": "kə55",
+      "book_candidate": "kɤ45",
+      "source_char": "割",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ko24",
+      "book_candidate": "ko24",
+      "source_char": "割",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "劈": [
+    {
+      "reading": "pʰia24",
+      "book_candidate": "pʰiᴀ24",
+      "source_char": "劈",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "pʰi24",
+      "book_candidate": "pʰi24",
+      "source_char": "劈",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "募": [
+    {
+      "reading": "mo55",
+      "book_candidate": "mo45",
+      "source_char": "募",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "匙": [],
+  "匠": [
+    {
+      "reading": "tsian11",
+      "book_candidate": "tɕiãn31",
+      "source_char": "匠",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tsian55",
+      "book_candidate": "tɕiãn45",
+      "source_char": "匠",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "医": [
+    {
+      "reading": "ɕi33",
+      "book_candidate": "ɕi33",
+      "source_char": "醫",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "十": [
+    {
+      "reading": "ʂʅ24",
+      "book_candidate": "sɿ24",
+      "source_char": "十",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "升": [
+    {
+      "reading": "ʂən33",
+      "book_candidate": "sən33",
+      "source_char": "升",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "午": [
+    {
+      "reading": "u41",
+      "book_candidate": "u42",
+      "source_char": "午",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "半": [
+    {
+      "reading": "põ55",
+      "book_candidate": "põ45",
+      "source_char": "半",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "单": [
+    {
+      "reading": "tan33",
+      "book_candidate": "tãn33",
+      "source_char": "單",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "ʂə̃55",
+      "book_candidate": "sə̃45",
+      "source_char": "單",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "卖": [
+    {
+      "reading": "mai55",
+      "book_candidate": "mai45",
+      "source_char": "賣",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "南": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "南",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "博": [
+    {
+      "reading": "po24",
+      "book_candidate": "po24",
+      "source_char": "博",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "印": [
+    {
+      "reading": "in55",
+      "book_candidate": "in45",
+      "source_char": "印",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "卵": [
+    {
+      "reading": "lõ41",
+      "book_candidate": "lõ42",
+      "source_char": "卵",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "卷": [
+    {
+      "reading": "tɕyẽ55",
+      "book_candidate": "tɕyẽ45",
+      "source_char": "卷",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "历": [
+    {
+      "reading": "li24",
+      "book_candidate": "li24",
+      "source_char": "曆",
+      "tone_name": "入聲",
+      "mapped": false
+    },
+    {
+      "reading": "li24",
+      "book_candidate": "li24",
+      "source_char": "歷",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "厉": [
+    {
+      "reading": "li55",
+      "book_candidate": "li45",
+      "source_char": "厲",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "厢": [
+    {
+      "reading": "sian33",
+      "book_candidate": "ɕiãn33",
+      "source_char": "厢",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "厨": [
+    {
+      "reading": "tɕy13",
+      "book_candidate": "tɕy13",
+      "source_char": "厨",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "去": [
+    {
+      "reading": "kə55",
+      "book_candidate": "kɤ45",
+      "source_char": "去",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕʰy55",
+      "book_candidate": "tɕʰy45",
+      "source_char": "去",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "叉": [
+    {
+      "reading": "tsʰa33",
+      "book_candidate": "tsʰᴀ33",
+      "source_char": "叉",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "友": [
+    {
+      "reading": "iəu41",
+      "book_candidate": "iəu42",
+      "source_char": "友",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "双": [
+    {
+      "reading": "ɕyan33",
+      "book_candidate": "ɕyãn33",
+      "source_char": "雙",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "发": [
+    {
+      "reading": "fa24",
+      "book_candidate": "fᴀ24",
+      "source_char": "發",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "fa24",
+      "book_candidate": "fᴀ24",
+      "source_char": "髮",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "叔": [
+    {
+      "reading": "ʂəu24",
+      "book_candidate": "səu24",
+      "source_char": "叔",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "口": [
+    {
+      "reading": "kʰəu41",
+      "book_candidate": "kʰəu42",
+      "source_char": "口",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "只": [
+    {
+      "reading": "tʂʅ41",
+      "book_candidate": "tsʅ42",
+      "source_char": "只",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "隻",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂʅ24",
+      "book_candidate": "tsʅ24",
+      "source_char": "隻",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "叫": [
+    {
+      "reading": "tɕiau55",
+      "book_candidate": "tɕiɑu45",
+      "source_char": "叫",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "叭": [],
+  "台": [
+    {
+      "reading": "tai13",
+      "book_candidate": "tai13",
+      "source_char": "臺",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "右": [
+    {
+      "reading": "iəu11",
+      "book_candidate": "iəu31",
+      "source_char": "右",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "iəu55",
+      "book_candidate": "iəu45",
+      "source_char": "右",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "叶": [
+    {
+      "reading": "ie24",
+      "book_candidate": "iɛ24",
+      "source_char": "葉",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "号": [
+    {
+      "reading": "xau13",
+      "book_candidate": "xɑu13",
+      "source_char": "號",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "xau55",
+      "book_candidate": "xɑu45",
+      "source_char": "號",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "xau11",
+      "book_candidate": "xɑu31",
+      "source_char": "號",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "司": [
+    {
+      "reading": "sɿ33",
+      "book_candidate": "sɿ33",
+      "source_char": "司",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "吃": [
+    {
+      "reading": "tɕʰia24",
+      "book_candidate": "tɕʰiᴀ24",
+      "source_char": "吃",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕʰi24",
+      "book_candidate": "tɕʰi24",
+      "source_char": "吃",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "合": [
+    {
+      "reading": "xo24",
+      "book_candidate": "xo24",
+      "source_char": "合",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "吊": [],
+  "同": [
+    {
+      "reading": "toŋ13",
+      "book_candidate": "təŋ13",
+      "source_char": "同",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "名": [
+    {
+      "reading": "min13",
+      "book_candidate": "min13",
+      "source_char": "名",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "后": [
+    {
+      "reading": "xəu55",
+      "book_candidate": "xəu45",
+      "source_char": "后",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "xəu11",
+      "book_candidate": "xəu31",
+      "source_char": "後",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "xəu55",
+      "book_candidate": "xəu45",
+      "source_char": "後",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "吸": [
+    {
+      "reading": "tɕi24",
+      "book_candidate": "tɕi24",
+      "source_char": "吸",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "吹": [
+    {
+      "reading": "tɕʰyei33",
+      "book_candidate": "tɕʰyei33",
+      "source_char": "吹",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "呵": [
+    {
+      "reading": "o55",
+      "book_candidate": "o45",
+      "source_char": "呵",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "xo33",
+      "book_candidate": "xo33",
+      "source_char": "呵",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "咙": [],
+  "咧": [],
+  "哇": [
+    {
+      "reading": "ua33",
+      "book_candidate": "uᴀ33",
+      "source_char": "哇",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "ua41",
+      "book_candidate": "uᴀ42",
+      "source_char": "哇",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "哈": [],
+  "哑": [
+    {
+      "reading": "ŋa41",
+      "book_candidate": "ŋᴀ42",
+      "source_char": "啞",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "ia41",
+      "book_candidate": "iᴀ42",
+      "source_char": "啞",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "哒": [],
+  "哥": [
+    {
+      "reading": "ko33",
+      "book_candidate": "ko33",
+      "source_char": "哥",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "哩": [],
+  "哪": [
+    {
+      "reading": "lai41",
+      "book_candidate": "lai42",
+      "source_char": "哪",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "la41",
+      "book_candidate": "lᴀ42",
+      "source_char": "哪",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "唧": [
+    {
+      "reading": "tsi55",
+      "book_candidate": "tɕi45",
+      "source_char": "唧",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "啄": [
+    {
+      "reading": "tʂa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "啄",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂo24",
+      "book_candidate": "tso24",
+      "source_char": "啄",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "啮": [],
+  "啰": [
+    {
+      "reading": "lo33",
+      "book_candidate": "lo33",
+      "source_char": "囉",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "喂": [],
+  "喇": [
+    {
+      "reading": "la11",
+      "book_candidate": "lᴀ31",
+      "source_char": "喇",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "喉": [
+    {
+      "reading": "xəu13",
+      "book_candidate": "xəu13",
+      "source_char": "喉",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "喔": [],
+  "喜": [
+    {
+      "reading": "ɕi41",
+      "book_candidate": "ɕi42",
+      "source_char": "喜",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "喵": [
+    {
+      "reading": "miau33",
+      "book_candidate": "miɑu33",
+      "source_char": "喵",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "喷": [
+    {
+      "reading": "pʰoŋ33",
+      "book_candidate": "pʰəŋ33",
+      "source_char": "噴",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "fən55",
+      "book_candidate": "fən45",
+      "source_char": "噴",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "pʰoŋ55",
+      "book_candidate": "pʰəŋ45",
+      "source_char": "噴",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "pʰoŋ11",
+      "book_candidate": "pʰəŋ31",
+      "source_char": "噴",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "嗓": [
+    {
+      "reading": "san41",
+      "book_candidate": "sãn42",
+      "source_char": "嗓",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "嘴": [
+    {
+      "reading": "tsei41",
+      "book_candidate": "tsei42",
+      "source_char": "嘴",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "器": [
+    {
+      "reading": "tɕʰi55",
+      "book_candidate": "tɕʰi45",
+      "source_char": "器",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "四": [
+    {
+      "reading": "sɿ55",
+      "book_candidate": "sɿ45",
+      "source_char": "四",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "回": [
+    {
+      "reading": "fei13",
+      "book_candidate": "fei13",
+      "source_char": "回",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "团": [
+    {
+      "reading": "tõ13",
+      "book_candidate": "tõ13",
+      "source_char": "團",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "tõ13",
+      "book_candidate": "tõ13",
+      "source_char": "糰",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "围": [
+    {
+      "reading": "uei13",
+      "book_candidate": "uei13",
+      "source_char": "圍",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "土": [
+    {
+      "reading": "tʰəu41",
+      "book_candidate": "tʰəu42",
+      "source_char": "土",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "在": [
+    {
+      "reading": "tsai11",
+      "book_candidate": "tsai31",
+      "source_char": "在",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "təu11",
+      "book_candidate": "təu31",
+      "source_char": "在",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tsai55",
+      "book_candidate": "tsai45",
+      "source_char": "在",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "地": [
+    {
+      "reading": "ti11",
+      "book_candidate": "ti31",
+      "source_char": "地",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ti55",
+      "book_candidate": "ti45",
+      "source_char": "地",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "圳": [
+    {
+      "reading": "tɕyn55",
+      "book_candidate": "tɕyn45",
+      "source_char": "圳",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "场": [
+    {
+      "reading": "tʂan13",
+      "book_candidate": "tsãn13",
+      "source_char": "場",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "圻": [],
+  "坏": [
+    {
+      "reading": "fai11",
+      "book_candidate": "fai31",
+      "source_char": "壞",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "fai55",
+      "book_candidate": "fai45",
+      "source_char": "壞",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "坐": [
+    {
+      "reading": "tso11",
+      "book_candidate": "tso31",
+      "source_char": "坐",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tso55",
+      "book_candidate": "tso45",
+      "source_char": "坐",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "块": [
+    {
+      "reading": "kʰuai41",
+      "book_candidate": "kʰuᴀi42",
+      "source_char": "塊",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "坛": [
+    {
+      "reading": "tan13",
+      "book_candidate": "tãn13",
+      "source_char": "壇",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tan13",
+      "book_candidate": "tãn13",
+      "source_char": "罈",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "坝": [
+    {
+      "reading": "pa55",
+      "book_candidate": "pᴀ45",
+      "source_char": "壩",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "坡": [
+    {
+      "reading": "pʰo33",
+      "book_candidate": "pʰo33",
+      "source_char": "坡",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "坨": [],
+  "坳": [
+    {
+      "reading": "ŋau55",
+      "book_candidate": "ŋɑu45",
+      "source_char": "坳",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "垄": [],
+  "垛": [],
+  "垢": [],
+  "垫": [
+    {
+      "reading": "tiẽ11",
+      "book_candidate": "tiɪ̃31",
+      "source_char": "墊",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tiẽ55",
+      "book_candidate": "tiɪ̃45",
+      "source_char": "墊",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "城": [
+    {
+      "reading": "tʂən13",
+      "book_candidate": "tsən13",
+      "source_char": "城",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "基": [
+    {
+      "reading": "tɕi33",
+      "book_candidate": "tɕi33",
+      "source_char": "基",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "堂": [
+    {
+      "reading": "tan13",
+      "book_candidate": "tãn13",
+      "source_char": "堂",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "堆": [
+    {
+      "reading": "tei33",
+      "book_candidate": "tei33",
+      "source_char": "堆",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "堤": [
+    {
+      "reading": "ti13",
+      "book_candidate": "ti13",
+      "source_char": "堤",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "塔": [
+    {
+      "reading": "tʰa24",
+      "book_candidate": "tʰᴀ24",
+      "source_char": "塔",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "塘": [
+    {
+      "reading": "tan13",
+      "book_candidate": "tãn13",
+      "source_char": "塘",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "墙": [
+    {
+      "reading": "tsian13",
+      "book_candidate": "tɕiãn13",
+      "source_char": "牆",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "增": [
+    {
+      "reading": "tsən33",
+      "book_candidate": "tsən33",
+      "source_char": "增",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "墨": [
+    {
+      "reading": "mə55",
+      "book_candidate": "mɤ45",
+      "source_char": "墨",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "mə24",
+      "book_candidate": "mɤ24",
+      "source_char": "墨",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "壁": [
+    {
+      "reading": "pia24",
+      "book_candidate": "piᴀ24",
+      "source_char": "壁",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "pi24",
+      "book_candidate": "pi24",
+      "source_char": "壁",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "壕": [],
+  "声": [
+    {
+      "reading": "ʂən33",
+      "book_candidate": "sən33",
+      "source_char": "聲",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "壳": [
+    {
+      "reading": "kʰo24",
+      "book_candidate": "kʰo24",
+      "source_char": "殼",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "壶": [
+    {
+      "reading": "fu13",
+      "book_candidate": "fu13",
+      "source_char": "壺",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "夏": [
+    {
+      "reading": "ɕia55",
+      "book_candidate": "ɕiᴀ45",
+      "source_char": "夏",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕia11",
+      "book_candidate": "ɕiᴀ31",
+      "source_char": "夏",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "外": [
+    {
+      "reading": "ŋai11",
+      "book_candidate": "ŋai31",
+      "source_char": "外",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "uai11",
+      "book_candidate": "uᴀi31",
+      "source_char": "外",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "uai55",
+      "book_candidate": "uᴀi45",
+      "source_char": "外",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "多": [
+    {
+      "reading": "to33",
+      "book_candidate": "to33",
+      "source_char": "多",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "夜": [
+    {
+      "reading": "ia11",
+      "book_candidate": "iᴀ31",
+      "source_char": "夜",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ie11",
+      "book_candidate": "iɛ31",
+      "source_char": "夜",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ie55",
+      "book_candidate": "iɛ45",
+      "source_char": "夜",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "大": [
+    {
+      "reading": "ta55",
+      "book_candidate": "tᴀ45",
+      "source_char": "大",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tai11",
+      "book_candidate": "tai31",
+      "source_char": "大",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "天": [
+    {
+      "reading": "tʰiẽ33",
+      "book_candidate": "tʰiɪ̃33",
+      "source_char": "天",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "太": [
+    {
+      "reading": "tʰai55",
+      "book_candidate": "tʰai45",
+      "source_char": "太",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "夫": [
+    {
+      "reading": "fu33",
+      "book_candidate": "fu33",
+      "source_char": "夫",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "头": [
+    {
+      "reading": "təu13",
+      "book_candidate": "təu13",
+      "source_char": "頭",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "夹": [
+    {
+      "reading": "ka24",
+      "book_candidate": "kᴀ24",
+      "source_char": "夾",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia24",
+      "book_candidate": "tɕiᴀ24",
+      "source_char": "夾",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "ka24",
+      "book_candidate": "kᴀ24",
+      "source_char": "裌",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia24",
+      "book_candidate": "tɕiᴀ24",
+      "source_char": "裌",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "套": [
+    {
+      "reading": "tʰau55",
+      "book_candidate": "tʰɑu45",
+      "source_char": "套",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "女": [
+    {
+      "reading": "ȵy41",
+      "book_candidate": "ȵy42",
+      "source_char": "女",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "奶": [
+    {
+      "reading": "lai41",
+      "book_candidate": "lai42",
+      "source_char": "奶",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "好": [
+    {
+      "reading": "xau41",
+      "book_candidate": "xɑu42",
+      "source_char": "好",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "xau55",
+      "book_candidate": "xɑu45",
+      "source_char": "好",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "妇": [
+    {
+      "reading": "fu55",
+      "book_candidate": "fu45",
+      "source_char": "婦",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "妈": [
+    {
+      "reading": "ma33",
+      "book_candidate": "mᴀ33",
+      "source_char": "媽",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "妹": [
+    {
+      "reading": "mei11",
+      "book_candidate": "mei31",
+      "source_char": "妹",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "mei55",
+      "book_candidate": "mei45",
+      "source_char": "妹",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "姆": [
+    {
+      "reading": "m33",
+      "book_candidate": "m33",
+      "source_char": "姆",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "姊": [
+    {
+      "reading": "tsɿ41",
+      "book_candidate": "tsɿ42",
+      "source_char": "姊",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "姐": [
+    {
+      "reading": "tsia41",
+      "book_candidate": "tɕiᴀ42",
+      "source_char": "姐",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tsie41",
+      "book_candidate": "tɕiɛ42",
+      "source_char": "姐",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "姑": [
+    {
+      "reading": "ku33",
+      "book_candidate": "ku33",
+      "source_char": "姑",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "姨": [
+    {
+      "reading": "ɕi13",
+      "book_candidate": "ɕi13",
+      "source_char": "姨",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "娘": [
+    {
+      "reading": "ȵian13",
+      "book_candidate": "ȵiãn13",
+      "source_char": "娘",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "娥": [],
+  "婆": [
+    {
+      "reading": "po13",
+      "book_candidate": "po13",
+      "source_char": "婆",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "婚": [
+    {
+      "reading": "fən33",
+      "book_candidate": "fən33",
+      "source_char": "婚",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "婶": [
+    {
+      "reading": "ʂən41",
+      "book_candidate": "sən42",
+      "source_char": "嬸",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "婿": [],
+  "媳": [
+    {
+      "reading": "si24",
+      "book_candidate": "ɕi24",
+      "source_char": "媳",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "嫁": [
+    {
+      "reading": "ka55",
+      "book_candidate": "kᴀ45",
+      "source_char": "嫁",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia55",
+      "book_candidate": "tɕiᴀ45",
+      "source_char": "嫁",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "嫂": [
+    {
+      "reading": "sau41",
+      "book_candidate": "sɑu42",
+      "source_char": "嫂",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "嫉": [],
+  "嫔": [],
+  "嫩": [
+    {
+      "reading": "lən11",
+      "book_candidate": "lən31",
+      "source_char": "嫩",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "lən55",
+      "book_candidate": "lən45",
+      "source_char": "嫩",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "子": [
+    {
+      "reading": "tsɿ41",
+      "book_candidate": "tsɿ42",
+      "source_char": "子",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "孔": [
+    {
+      "reading": "kʰoŋ41",
+      "book_candidate": "kʰəŋ42",
+      "source_char": "孔",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "字": [
+    {
+      "reading": "tsɿ11",
+      "book_candidate": "tsɿ31",
+      "source_char": "字",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tsɿ55",
+      "book_candidate": "tsɿ45",
+      "source_char": "字",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "孙": [
+    {
+      "reading": "sən33",
+      "book_candidate": "sən33",
+      "source_char": "孫",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "季": [
+    {
+      "reading": "tɕi55",
+      "book_candidate": "tɕi45",
+      "source_char": "季",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "学": [
+    {
+      "reading": "ɕio24",
+      "book_candidate": "ɕio24",
+      "source_char": "學",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "孩": [
+    {
+      "reading": "xai13",
+      "book_candidate": "xai13",
+      "source_char": "孩",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "官": [
+    {
+      "reading": "kõ33",
+      "book_candidate": "kõ33",
+      "source_char": "官",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "宛": [
+    {
+      "reading": "õ41",
+      "book_candidate": "õ42",
+      "source_char": "宛",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "宝": [
+    {
+      "reading": "pau41",
+      "book_candidate": "pɑu42",
+      "source_char": "寶",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "客": [
+    {
+      "reading": "kʰə24",
+      "book_candidate": "kʰɤ24",
+      "source_char": "客",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "害": [
+    {
+      "reading": "xai11",
+      "book_candidate": "xai31",
+      "source_char": "害",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "xai55",
+      "book_candidate": "xai45",
+      "source_char": "害",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "宵": [
+    {
+      "reading": "siau33",
+      "book_candidate": "ɕiɑu33",
+      "source_char": "宵",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "家": [
+    {
+      "reading": "ka33",
+      "book_candidate": "kᴀ33",
+      "source_char": "家",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia33",
+      "book_candidate": "tɕiᴀ33",
+      "source_char": "家",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "寄": [
+    {
+      "reading": "tɕi55",
+      "book_candidate": "tɕi45",
+      "source_char": "寄",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "寒": [
+    {
+      "reading": "xan13",
+      "book_candidate": "xãn13",
+      "source_char": "寒",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "寡": [
+    {
+      "reading": "kua41",
+      "book_candidate": "kuᴀ42",
+      "source_char": "寡",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "小": [
+    {
+      "reading": "siau41",
+      "book_candidate": "ɕiɑu42",
+      "source_char": "小",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "尔": [
+    {
+      "reading": "ə41",
+      "book_candidate": "ɤ42",
+      "source_char": "爾",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "尖": [
+    {
+      "reading": "tsiẽ33",
+      "book_candidate": "tɕiɪ̃33",
+      "source_char": "尖",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "尘": [
+    {
+      "reading": "tʂən13",
+      "book_candidate": "tsən13",
+      "source_char": "塵",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "尾": [
+    {
+      "reading": "uei41",
+      "book_candidate": "uei42",
+      "source_char": "尾",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "尿": [
+    {
+      "reading": "ȵiau11",
+      "book_candidate": "ȵiɑu31",
+      "source_char": "尿",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "屁": [
+    {
+      "reading": "pʰi55",
+      "book_candidate": "pʰi45",
+      "source_char": "屁",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "屉": [
+    {
+      "reading": "tʰi55",
+      "book_candidate": "tʰi45",
+      "source_char": "屉",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "屋": [
+    {
+      "reading": "u24",
+      "book_candidate": "u24",
+      "source_char": "屋",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "屌": [],
+  "屎": [
+    {
+      "reading": "ʂʅ41",
+      "book_candidate": "sɿ42",
+      "source_char": "屎",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "屑": [
+    {
+      "reading": "sie24",
+      "book_candidate": "ɕiɛ24",
+      "source_char": "屑",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "属": [
+    {
+      "reading": "ʂəu24",
+      "book_candidate": "səu24",
+      "source_char": "屬",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "山": [
+    {
+      "reading": "san33",
+      "book_candidate": "sãn33",
+      "source_char": "山",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "岛": [
+    {
+      "reading": "tau41",
+      "book_candidate": "tɑu42",
+      "source_char": "島",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "岭": [
+    {
+      "reading": "lin41",
+      "book_candidate": "lin42",
+      "source_char": "嶺",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "岳": [
+    {
+      "reading": "io24",
+      "book_candidate": "io24",
+      "source_char": "岳",
+      "tone_name": "入聲",
+      "mapped": false
+    },
+    {
+      "reading": "io24",
+      "book_candidate": "io24",
+      "source_char": "嶽",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "岸": [
+    {
+      "reading": "ŋan11",
+      "book_candidate": "ŋãn31",
+      "source_char": "岸",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ŋan55",
+      "book_candidate": "ŋãn45",
+      "source_char": "岸",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "峰": [
+    {
+      "reading": "xoŋ33",
+      "book_candidate": "xən33",
+      "source_char": "峯",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "崽": [
+    {
+      "reading": "tsai41",
+      "book_candidate": "tsai42",
+      "source_char": "崽",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "工": [
+    {
+      "reading": "koŋ33",
+      "book_candidate": "kəŋ33",
+      "source_char": "工",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "左": [
+    {
+      "reading": "tso41",
+      "book_candidate": "tso42",
+      "source_char": "左",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "巴": [
+    {
+      "reading": "pa33",
+      "book_candidate": "pᴀ33",
+      "source_char": "巴",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "巷": [
+    {
+      "reading": "xan11",
+      "book_candidate": "xãn31",
+      "source_char": "巷",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "xan55",
+      "book_candidate": "xãn45",
+      "source_char": "巷",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "巾": [
+    {
+      "reading": "tɕin33",
+      "book_candidate": "tɕin33",
+      "source_char": "巾",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "布": [
+    {
+      "reading": "pu55",
+      "book_candidate": "pu45",
+      "source_char": "布",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "师": [
+    {
+      "reading": "sɿ33",
+      "book_candidate": "sɿ33",
+      "source_char": "師",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "帐": [
+    {
+      "reading": "tʂan55",
+      "book_candidate": "tsãn45",
+      "source_char": "帳",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "帘": [
+    {
+      "reading": "liẽ13",
+      "book_candidate": "liɪ̃13",
+      "source_char": "簾",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "帚": [
+    {
+      "reading": "tʂəu41",
+      "book_candidate": "tsəu42",
+      "source_char": "帚",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "带": [
+    {
+      "reading": "tai55",
+      "book_candidate": "tai45",
+      "source_char": "帶",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "席": [
+    {
+      "reading": "si24",
+      "book_candidate": "ɕi24",
+      "source_char": "席",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "干": [
+    {
+      "reading": "kan33",
+      "book_candidate": "kãn33",
+      "source_char": "乾",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tɕiẽ13",
+      "book_candidate": "tɕiɪ̃13",
+      "source_char": "乾",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "kan55",
+      "book_candidate": "kãn45",
+      "source_char": "幹",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "平": [
+    {
+      "reading": "pin13",
+      "book_candidate": "pin13",
+      "source_char": "平",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "年": [
+    {
+      "reading": "ȵiẽ13",
+      "book_candidate": "ȵiɪ̃13",
+      "source_char": "年",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "幽": [
+    {
+      "reading": "iəu33",
+      "book_candidate": "iəu33",
+      "source_char": "幽",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "床": [
+    {
+      "reading": "tɕyan13",
+      "book_candidate": "tɕyãn13",
+      "source_char": "牀",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "底": [
+    {
+      "reading": "ti41",
+      "book_candidate": "ti42",
+      "source_char": "底",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "座": [
+    {
+      "reading": "tso11",
+      "book_candidate": "tso31",
+      "source_char": "座",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "to11",
+      "book_candidate": "to31",
+      "source_char": "座",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tso55",
+      "book_candidate": "tso45",
+      "source_char": "座",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "开": [
+    {
+      "reading": "kʰai33",
+      "book_candidate": "kʰai33",
+      "source_char": "開",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "引": [
+    {
+      "reading": "in41",
+      "book_candidate": "in42",
+      "source_char": "引",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "弟": [
+    {
+      "reading": "ti11",
+      "book_candidate": "ti31",
+      "source_char": "弟",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ti55",
+      "book_candidate": "ti45",
+      "source_char": "弟",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "强": [
+    {
+      "reading": "tɕian13",
+      "book_candidate": "tɕiãn13",
+      "source_char": "强",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tɕʰian41",
+      "book_candidate": "tɕʰiãn42",
+      "source_char": "强",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "当": [
+    {
+      "reading": "tan33",
+      "book_candidate": "tãn33",
+      "source_char": "當",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tan55",
+      "book_candidate": "tãn45",
+      "source_char": "當",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "录": [
+    {
+      "reading": "ləu24",
+      "book_candidate": "ləu24",
+      "source_char": "録",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "形": [
+    {
+      "reading": "ɕin13",
+      "book_candidate": "ɕin13",
+      "source_char": "形",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "往": [
+    {
+      "reading": "uan41",
+      "book_candidate": "uãn42",
+      "source_char": "往",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "徒": [
+    {
+      "reading": "təu13",
+      "book_candidate": "təu13",
+      "source_char": "徒",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "得": [
+    {
+      "reading": "tə24",
+      "book_candidate": "tɤ24",
+      "source_char": "得",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "心": [
+    {
+      "reading": "sin33",
+      "book_candidate": "ɕin33",
+      "source_char": "心",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "患": [
+    {
+      "reading": "xõ55",
+      "book_candidate": "xõ45",
+      "source_char": "患",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "悬": [
+    {
+      "reading": "ɕyẽ13",
+      "book_candidate": "ɕyẽ13",
+      "source_char": "懸",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "惠": [
+    {
+      "reading": "fei55",
+      "book_candidate": "fei45",
+      "source_char": "惠",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "意": [
+    {
+      "reading": "ɕi55",
+      "book_candidate": "ɕi45",
+      "source_char": "意",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "成": [
+    {
+      "reading": "tʂən13",
+      "book_candidate": "tsən13",
+      "source_char": "成",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "我": [
+    {
+      "reading": "ŋo41",
+      "book_candidate": "ŋo42",
+      "source_char": "我",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "或": [
+    {
+      "reading": "xo24",
+      "book_candidate": "xo24",
+      "source_char": "或",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "戚": [
+    {
+      "reading": "tsʰi24",
+      "book_candidate": "tɕʰi24",
+      "source_char": "戚",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "截": [
+    {
+      "reading": "tsʰie24",
+      "book_candidate": "tɕʰiɛ24",
+      "source_char": "截",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "房": [
+    {
+      "reading": "fan13",
+      "book_candidate": "fãn13",
+      "source_char": "房",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "所": [
+    {
+      "reading": "so41",
+      "book_candidate": "so42",
+      "source_char": "所",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "扁": [
+    {
+      "reading": "piẽ41",
+      "book_candidate": "piɪ̃42",
+      "source_char": "扁",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "手": [
+    {
+      "reading": "ʂəu41",
+      "book_candidate": "səu42",
+      "source_char": "手",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "才": [
+    {
+      "reading": "tsai13",
+      "book_candidate": "tsai13",
+      "source_char": "才",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "tsai13",
+      "book_candidate": "tsai13",
+      "source_char": "纔",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "扎": [
+    {
+      "reading": "tsa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "紮",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "扒": [
+    {
+      "reading": "pa13",
+      "book_candidate": "pᴀ13",
+      "source_char": "扒",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "打": [
+    {
+      "reading": "ta41",
+      "book_candidate": "tᴀ42",
+      "source_char": "打",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "扦": [],
+  "扫": [
+    {
+      "reading": "sau41",
+      "book_candidate": "sɑu42",
+      "source_char": "掃",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "sau55",
+      "book_candidate": "sɑu45",
+      "source_char": "掃",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "扯": [
+    {
+      "reading": "tʂʰa41",
+      "book_candidate": "tsʰᴀ42",
+      "source_char": "扯",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂʰə41",
+      "book_candidate": "tsʰɤ42",
+      "source_char": "扯",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "扳": [
+    {
+      "reading": "pan33",
+      "book_candidate": "pãn33",
+      "source_char": "扳",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "把": [
+    {
+      "reading": "pa41",
+      "book_candidate": "pᴀ42",
+      "source_char": "把",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "折": [
+    {
+      "reading": "tʂə24",
+      "book_candidate": "tsɤ24",
+      "source_char": "折",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "ʂə24",
+      "book_candidate": "sɤ24",
+      "source_char": "折",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "抠": [
+    {
+      "reading": "kʰəu33",
+      "book_candidate": "kʰəu33",
+      "source_char": "摳",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "ŋəu33",
+      "book_candidate": "ŋəu33",
+      "source_char": "摳",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "披": [
+    {
+      "reading": "pʰi33",
+      "book_candidate": "pʰi33",
+      "source_char": "披",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "抱": [
+    {
+      "reading": "pau11",
+      "book_candidate": "pɑu31",
+      "source_char": "抱",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "pau55",
+      "book_candidate": "pɑu45",
+      "source_char": "抱",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "抵": [
+    {
+      "reading": "ti41",
+      "book_candidate": "ti42",
+      "source_char": "抵",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "抹": [
+    {
+      "reading": "ma24",
+      "book_candidate": "mᴀ24",
+      "source_char": "抹",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "抽": [
+    {
+      "reading": "tʂʰəu33",
+      "book_candidate": "tsʰəu33",
+      "source_char": "抽",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "担": [
+    {
+      "reading": "tan33",
+      "book_candidate": "tãn33",
+      "source_char": "擔",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tan55",
+      "book_candidate": "tãn45",
+      "source_char": "擔",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "拐": [
+    {
+      "reading": "kuai41",
+      "book_candidate": "kuᴀi42",
+      "source_char": "拐",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "拖": [
+    {
+      "reading": "tʰo33",
+      "book_candidate": "tʰo33",
+      "source_char": "拖",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "拜": [
+    {
+      "reading": "pai55",
+      "book_candidate": "pai45",
+      "source_char": "拜",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "拟": [
+    {
+      "reading": "ȵi41",
+      "book_candidate": "ȵi42",
+      "source_char": "擬",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "拳": [
+    {
+      "reading": "tɕyẽ13",
+      "book_candidate": "tɕyẽ13",
+      "source_char": "拳",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "指": [
+    {
+      "reading": "tʂʅ41",
+      "book_candidate": "tsʅ42",
+      "source_char": "指",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂʅ24",
+      "book_candidate": "tsʅ24",
+      "source_char": "指",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "挑": [
+    {
+      "reading": "tʰiau33",
+      "book_candidate": "tʰiɑu33",
+      "source_char": "挑",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "挖": [
+    {
+      "reading": "ua33",
+      "book_candidate": "uᴀ33",
+      "source_char": "挖",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "ua24",
+      "book_candidate": "uᴀ24",
+      "source_char": "挖",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "振": [
+    {
+      "reading": "tʂən55",
+      "book_candidate": "tsən45",
+      "source_char": "振",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "捞": [
+    {
+      "reading": "lau33",
+      "book_candidate": "lɑu33",
+      "source_char": "撈",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "换": [
+    {
+      "reading": "xõ11",
+      "book_candidate": "xõ31",
+      "source_char": "换",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "xõ55",
+      "book_candidate": "xõ45",
+      "source_char": "换",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "排": [
+    {
+      "reading": "pai13",
+      "book_candidate": "pai13",
+      "source_char": "排",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "接": [
+    {
+      "reading": "tsie24",
+      "book_candidate": "tɕiɛ24",
+      "source_char": "接",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "推": [
+    {
+      "reading": "tʰei33",
+      "book_candidate": "tʰei33",
+      "source_char": "推",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "措": [
+    {
+      "reading": "tsʰo55",
+      "book_candidate": "tsʰo45",
+      "source_char": "措",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "掸": [
+    {
+      "reading": "tan41",
+      "book_candidate": "tãn42",
+      "source_char": "撣",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "掺": [],
+  "描": [
+    {
+      "reading": "miau13",
+      "book_candidate": "miɑu13",
+      "source_char": "描",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "提": [
+    {
+      "reading": "tia13",
+      "book_candidate": "tiᴀ13",
+      "source_char": "提",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "ti13",
+      "book_candidate": "ti13",
+      "source_char": "提",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "插": [
+    {
+      "reading": "tsʰa55",
+      "book_candidate": "tsʰᴀ45",
+      "source_char": "插",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tsʰa24",
+      "book_candidate": "tsʰᴀ24",
+      "source_char": "插",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tsa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "插",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "搓": [
+    {
+      "reading": "tsʰo33",
+      "book_candidate": "tsʰo33",
+      "source_char": "搓",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "搭": [
+    {
+      "reading": "ta24",
+      "book_candidate": "tᴀ24",
+      "source_char": "搭",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "摇": [
+    {
+      "reading": "iau13",
+      "book_candidate": "iɑu13",
+      "source_char": "摇",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "摘": [
+    {
+      "reading": "tsə24",
+      "book_candidate": "tsɤ24",
+      "source_char": "摘",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "撒": [
+    {
+      "reading": "sai41",
+      "book_candidate": "sai42",
+      "source_char": "撒",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "sa41",
+      "book_candidate": "sᴀ42",
+      "source_char": "撒",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "播": [
+    {
+      "reading": "po55",
+      "book_candidate": "po45",
+      "source_char": "播",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "擂": [
+    {
+      "reading": "lei13",
+      "book_candidate": "lei13",
+      "source_char": "擂",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "擦": [
+    {
+      "reading": "tsʰa24",
+      "book_candidate": "tsʰᴀ24",
+      "source_char": "擦",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "收": [
+    {
+      "reading": "ʂəu33",
+      "book_candidate": "səu33",
+      "source_char": "收",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "放": [
+    {
+      "reading": "fan55",
+      "book_candidate": "fãn45",
+      "source_char": "放",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "教": [
+    {
+      "reading": "kau55",
+      "book_candidate": "kɑu45",
+      "source_char": "教",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕiau55",
+      "book_candidate": "tɕiɑu45",
+      "source_char": "教",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "敲": [
+    {
+      "reading": "kʰau33",
+      "book_candidate": "kʰɑu33",
+      "source_char": "敲",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tɕʰiau33",
+      "book_candidate": "tɕʰiɑu33",
+      "source_char": "敲",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "整": [
+    {
+      "reading": "kən41",
+      "book_candidate": "kən42",
+      "source_char": "整",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂən41",
+      "book_candidate": "tsən42",
+      "source_char": "整",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "斑": [
+    {
+      "reading": "pan33",
+      "book_candidate": "pãn33",
+      "source_char": "斑",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "斗": [
+    {
+      "reading": "təu41",
+      "book_candidate": "təu42",
+      "source_char": "斗",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "təu55",
+      "book_candidate": "təu45",
+      "source_char": "鬥",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "断": [
+    {
+      "reading": "tõ11",
+      "book_candidate": "tõ31",
+      "source_char": "斷",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tõ55",
+      "book_candidate": "tõ45",
+      "source_char": "斷",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "新": [
+    {
+      "reading": "sin33",
+      "book_candidate": "ɕin33",
+      "source_char": "新",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "方": [
+    {
+      "reading": "fan33",
+      "book_candidate": "fãn33",
+      "source_char": "方",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "旋": [
+    {
+      "reading": "siẽ13",
+      "book_candidate": "ɕiɪ̃13",
+      "source_char": "旋",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tsiẽ11",
+      "book_candidate": "tɕiɪ̃31",
+      "source_char": "旋",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "无": [
+    {
+      "reading": "u13",
+      "book_candidate": "u13",
+      "source_char": "無",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "日": [
+    {
+      "reading": "ʐʅ24",
+      "book_candidate": "zʅ24",
+      "source_char": "日",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "ȵi24",
+      "book_candidate": "ȵi24",
+      "source_char": "日",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "早": [
+    {
+      "reading": "tsau41",
+      "book_candidate": "tsɑu42",
+      "source_char": "早",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "旱": [
+    {
+      "reading": "xai55",
+      "book_candidate": "xai45",
+      "source_char": "旱",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "xan55",
+      "book_candidate": "xãn45",
+      "source_char": "旱",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "时": [
+    {
+      "reading": "ʂʅ13",
+      "book_candidate": "sɿ13",
+      "source_char": "時",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "明": [
+    {
+      "reading": "min13",
+      "book_candidate": "min13",
+      "source_char": "明",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "星": [
+    {
+      "reading": "sin33",
+      "book_candidate": "ɕin33",
+      "source_char": "星",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "映": [
+    {
+      "reading": "in55",
+      "book_candidate": "in45",
+      "source_char": "映",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "春": [
+    {
+      "reading": "tɕʰyn33",
+      "book_candidate": "tɕʰyn33",
+      "source_char": "春",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "昨": [
+    {
+      "reading": "tso13",
+      "book_candidate": "tso13",
+      "source_char": "昨",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "是": [
+    {
+      "reading": "ʂʅ11",
+      "book_candidate": "sɿ31",
+      "source_char": "是",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ʂʅ55",
+      "book_candidate": "sɿ45",
+      "source_char": "是",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "昼": [
+    {
+      "reading": "tʂəu55",
+      "book_candidate": "tsəu45",
+      "source_char": "晝",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "晒": [
+    {
+      "reading": "sai55",
+      "book_candidate": "sai45",
+      "source_char": "曬",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "晚": [
+    {
+      "reading": "uan41",
+      "book_candidate": "uãn42",
+      "source_char": "晚",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "晨": [
+    {
+      "reading": "ʂən13",
+      "book_candidate": "sən13",
+      "source_char": "晨",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "晴": [
+    {
+      "reading": "tsin13",
+      "book_candidate": "tɕin13",
+      "source_char": "晴",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "暴": [
+    {
+      "reading": "pau55",
+      "book_candidate": "pɑu45",
+      "source_char": "暴",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "更": [
+    {
+      "reading": "kən33",
+      "book_candidate": "kən33",
+      "source_char": "更",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "kən55",
+      "book_candidate": "kən45",
+      "source_char": "更",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "最": [],
+  "月": [
+    {
+      "reading": "ye24",
+      "book_candidate": "yɛ24",
+      "source_char": "月",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "朋": [
+    {
+      "reading": "poŋ13",
+      "book_candidate": "pəŋ13",
+      "source_char": "朋",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "期": [
+    {
+      "reading": "tɕi13",
+      "book_candidate": "tɕi13",
+      "source_char": "期",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "木": [
+    {
+      "reading": "mo24",
+      "book_candidate": "mo24",
+      "source_char": "木",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "未": [
+    {
+      "reading": "uei11",
+      "book_candidate": "uei31",
+      "source_char": "未",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "uei55",
+      "book_candidate": "uei45",
+      "source_char": "未",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "末": [
+    {
+      "reading": "mo33",
+      "book_candidate": "mo33",
+      "source_char": "末",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "mo24",
+      "book_candidate": "mo24",
+      "source_char": "末",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "本": [
+    {
+      "reading": "pən41",
+      "book_candidate": "pən42",
+      "source_char": "本",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "朵": [
+    {
+      "reading": "to41",
+      "book_candidate": "to42",
+      "source_char": "朵",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "机": [
+    {
+      "reading": "tɕi33",
+      "book_candidate": "tɕi33",
+      "source_char": "機",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "杀": [
+    {
+      "reading": "sa24",
+      "book_candidate": "sᴀ24",
+      "source_char": "殺",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "杂": [
+    {
+      "reading": "tsa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "雜",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "杆": [],
+  "杉": [
+    {
+      "reading": "sa33",
+      "book_candidate": "sᴀ33",
+      "source_char": "杉",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "杏": [
+    {
+      "reading": "ɕin55",
+      "book_candidate": "ɕin45",
+      "source_char": "杏",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "村": [
+    {
+      "reading": "tsʰən33",
+      "book_candidate": "tsʰən33",
+      "source_char": "村",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "条": [
+    {
+      "reading": "tiau13",
+      "book_candidate": "tiɑu13",
+      "source_char": "條",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "来": [
+    {
+      "reading": "lai13",
+      "book_candidate": "lai13",
+      "source_char": "來",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "杨": [
+    {
+      "reading": "ian13",
+      "book_candidate": "iãn13",
+      "source_char": "楊",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "杯": [
+    {
+      "reading": "pei33",
+      "book_candidate": "pei33",
+      "source_char": "杯",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "松": [
+    {
+      "reading": "tsoŋ13",
+      "book_candidate": "tsəŋ13",
+      "source_char": "松",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "soŋ33",
+      "book_candidate": "səŋ33",
+      "source_char": "松",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "板": [
+    {
+      "reading": "pan41",
+      "book_candidate": "pãn42",
+      "source_char": "板",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "构": [
+    {
+      "reading": "kəu55",
+      "book_candidate": "kəu45",
+      "source_char": "構",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "枕": [
+    {
+      "reading": "tʂən41",
+      "book_candidate": "tsən42",
+      "source_char": "枕",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "果": [
+    {
+      "reading": "ko41",
+      "book_candidate": "ko42",
+      "source_char": "果",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "枫": [
+    {
+      "reading": "xoŋ33",
+      "book_candidate": "xən33",
+      "source_char": "楓",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "架": [
+    {
+      "reading": "ka55",
+      "book_candidate": "kᴀ45",
+      "source_char": "架",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia55",
+      "book_candidate": "tɕiᴀ45",
+      "source_char": "架",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "柏": [
+    {
+      "reading": "pə24",
+      "book_candidate": "pɤ24",
+      "source_char": "柏",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "染": [
+    {
+      "reading": "yẽ41",
+      "book_candidate": "yẽ42",
+      "source_char": "染",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "柜": [
+    {
+      "reading": "kuei11",
+      "book_candidate": "kuei31",
+      "source_char": "櫃",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "柠": [],
+  "柱": [
+    {
+      "reading": "tɕy11",
+      "book_candidate": "tɕy31",
+      "source_char": "柱",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕy55",
+      "book_candidate": "tɕy45",
+      "source_char": "柱",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "柳": [
+    {
+      "reading": "liəu41",
+      "book_candidate": "liəu42",
+      "source_char": "柳",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "柴": [
+    {
+      "reading": "tsai13",
+      "book_candidate": "tsai13",
+      "source_char": "柴",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "栀": [
+    {
+      "reading": "tʂʅ33",
+      "book_candidate": "tsʅ33",
+      "source_char": "栀",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "栋": [
+    {
+      "reading": "toŋ55",
+      "book_candidate": "təŋ45",
+      "source_char": "棟",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "栏": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "欄",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "树": [
+    {
+      "reading": "ɕy11",
+      "book_candidate": "ɕy31",
+      "source_char": "樹",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕy55",
+      "book_candidate": "ɕy45",
+      "source_char": "樹",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "栗": [
+    {
+      "reading": "li24",
+      "book_candidate": "li24",
+      "source_char": "栗",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "样": [
+    {
+      "reading": "ian11",
+      "book_candidate": "iãn31",
+      "source_char": "樣",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ian55",
+      "book_candidate": "iãn45",
+      "source_char": "樣",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "根": [
+    {
+      "reading": "kən33",
+      "book_candidate": "kən33",
+      "source_char": "根",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "栽": [
+    {
+      "reading": "tsai33",
+      "book_candidate": "tsai33",
+      "source_char": "栽",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "桂": [
+    {
+      "reading": "kuei55",
+      "book_candidate": "kuei45",
+      "source_char": "桂",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "桃": [
+    {
+      "reading": "tau13",
+      "book_candidate": "tɑu13",
+      "source_char": "桃",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "框": [],
+  "案": [
+    {
+      "reading": "ŋan55",
+      "book_candidate": "ŋãn45",
+      "source_char": "案",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "桌": [
+    {
+      "reading": "tso24",
+      "book_candidate": "tso24",
+      "source_char": "桌",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "桐": [
+    {
+      "reading": "toŋ13",
+      "book_candidate": "təŋ13",
+      "source_char": "桐",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "桑": [
+    {
+      "reading": "san33",
+      "book_candidate": "sãn33",
+      "source_char": "桑",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "档": [],
+  "桩": [
+    {
+      "reading": "tɕyan33",
+      "book_candidate": "tɕyãn33",
+      "source_char": "樁",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "桶": [
+    {
+      "reading": "tʰoŋ41",
+      "book_candidate": "tʰəŋ42",
+      "source_char": "桶",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "梁": [
+    {
+      "reading": "lian13",
+      "book_candidate": "liãn13",
+      "source_char": "梁",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "梅": [
+    {
+      "reading": "mei13",
+      "book_candidate": "mei13",
+      "source_char": "梅",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "梢": [
+    {
+      "reading": "sau33",
+      "book_candidate": "sɑu33",
+      "source_char": "梢",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "梯": [
+    {
+      "reading": "tʰi33",
+      "book_candidate": "tʰi33",
+      "source_char": "梯",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "梳": [
+    {
+      "reading": "səu33",
+      "book_candidate": "səu33",
+      "source_char": "梳",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "棉": [
+    {
+      "reading": "miẽ13",
+      "book_candidate": "miɪ̃13",
+      "source_char": "棉",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "棍": [
+    {
+      "reading": "kuən55",
+      "book_candidate": "kuən45",
+      "source_char": "棍",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "棒": [
+    {
+      "reading": "pan55",
+      "book_candidate": "pãn45",
+      "source_char": "棒",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "棕": [],
+  "椅": [
+    {
+      "reading": "ɕi41",
+      "book_candidate": "ɕi42",
+      "source_char": "椅",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "植": [
+    {
+      "reading": "tʂʅ24",
+      "book_candidate": "tsʅ24",
+      "source_char": "植",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "椒": [
+    {
+      "reading": "tsiau33",
+      "book_candidate": "tɕiɑu33",
+      "source_char": "椒",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "椿": [],
+  "楠": [],
+  "楼": [
+    {
+      "reading": "ləu13",
+      "book_candidate": "ləu13",
+      "source_char": "樓",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "概": [
+    {
+      "reading": "kʰai55",
+      "book_candidate": "kʰai45",
+      "source_char": "概",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "榆": [
+    {
+      "reading": "y13",
+      "book_candidate": "y13",
+      "source_char": "榆",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "榨": [
+    {
+      "reading": "tsa55",
+      "book_candidate": "tsᴀ45",
+      "source_char": "榨",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "槌": [
+    {
+      "reading": "tɕyei13",
+      "book_candidate": "tɕyei13",
+      "source_char": "槌",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "槛": [],
+  "槽": [
+    {
+      "reading": "tsau13",
+      "book_candidate": "tsɑu13",
+      "source_char": "槽",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "樟": [
+    {
+      "reading": "tʂan33",
+      "book_candidate": "tsãn33",
+      "source_char": "樟",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "模": [
+    {
+      "reading": "mo13",
+      "book_candidate": "mo13",
+      "source_char": "模",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "横": [
+    {
+      "reading": "fən13",
+      "book_candidate": "fən13",
+      "source_char": "横",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "uan11",
+      "book_candidate": "uãn31",
+      "source_char": "横",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "橡": [
+    {
+      "reading": "sian55",
+      "book_candidate": "ɕiãn45",
+      "source_char": "橡",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "檀": [
+    {
+      "reading": "tan13",
+      "book_candidate": "tãn13",
+      "source_char": "檀",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "檐": [],
+  "正": [
+    {
+      "reading": "tʂən33",
+      "book_candidate": "tsən33",
+      "source_char": "正",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tʂən55",
+      "book_candidate": "tsən45",
+      "source_char": "正",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "段": [
+    {
+      "reading": "tõ11",
+      "book_candidate": "tõ31",
+      "source_char": "段",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tõ55",
+      "book_candidate": "tõ45",
+      "source_char": "段",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "毁": [
+    {
+      "reading": "fei41",
+      "book_candidate": "fei42",
+      "source_char": "毁",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "母": [
+    {
+      "reading": "mo41",
+      "book_candidate": "mo42",
+      "source_char": "母",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "毛": [
+    {
+      "reading": "mau13",
+      "book_candidate": "mɑu13",
+      "source_char": "毛",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "毯": [
+    {
+      "reading": "tʰan41",
+      "book_candidate": "tʰãn42",
+      "source_char": "毯",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "民": [
+    {
+      "reading": "min13",
+      "book_candidate": "min13",
+      "source_char": "民",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "气": [
+    {
+      "reading": "tɕʰi55",
+      "book_candidate": "tɕʰi45",
+      "source_char": "氣",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "水": [
+    {
+      "reading": "ɕyei41",
+      "book_candidate": "ɕyei42",
+      "source_char": "水",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "汇": [
+    {
+      "reading": "fei11",
+      "book_candidate": "fei31",
+      "source_char": "匯",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "fei55",
+      "book_candidate": "fei45",
+      "source_char": "匯",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "fei11",
+      "book_candidate": "fei31",
+      "source_char": "彙",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "fei55",
+      "book_candidate": "fei45",
+      "source_char": "彙",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "汊": [
+    {
+      "reading": "tsʰa55",
+      "book_candidate": "tsʰᴀ45",
+      "source_char": "汊",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "汗": [
+    {
+      "reading": "xan11",
+      "book_candidate": "xãn31",
+      "source_char": "汗",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "xan55",
+      "book_candidate": "xãn45",
+      "source_char": "汗",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "江": [
+    {
+      "reading": "tɕian33",
+      "book_candidate": "tɕiãn33",
+      "source_char": "江",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "污": [
+    {
+      "reading": "u33",
+      "book_candidate": "u33",
+      "source_char": "污",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "汤": [
+    {
+      "reading": "tʰan33",
+      "book_candidate": "tʰãn33",
+      "source_char": "湯",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "沁": [],
+  "沙": [
+    {
+      "reading": "sa33",
+      "book_candidate": "sᴀ33",
+      "source_char": "沙",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "沟": [
+    {
+      "reading": "kəu33",
+      "book_candidate": "kəu33",
+      "source_char": "溝",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "沥": [],
+  "河": [
+    {
+      "reading": "xo13",
+      "book_candidate": "xo13",
+      "source_char": "河",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "油": [
+    {
+      "reading": "iəu13",
+      "book_candidate": "iəu13",
+      "source_char": "油",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "泉": [
+    {
+      "reading": "tsiẽ13",
+      "book_candidate": "tɕiɪ̃13",
+      "source_char": "泉",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "泡": [
+    {
+      "reading": "pʰau33",
+      "book_candidate": "pʰɑu33",
+      "source_char": "泡",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "pʰau55",
+      "book_candidate": "pʰɑu45",
+      "source_char": "泡",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "泥": [
+    {
+      "reading": "ȵi13",
+      "book_candidate": "ȵi13",
+      "source_char": "泥",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "泪": [
+    {
+      "reading": "lei55",
+      "book_candidate": "lei45",
+      "source_char": "淚",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "泻": [
+    {
+      "reading": "sia55",
+      "book_candidate": "ɕiᴀ45",
+      "source_char": "瀉",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "sie24",
+      "book_candidate": "ɕiɛ24",
+      "source_char": "瀉",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "洋": [
+    {
+      "reading": "ian13",
+      "book_candidate": "iãn13",
+      "source_char": "洋",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "洒": [
+    {
+      "reading": "sai41",
+      "book_candidate": "sai42",
+      "source_char": "灑",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "洗": [
+    {
+      "reading": "si41",
+      "book_candidate": "ɕi42",
+      "source_char": "洗",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "洞": [
+    {
+      "reading": "toŋ11",
+      "book_candidate": "təŋ31",
+      "source_char": "洞",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "toŋ55",
+      "book_candidate": "təŋ45",
+      "source_char": "洞",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "洪": [
+    {
+      "reading": "xoŋ13",
+      "book_candidate": "xən13",
+      "source_char": "洪",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "洲": [
+    {
+      "reading": "tʂəu33",
+      "book_candidate": "tsəu33",
+      "source_char": "洲",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "流": [
+    {
+      "reading": "liəu13",
+      "book_candidate": "liəu13",
+      "source_char": "流",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "浆": [
+    {
+      "reading": "tsian33",
+      "book_candidate": "tɕiãn33",
+      "source_char": "漿",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "浑": [
+    {
+      "reading": "fən33",
+      "book_candidate": "fən33",
+      "source_char": "渾",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "浪": [
+    {
+      "reading": "lan11",
+      "book_candidate": "lãn31",
+      "source_char": "浪",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "lan55",
+      "book_candidate": "lãn45",
+      "source_char": "浪",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "浮": [
+    {
+      "reading": "pau13",
+      "book_candidate": "pɑu13",
+      "source_char": "浮",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "xəu13",
+      "book_candidate": "xəu13",
+      "source_char": "浮",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "海": [
+    {
+      "reading": "xai41",
+      "book_candidate": "xai42",
+      "source_char": "海",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "消": [
+    {
+      "reading": "siau33",
+      "book_candidate": "ɕiɑu33",
+      "source_char": "消",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "涕": [
+    {
+      "reading": "tʰi55",
+      "book_candidate": "tʰi45",
+      "source_char": "涕",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "涧": [],
+  "涮": [
+    {
+      "reading": "san55",
+      "book_candidate": "sãn45",
+      "source_char": "涮",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕyan55",
+      "book_candidate": "ɕyãn45",
+      "source_char": "涮",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "淹": [
+    {
+      "reading": "iẽ33",
+      "book_candidate": "iɪ̃33",
+      "source_char": "淹",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "清": [
+    {
+      "reading": "tsʰin33",
+      "book_candidate": "tɕʰin33",
+      "source_char": "清",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "渠": [
+    {
+      "reading": "tɕy13",
+      "book_candidate": "tɕy13",
+      "source_char": "渠",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "渡": [
+    {
+      "reading": "təu11",
+      "book_candidate": "təu31",
+      "source_char": "渡",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "təu55",
+      "book_candidate": "təu45",
+      "source_char": "渡",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "渣": [
+    {
+      "reading": "tsa33",
+      "book_candidate": "tsᴀ33",
+      "source_char": "渣",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "湖": [
+    {
+      "reading": "fu13",
+      "book_candidate": "fu13",
+      "source_char": "湖",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "溪": [
+    {
+      "reading": "ɕi33",
+      "book_candidate": "ɕi33",
+      "source_char": "溪",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "滩": [
+    {
+      "reading": "tʰan33",
+      "book_candidate": "tʰãn33",
+      "source_char": "灘",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "漏": [
+    {
+      "reading": "ləu11",
+      "book_candidate": "ləu31",
+      "source_char": "漏",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ləu55",
+      "book_candidate": "ləu45",
+      "source_char": "漏",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "潮": [
+    {
+      "reading": "tʂau13",
+      "book_candidate": "tsɑu13",
+      "source_char": "潮",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "灌": [
+    {
+      "reading": "kõ55",
+      "book_candidate": "kõ45",
+      "source_char": "灌",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "火": [
+    {
+      "reading": "xo41",
+      "book_candidate": "xo42",
+      "source_char": "火",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "灯": [
+    {
+      "reading": "tən33",
+      "book_candidate": "tən33",
+      "source_char": "燈",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "灰": [
+    {
+      "reading": "fei33",
+      "book_candidate": "fei33",
+      "source_char": "灰",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "灶": [
+    {
+      "reading": "tsau55",
+      "book_candidate": "tsɑu45",
+      "source_char": "竈",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "炉": [
+    {
+      "reading": "ləu13",
+      "book_candidate": "ləu13",
+      "source_char": "爐",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "炊": [
+    {
+      "reading": "tsʰei33",
+      "book_candidate": "tsʰei33",
+      "source_char": "炊",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "炭": [
+    {
+      "reading": "tʰan55",
+      "book_candidate": "tʰãn45",
+      "source_char": "炭",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "炸": [
+    {
+      "reading": "tsa55",
+      "book_candidate": "tsᴀ45",
+      "source_char": "炸",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "烂": [
+    {
+      "reading": "lan11",
+      "book_candidate": "lãn31",
+      "source_char": "爛",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "lan55",
+      "book_candidate": "lãn45",
+      "source_char": "爛",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "烘": [
+    {
+      "reading": "xoŋ33",
+      "book_candidate": "xən33",
+      "source_char": "烘",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "烙": [
+    {
+      "reading": "lo55",
+      "book_candidate": "lo45",
+      "source_char": "烙",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "烛": [
+    {
+      "reading": "tʂəu24",
+      "book_candidate": "tsəu24",
+      "source_char": "燭",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "烟": [
+    {
+      "reading": "iẽ33",
+      "book_candidate": "iɪ̃33",
+      "source_char": "煙",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "烫": [
+    {
+      "reading": "tʰan55",
+      "book_candidate": "tʰãn45",
+      "source_char": "燙",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "热": [
+    {
+      "reading": "ye24",
+      "book_candidate": "yɛ24",
+      "source_char": "熱",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "煤": [
+    {
+      "reading": "mei13",
+      "book_candidate": "mei13",
+      "source_char": "煤",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "燕": [
+    {
+      "reading": "iẽ55",
+      "book_candidate": "iɪ̃45",
+      "source_char": "燕",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "爪": [
+    {
+      "reading": "tsau41",
+      "book_candidate": "tsɑu42",
+      "source_char": "爪",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕya41",
+      "book_candidate": "tɕya42",
+      "source_char": "爪",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "爬": [
+    {
+      "reading": "pa13",
+      "book_candidate": "pᴀ13",
+      "source_char": "爬",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "父": [
+    {
+      "reading": "fu55",
+      "book_candidate": "fu45",
+      "source_char": "父",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "爷": [
+    {
+      "reading": "ia13",
+      "book_candidate": "iᴀ13",
+      "source_char": "爺",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "ie13",
+      "book_candidate": "iɛ13",
+      "source_char": "爺",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "爸": [
+    {
+      "reading": "pa24",
+      "book_candidate": "pᴀ24",
+      "source_char": "爸",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "爹": [
+    {
+      "reading": "tia33",
+      "book_candidate": "tiᴀ33",
+      "source_char": "爹",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tie33",
+      "book_candidate": "tiɛ33",
+      "source_char": "爹",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "片": [
+    {
+      "reading": "pʰian41",
+      "book_candidate": "pʰiãn42",
+      "source_char": "片",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "pʰiẽ55",
+      "book_candidate": "pʰiɪ̃45",
+      "source_char": "片",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "牙": [
+    {
+      "reading": "ŋa13",
+      "book_candidate": "ŋᴀ13",
+      "source_char": "牙",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "ia13",
+      "book_candidate": "iᴀ13",
+      "source_char": "牙",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "牛": [
+    {
+      "reading": "ȵiəu13",
+      "book_candidate": "ȵiəu13",
+      "source_char": "牛",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "牢": [],
+  "物": [
+    {
+      "reading": "u24",
+      "book_candidate": "u24",
+      "source_char": "物",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "牯": [
+    {
+      "reading": "ku41",
+      "book_candidate": "ku42",
+      "source_char": "牯",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "犁": [
+    {
+      "reading": "li13",
+      "book_candidate": "li13",
+      "source_char": "犁",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "状": [
+    {
+      "reading": "tɕyan11",
+      "book_candidate": "tɕyãn31",
+      "source_char": "狀",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕyan55",
+      "book_candidate": "tɕyãn45",
+      "source_char": "狀",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "狐": [
+    {
+      "reading": "fu13",
+      "book_candidate": "fu13",
+      "source_char": "狐",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "狗": [
+    {
+      "reading": "kəu41",
+      "book_candidate": "kəu42",
+      "source_char": "狗",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "狸": [],
+  "狼": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "狼",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "猎": [
+    {
+      "reading": "lie24",
+      "book_candidate": "liɛ24",
+      "source_char": "獵",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "猛": [
+    {
+      "reading": "moŋ41",
+      "book_candidate": "məŋ42",
+      "source_char": "猛",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "猪": [
+    {
+      "reading": "tɕy33",
+      "book_candidate": "tɕy33",
+      "source_char": "豬",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "猫": [
+    {
+      "reading": "mau33",
+      "book_candidate": "mɑu33",
+      "source_char": "貓",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "miau33",
+      "book_candidate": "miɑu33",
+      "source_char": "貓",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "猴": [
+    {
+      "reading": "xəu13",
+      "book_candidate": "xəu13",
+      "source_char": "猴",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "玄": [
+    {
+      "reading": "ɕyẽ13",
+      "book_candidate": "ɕyẽ13",
+      "source_char": "玄",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "王": [
+    {
+      "reading": "uan13",
+      "book_candidate": "uãn13",
+      "source_char": "王",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "玩": [
+    {
+      "reading": "õ55",
+      "book_candidate": "õ45",
+      "source_char": "玩",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "uan13",
+      "book_candidate": "uãn13",
+      "source_char": "玩",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "玫": [
+    {
+      "reading": "mei13",
+      "book_candidate": "mei13",
+      "source_char": "玫",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "环": [
+    {
+      "reading": "fan13",
+      "book_candidate": "fãn13",
+      "source_char": "環",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "现": [
+    {
+      "reading": "ɕiẽ11",
+      "book_candidate": "ɕiɪ̃31",
+      "source_char": "現",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕiẽ55",
+      "book_candidate": "ɕiɪ̃45",
+      "source_char": "現",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "珠": [
+    {
+      "reading": "tɕy33",
+      "book_candidate": "tɕy33",
+      "source_char": "珠",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "瑰": [
+    {
+      "reading": "kuei55",
+      "book_candidate": "kuei45",
+      "source_char": "瑰",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "瓜": [
+    {
+      "reading": "kua33",
+      "book_candidate": "kuᴀ33",
+      "source_char": "瓜",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "瓢": [
+    {
+      "reading": "piau13",
+      "book_candidate": "piɑu13",
+      "source_char": "瓢",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "瓣": [
+    {
+      "reading": "pan11",
+      "book_candidate": "pãn31",
+      "source_char": "瓣",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "pan55",
+      "book_candidate": "pãn45",
+      "source_char": "瓣",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "瓦": [
+    {
+      "reading": "ua41",
+      "book_candidate": "uᴀ42",
+      "source_char": "瓦",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "瓮": [
+    {
+      "reading": "ŋoŋ55",
+      "book_candidate": "ŋəŋ45",
+      "source_char": "甕",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "瓶": [
+    {
+      "reading": "pin13",
+      "book_candidate": "pin13",
+      "source_char": "瓶",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "甚": [
+    {
+      "reading": "ʂən55",
+      "book_candidate": "sən45",
+      "source_char": "甚",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "生": [
+    {
+      "reading": "sən33",
+      "book_candidate": "sən33",
+      "source_char": "生",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "甥": [
+    {
+      "reading": "sən33",
+      "book_candidate": "sən33",
+      "source_char": "甥",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "用": [
+    {
+      "reading": "ioŋ11",
+      "book_candidate": "ioŋ31",
+      "source_char": "用",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ioŋ55",
+      "book_candidate": "ioŋ45",
+      "source_char": "用",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "田": [
+    {
+      "reading": "tiẽ13",
+      "book_candidate": "tiɪ̃13",
+      "source_char": "田",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "由": [
+    {
+      "reading": "iəu13",
+      "book_candidate": "iəu13",
+      "source_char": "由",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "甲": [
+    {
+      "reading": "ka24",
+      "book_candidate": "kᴀ24",
+      "source_char": "甲",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia24",
+      "book_candidate": "tɕiᴀ24",
+      "source_char": "甲",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "电": [
+    {
+      "reading": "tiẽ55",
+      "book_candidate": "tiɪ̃45",
+      "source_char": "電",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "男": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "男",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "画": [
+    {
+      "reading": "fa11",
+      "book_candidate": "fᴀ31",
+      "source_char": "畫",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "fa55",
+      "book_candidate": "fᴀ45",
+      "source_char": "畫",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "留": [
+    {
+      "reading": "liəu13",
+      "book_candidate": "liəu13",
+      "source_char": "留",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "畜": [
+    {
+      "reading": "tʂʰəu24",
+      "book_candidate": "tsʰəu24",
+      "source_char": "畜",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "ɕiəu24",
+      "book_candidate": "ɕiəu24",
+      "source_char": "畜",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "疝": [
+    {
+      "reading": "san55",
+      "book_candidate": "sãn45",
+      "source_char": "疝",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "疯": [
+    {
+      "reading": "xoŋ33",
+      "book_candidate": "xən33",
+      "source_char": "瘋",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "痞": [
+    {
+      "reading": "pʰi41",
+      "book_candidate": "pʰi42",
+      "source_char": "痞",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "痰": [
+    {
+      "reading": "tan13",
+      "book_candidate": "tãn13",
+      "source_char": "痰",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "瘫": [],
+  "癞": [
+    {
+      "reading": "lai11",
+      "book_candidate": "lai31",
+      "source_char": "癩",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "lai55",
+      "book_candidate": "lai45",
+      "source_char": "癩",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "la24",
+      "book_candidate": "lᴀ24",
+      "source_char": "癩",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "癫": [
+    {
+      "reading": "tiẽ33",
+      "book_candidate": "tiɪ̃33",
+      "source_char": "癲",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "白": [
+    {
+      "reading": "pə24",
+      "book_candidate": "pɤ24",
+      "source_char": "白",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "百": [],
+  "皂": [
+    {
+      "reading": "tsau11",
+      "book_candidate": "tsɑu31",
+      "source_char": "皂",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "的": [
+    {
+      "reading": "ti24",
+      "book_candidate": "ti24",
+      "source_char": "的",
+      "tone_name": "入聲",
+      "mapped": false
+    },
+    {
+      "reading": "ti41",
+      "book_candidate": "ti42",
+      "source_char": "的",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "皮": [
+    {
+      "reading": "pi13",
+      "book_candidate": "pi13",
+      "source_char": "皮",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "盂": [
+    {
+      "reading": "y13",
+      "book_candidate": "y13",
+      "source_char": "盂",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "盆": [
+    {
+      "reading": "pən13",
+      "book_candidate": "pən13",
+      "source_char": "盆",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "盏": [
+    {
+      "reading": "tsan41",
+      "book_candidate": "tsãn42",
+      "source_char": "盞",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "盐": [
+    {
+      "reading": "iẽ13",
+      "book_candidate": "iɪ̃13",
+      "source_char": "鹽",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "盒": [
+    {
+      "reading": "xo24",
+      "book_candidate": "xo24",
+      "source_char": "盒",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "盖": [
+    {
+      "reading": "kai55",
+      "book_candidate": "kai45",
+      "source_char": "蓋",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "盗": [
+    {
+      "reading": "tau55",
+      "book_candidate": "tɑu45",
+      "source_char": "盗",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "盘": [
+    {
+      "reading": "pʰõ41",
+      "book_candidate": "pʰõ42",
+      "source_char": "盤",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "põ13",
+      "book_candidate": "põ13",
+      "source_char": "盤",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "目": [
+    {
+      "reading": "mo24",
+      "book_candidate": "mo24",
+      "source_char": "目",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "相": [
+    {
+      "reading": "sian33",
+      "book_candidate": "ɕiãn33",
+      "source_char": "相",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "sian55",
+      "book_candidate": "ɕiãn45",
+      "source_char": "相",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "眉": [
+    {
+      "reading": "mei13",
+      "book_candidate": "mei13",
+      "source_char": "眉",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "看": [
+    {
+      "reading": "kʰan33",
+      "book_candidate": "kʰãn33",
+      "source_char": "看",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "kʰan55",
+      "book_candidate": "kʰãn45",
+      "source_char": "看",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "眨": [
+    {
+      "reading": "tsa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "眨",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "眼": [
+    {
+      "reading": "ŋan41",
+      "book_candidate": "ŋãn42",
+      "source_char": "眼",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "iẽ41",
+      "book_candidate": "iɪ̃42",
+      "source_char": "眼",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "着": [
+    {
+      "reading": "tʂo24",
+      "book_candidate": "tso24",
+      "source_char": "着",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "睛": [
+    {
+      "reading": "tsin33",
+      "book_candidate": "tɕin33",
+      "source_char": "睛",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "睡": [
+    {
+      "reading": "ɕyei55",
+      "book_candidate": "ɕyei45",
+      "source_char": "睡",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "瞎": [
+    {
+      "reading": "xa24",
+      "book_candidate": "xᴀ24",
+      "source_char": "瞎",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "ɕia24",
+      "book_candidate": "ɕiᴀ24",
+      "source_char": "瞎",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "矮": [
+    {
+      "reading": "ŋai41",
+      "book_candidate": "ŋai42",
+      "source_char": "矮",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "石": [
+    {
+      "reading": "ʂʅ24",
+      "book_candidate": "sɿ24",
+      "source_char": "石",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "砌": [
+    {
+      "reading": "tsʰi55",
+      "book_candidate": "tɕʰi45",
+      "source_char": "砌",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "研": [
+    {
+      "reading": "ȵiẽ33",
+      "book_candidate": "ȵiɪ̃33",
+      "source_char": "研",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "砖": [
+    {
+      "reading": "tɕyẽ33",
+      "book_candidate": "tɕyẽ33",
+      "source_char": "磚",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "砧": [
+    {
+      "reading": "tin33",
+      "book_candidate": "tin33",
+      "source_char": "砧",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "破": [
+    {
+      "reading": "pʰo55",
+      "book_candidate": "pʰo45",
+      "source_char": "破",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "硫": [
+    {
+      "reading": "liəu13",
+      "book_candidate": "liəu13",
+      "source_char": "硫",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "碗": [
+    {
+      "reading": "õ41",
+      "book_candidate": "õ42",
+      "source_char": "碗",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "碟": [],
+  "碣": [],
+  "確": [
+    {
+      "reading": "kʰo24",
+      "book_candidate": "kʰo24",
+      "source_char": "確",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "碾": [
+    {
+      "reading": "ȵiẽ41",
+      "book_candidate": "ȵiɪ̃42",
+      "source_char": "碾",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "磨": [
+    {
+      "reading": "mo13",
+      "book_candidate": "mo13",
+      "source_char": "磨",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "mo11",
+      "book_candidate": "mo31",
+      "source_char": "磨",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "mo55",
+      "book_candidate": "mo45",
+      "source_char": "磨",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "磷": [
+    {
+      "reading": "lin13",
+      "book_candidate": "lin13",
+      "source_char": "燐",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "礼": [
+    {
+      "reading": "li41",
+      "book_candidate": "li42",
+      "source_char": "禮",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "社": [
+    {
+      "reading": "ʂə55",
+      "book_candidate": "sɤ45",
+      "source_char": "社",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "祖": [
+    {
+      "reading": "tsəu41",
+      "book_candidate": "tsəu42",
+      "source_char": "祖",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "神": [
+    {
+      "reading": "ʂən13",
+      "book_candidate": "sən13",
+      "source_char": "神",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "禽": [
+    {
+      "reading": "tɕin13",
+      "book_candidate": "tɕin13",
+      "source_char": "禽",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "禾": [
+    {
+      "reading": "o13",
+      "book_candidate": "o13",
+      "source_char": "禾",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "秋": [
+    {
+      "reading": "tsʰiəu33",
+      "book_candidate": "tɕʰiəu33",
+      "source_char": "秋",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "种": [
+    {
+      "reading": "tʂoŋ41",
+      "book_candidate": "tsəŋ42",
+      "source_char": "種",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂoŋ55",
+      "book_candidate": "tsəŋ45",
+      "source_char": "種",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "秕": [],
+  "秧": [
+    {
+      "reading": "ian33",
+      "book_candidate": "iãn33",
+      "source_char": "秧",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "移": [
+    {
+      "reading": "ɕi13",
+      "book_candidate": "ɕi13",
+      "source_char": "移",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "稗": [
+    {
+      "reading": "pa11",
+      "book_candidate": "pᴀ31",
+      "source_char": "稗",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "稻": [
+    {
+      "reading": "tau55",
+      "book_candidate": "tɑu45",
+      "source_char": "稻",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "穿": [
+    {
+      "reading": "tɕʰyẽ33",
+      "book_candidate": "tɕʰyẽ33",
+      "source_char": "穿",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "窑": [
+    {
+      "reading": "iau13",
+      "book_candidate": "iɑu13",
+      "source_char": "窰",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "窗": [
+    {
+      "reading": "tɕʰyan33",
+      "book_candidate": "tɕʰyãn33",
+      "source_char": "窗",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "窝": [
+    {
+      "reading": "o33",
+      "book_candidate": "o33",
+      "source_char": "窩",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "窠": [
+    {
+      "reading": "kʰo33",
+      "book_candidate": "kʰo33",
+      "source_char": "窠",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "窦": [],
+  "章": [
+    {
+      "reading": "tʂan33",
+      "book_candidate": "tsãn33",
+      "source_char": "章",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "端": [
+    {
+      "reading": "tõ33",
+      "book_candidate": "tõ33",
+      "source_char": "端",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "竹": [
+    {
+      "reading": "tʂəu24",
+      "book_candidate": "tsəu24",
+      "source_char": "竹",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "竿": [
+    {
+      "reading": "kan41",
+      "book_candidate": "kãn42",
+      "source_char": "竿",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "笆": [
+    {
+      "reading": "pa33",
+      "book_candidate": "pᴀ33",
+      "source_char": "笆",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "笋": [
+    {
+      "reading": "sən41",
+      "book_candidate": "sən42",
+      "source_char": "筍",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "笑": [
+    {
+      "reading": "siau55",
+      "book_candidate": "ɕiɑu45",
+      "source_char": "笑",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "笔": [
+    {
+      "reading": "pi24",
+      "book_candidate": "pi24",
+      "source_char": "筆",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "笛": [
+    {
+      "reading": "ti24",
+      "book_candidate": "ti24",
+      "source_char": "笛",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "笠": [],
+  "第": [
+    {
+      "reading": "ti11",
+      "book_candidate": "ti31",
+      "source_char": "第",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ti55",
+      "book_candidate": "ti45",
+      "source_char": "第",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "笼": [
+    {
+      "reading": "loŋ13",
+      "book_candidate": "ləŋ13",
+      "source_char": "籠",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "等": [
+    {
+      "reading": "tən41",
+      "book_candidate": "tən42",
+      "source_char": "等",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "筋": [
+    {
+      "reading": "tɕin33",
+      "book_candidate": "tɕin33",
+      "source_char": "筋",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "筐": [
+    {
+      "reading": "kʰuan33",
+      "book_candidate": "kʰuãn33",
+      "source_char": "筐",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "筑": [
+    {
+      "reading": "tʂəu24",
+      "book_candidate": "tsəu24",
+      "source_char": "築",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "筒": [
+    {
+      "reading": "toŋ13",
+      "book_candidate": "təŋ13",
+      "source_char": "筒",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "筛": [
+    {
+      "reading": "sai33",
+      "book_candidate": "sai33",
+      "source_char": "篩",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "筷": [
+    {
+      "reading": "kʰuai55",
+      "book_candidate": "kʰuᴀi45",
+      "source_char": "筷",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "简": [
+    {
+      "reading": "kan41",
+      "book_candidate": "kãn42",
+      "source_char": "簡",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "箍": [
+    {
+      "reading": "ku33",
+      "book_candidate": "ku33",
+      "source_char": "箍",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "箐": [],
+  "箕": [
+    {
+      "reading": "tɕi33",
+      "book_candidate": "tɕi33",
+      "source_char": "箕",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "算": [
+    {
+      "reading": "sõ55",
+      "book_candidate": "sõ45",
+      "source_char": "算",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "箩": [
+    {
+      "reading": "lo13",
+      "book_candidate": "lo13",
+      "source_char": "籮",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "箱": [
+    {
+      "reading": "sian33",
+      "book_candidate": "ɕiãn33",
+      "source_char": "箱",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "篓": [
+    {
+      "reading": "ləu41",
+      "book_candidate": "ləu42",
+      "source_char": "簍",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "篦": [
+    {
+      "reading": "pei11",
+      "book_candidate": "pei31",
+      "source_char": "篦",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "篮": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "籃",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "篱": [
+    {
+      "reading": "li13",
+      "book_candidate": "li13",
+      "source_char": "籬",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "簡": [
+    {
+      "reading": "kan41",
+      "book_candidate": "kãn42",
+      "source_char": "簡",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "簧": [],
+  "簪": [
+    {
+      "reading": "tsan33",
+      "book_candidate": "tsãn33",
+      "source_char": "簪",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "簸": [
+    {
+      "reading": "po55",
+      "book_candidate": "po45",
+      "source_char": "簸",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "米": [
+    {
+      "reading": "mi41",
+      "book_candidate": "mi42",
+      "source_char": "米",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "类": [
+    {
+      "reading": "lei55",
+      "book_candidate": "lei45",
+      "source_char": "類",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "籽": [],
+  "粉": [
+    {
+      "reading": "fən41",
+      "book_candidate": "fən42",
+      "source_char": "粉",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "粪": [
+    {
+      "reading": "fən55",
+      "book_candidate": "fən45",
+      "source_char": "糞",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "粮": [
+    {
+      "reading": "lian13",
+      "book_candidate": "liãn13",
+      "source_char": "糧",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "糊": [],
+  "系": [
+    {
+      "reading": "ɕi11",
+      "book_candidate": "ɕi31",
+      "source_char": "係",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕi11",
+      "book_candidate": "ɕi31",
+      "source_char": "系",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕi55",
+      "book_candidate": "tɕi45",
+      "source_char": "繫",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕi55",
+      "book_candidate": "ɕi45",
+      "source_char": "繫",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "紧": [
+    {
+      "reading": "tɕin41",
+      "book_candidate": "tɕin42",
+      "source_char": "緊",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "絮": [
+    {
+      "reading": "si55",
+      "book_candidate": "ɕi45",
+      "source_char": "絮",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "红": [
+    {
+      "reading": "xoŋ13",
+      "book_candidate": "xən13",
+      "source_char": "紅",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "纸": [
+    {
+      "reading": "tʂʅ41",
+      "book_candidate": "tsʅ42",
+      "source_char": "紙",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "纺": [
+    {
+      "reading": "fan41",
+      "book_candidate": "fãn42",
+      "source_char": "紡",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "线": [
+    {
+      "reading": "siẽ55",
+      "book_candidate": "ɕiɪ̃45",
+      "source_char": "線",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "细": [
+    {
+      "reading": "si55",
+      "book_candidate": "ɕi45",
+      "source_char": "細",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "经": [
+    {
+      "reading": "tɕin33",
+      "book_candidate": "tɕin33",
+      "source_char": "經",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "结": [
+    {
+      "reading": "tɕie24",
+      "book_candidate": "tɕiɛ24",
+      "source_char": "結",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "绚": [],
+  "继": [
+    {
+      "reading": "tɕi55",
+      "book_candidate": "tɕi45",
+      "source_char": "繼",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "绳": [
+    {
+      "reading": "ʂən13",
+      "book_candidate": "sən13",
+      "source_char": "繩",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "维": [
+    {
+      "reading": "uei13",
+      "book_candidate": "uei13",
+      "source_char": "維",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "绷": [
+    {
+      "reading": "poŋ33",
+      "book_candidate": "pəŋ33",
+      "source_char": "繃",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "绿": [
+    {
+      "reading": "ləu24",
+      "book_candidate": "ləu24",
+      "source_char": "緑",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "缝": [
+    {
+      "reading": "xoŋ13",
+      "book_candidate": "xən13",
+      "source_char": "縫",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "xoŋ11",
+      "book_candidate": "xən31",
+      "source_char": "縫",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "缸": [
+    {
+      "reading": "kan33",
+      "book_candidate": "kãn33",
+      "source_char": "缸",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "罐": [
+    {
+      "reading": "kõ55",
+      "book_candidate": "kõ45",
+      "source_char": "罐",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "网": [
+    {
+      "reading": "uan41",
+      "book_candidate": "uãn42",
+      "source_char": "網",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "罩": [
+    {
+      "reading": "tsau55",
+      "book_candidate": "tsɑu45",
+      "source_char": "罩",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tʂau55",
+      "book_candidate": "tsɑu45",
+      "source_char": "罩",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "羊": [
+    {
+      "reading": "ian13",
+      "book_candidate": "iãn13",
+      "source_char": "羊",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "羹": [
+    {
+      "reading": "kən33",
+      "book_candidate": "kən33",
+      "source_char": "羹",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "翅": [
+    {
+      "reading": "tʂʰʅ55",
+      "book_candidate": "tsʰʅ45",
+      "source_char": "翅",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "翠": [
+    {
+      "reading": "tsʰei55",
+      "book_candidate": "tsʰei45",
+      "source_char": "翠",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "翼": [
+    {
+      "reading": "ie55",
+      "book_candidate": "iɛ45",
+      "source_char": "翼",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕi55",
+      "book_candidate": "ɕi45",
+      "source_char": "翼",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "老": [
+    {
+      "reading": "lau41",
+      "book_candidate": "lɑu42",
+      "source_char": "老",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "耙": [
+    {
+      "reading": "pa13",
+      "book_candidate": "pᴀ13",
+      "source_char": "耙",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "耳": [
+    {
+      "reading": "ə41",
+      "book_candidate": "ɤ42",
+      "source_char": "耳",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "耸": [
+    {
+      "reading": "soŋ41",
+      "book_candidate": "səŋ42",
+      "source_char": "聳",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "聋": [
+    {
+      "reading": "loŋ33",
+      "book_candidate": "ləŋ33",
+      "source_char": "聾",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "肉": [
+    {
+      "reading": "ʐəu24",
+      "book_candidate": "zəu24",
+      "source_char": "肉",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "肋": [
+    {
+      "reading": "lə24",
+      "book_candidate": "lɤ24",
+      "source_char": "肋",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "肘": [
+    {
+      "reading": "tʂəu41",
+      "book_candidate": "tsəu42",
+      "source_char": "肘",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "肚": [
+    {
+      "reading": "təu41",
+      "book_candidate": "təu42",
+      "source_char": "肚",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "təu11",
+      "book_candidate": "təu31",
+      "source_char": "肚",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "肝": [
+    {
+      "reading": "kan33",
+      "book_candidate": "kãn33",
+      "source_char": "肝",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "肠": [
+    {
+      "reading": "tʂan13",
+      "book_candidate": "tsãn13",
+      "source_char": "腸",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "股": [
+    {
+      "reading": "ku41",
+      "book_candidate": "ku42",
+      "source_char": "股",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "肥": [
+    {
+      "reading": "fei13",
+      "book_candidate": "fei13",
+      "source_char": "肥",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "肩": [
+    {
+      "reading": "tɕiẽ33",
+      "book_candidate": "tɕiɪ̃33",
+      "source_char": "肩",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "育": [
+    {
+      "reading": "ʐəu24",
+      "book_candidate": "zəu24",
+      "source_char": "育",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "肺": [
+    {
+      "reading": "fei55",
+      "book_candidate": "fei45",
+      "source_char": "肺",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "胁": [
+    {
+      "reading": "ɕie24",
+      "book_candidate": "ɕiɛ24",
+      "source_char": "脅",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "胃": [
+    {
+      "reading": "uei55",
+      "book_candidate": "uei45",
+      "source_char": "胃",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "胆": [
+    {
+      "reading": "tan41",
+      "book_candidate": "tãn42",
+      "source_char": "膽",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "背": [
+    {
+      "reading": "pei55",
+      "book_candidate": "pei45",
+      "source_char": "背",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "pei11",
+      "book_candidate": "pei31",
+      "source_char": "背",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "胚": [
+    {
+      "reading": "pʰei33",
+      "book_candidate": "pʰei33",
+      "source_char": "胚",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "胡": [
+    {
+      "reading": "fu13",
+      "book_candidate": "fu13",
+      "source_char": "胡",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "fu13",
+      "book_candidate": "fu13",
+      "source_char": "鬍",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "胰": [
+    {
+      "reading": "ɕi13",
+      "book_candidate": "ɕi13",
+      "source_char": "胰",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "胱": [],
+  "胳": [
+    {
+      "reading": "ka24",
+      "book_candidate": "kᴀ24",
+      "source_char": "胳",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "胸": [
+    {
+      "reading": "ɕioŋ33",
+      "book_candidate": "ɕioŋ33",
+      "source_char": "胸",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "能": [
+    {
+      "reading": "lən13",
+      "book_candidate": "lən13",
+      "source_char": "能",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "脊": [
+    {
+      "reading": "tsi24",
+      "book_candidate": "tɕi24",
+      "source_char": "脊",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "脏": [
+    {
+      "reading": "tsan55",
+      "book_candidate": "tsãn45",
+      "source_char": "臟",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tsan33",
+      "book_candidate": "tsãn33",
+      "source_char": "髒",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "脐": [
+    {
+      "reading": "tsi13",
+      "book_candidate": "tɕi13",
+      "source_char": "臍",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tsi55",
+      "book_candidate": "tɕi45",
+      "source_char": "臍",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "脑": [
+    {
+      "reading": "lau41",
+      "book_candidate": "lɑu42",
+      "source_char": "腦",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "脓": [
+    {
+      "reading": "loŋ13",
+      "book_candidate": "ləŋ13",
+      "source_char": "膿",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "脚": [
+    {
+      "reading": "tɕio24",
+      "book_candidate": "tɕio24",
+      "source_char": "脚",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "脯": [
+    {
+      "reading": "pʰu41",
+      "book_candidate": "pʰu42",
+      "source_char": "脯",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "脱": [
+    {
+      "reading": "tʰo24",
+      "book_candidate": "tʰo24",
+      "source_char": "脱",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "脸": [
+    {
+      "reading": "liẽ41",
+      "book_candidate": "liɪ̃42",
+      "source_char": "臉",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "脾": [
+    {
+      "reading": "pi13",
+      "book_candidate": "pi13",
+      "source_char": "脾",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "腊": [
+    {
+      "reading": "la24",
+      "book_candidate": "lᴀ24",
+      "source_char": "臘",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "腕": [
+    {
+      "reading": "õ41",
+      "book_candidate": "õ42",
+      "source_char": "腕",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "腰": [
+    {
+      "reading": "iau33",
+      "book_candidate": "iɑu33",
+      "source_char": "腰",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "腹": [
+    {
+      "reading": "fu24",
+      "book_candidate": "fu24",
+      "source_char": "腹",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "腺": [],
+  "腾": [
+    {
+      "reading": "tən13",
+      "book_candidate": "tən13",
+      "source_char": "騰",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "腿": [
+    {
+      "reading": "tʰei41",
+      "book_candidate": "tʰei42",
+      "source_char": "腿",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "膀": [],
+  "膊": [],
+  "膜": [
+    {
+      "reading": "mo13",
+      "book_candidate": "mo13",
+      "source_char": "膜",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "膝": [
+    {
+      "reading": "si24",
+      "book_candidate": "ɕi24",
+      "source_char": "膝",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "自": [
+    {
+      "reading": "tsɿ11",
+      "book_candidate": "tsɿ31",
+      "source_char": "自",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tsɿ55",
+      "book_candidate": "tsɿ45",
+      "source_char": "自",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "臭": [
+    {
+      "reading": "tʂʰəu55",
+      "book_candidate": "tsʰəu45",
+      "source_char": "臭",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "至": [
+    {
+      "reading": "tʂʅ55",
+      "book_candidate": "tsʅ45",
+      "source_char": "至",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "舅": [
+    {
+      "reading": "tɕiəu11",
+      "book_candidate": "tɕiəu31",
+      "source_char": "舅",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕiəu55",
+      "book_candidate": "tɕiəu45",
+      "source_char": "舅",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "舌": [
+    {
+      "reading": "ʂə24",
+      "book_candidate": "sɤ24",
+      "source_char": "舌",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "舍": [
+    {
+      "reading": "ʂə55",
+      "book_candidate": "sɤ45",
+      "source_char": "舍",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "船": [
+    {
+      "reading": "tɕyẽ13",
+      "book_candidate": "tɕyẽ13",
+      "source_char": "船",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "艺": [
+    {
+      "reading": "ȵi11",
+      "book_candidate": "ȵi31",
+      "source_char": "藝",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ȵi55",
+      "book_candidate": "ȵi45",
+      "source_char": "藝",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "艾": [
+    {
+      "reading": "ŋai11",
+      "book_candidate": "ŋai31",
+      "source_char": "艾",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ŋai55",
+      "book_candidate": "ŋai45",
+      "source_char": "艾",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "节": [
+    {
+      "reading": "tsie24",
+      "book_candidate": "tɕiɛ24",
+      "source_char": "節",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "芙": [],
+  "芦": [
+    {
+      "reading": "ləu13",
+      "book_candidate": "ləu13",
+      "source_char": "蘆",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "芯": [],
+  "花": [
+    {
+      "reading": "fa33",
+      "book_candidate": "fᴀ33",
+      "source_char": "花",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "芽": [
+    {
+      "reading": "ŋa13",
+      "book_candidate": "ŋᴀ13",
+      "source_char": "芽",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "ia13",
+      "book_candidate": "iᴀ13",
+      "source_char": "芽",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "苋": [
+    {
+      "reading": "xan11",
+      "book_candidate": "xãn31",
+      "source_char": "莧",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "苍": [
+    {
+      "reading": "tsʰan33",
+      "book_candidate": "tsʰãn33",
+      "source_char": "蒼",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "苑": [],
+  "苓": [],
+  "苔": [
+    {
+      "reading": "tai13",
+      "book_candidate": "tai13",
+      "source_char": "苔",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "苗": [
+    {
+      "reading": "miau13",
+      "book_candidate": "miɑu13",
+      "source_char": "苗",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "苞": [],
+  "苦": [
+    {
+      "reading": "kʰu41",
+      "book_candidate": "kʰu42",
+      "source_char": "苦",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "茅": [
+    {
+      "reading": "mau13",
+      "book_candidate": "mɑu13",
+      "source_char": "茅",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "茧": [
+    {
+      "reading": "tɕiẽ41",
+      "book_candidate": "tɕiɪ̃42",
+      "source_char": "繭",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "茨": [],
+  "茯": [],
+  "茶": [
+    {
+      "reading": "tsa13",
+      "book_candidate": "tsᴀ13",
+      "source_char": "茶",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "草": [
+    {
+      "reading": "tsʰau41",
+      "book_candidate": "tsʰɑu42",
+      "source_char": "草",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "荒": [
+    {
+      "reading": "fan33",
+      "book_candidate": "fãn33",
+      "source_char": "荒",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "药": [
+    {
+      "reading": "io24",
+      "book_candidate": "io24",
+      "source_char": "藥",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "荷": [
+    {
+      "reading": "xo13",
+      "book_candidate": "xo13",
+      "source_char": "荷",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "xo55",
+      "book_candidate": "xo45",
+      "source_char": "荷",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "菊": [
+    {
+      "reading": "tɕy24",
+      "book_candidate": "tɕy24",
+      "source_char": "菊",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "菜": [
+    {
+      "reading": "tsʰai55",
+      "book_candidate": "tsʰai45",
+      "source_char": "菜",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "萤": [
+    {
+      "reading": "ian13",
+      "book_candidate": "iãn13",
+      "source_char": "螢",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "yn13",
+      "book_candidate": "yn13",
+      "source_char": "螢",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "萬": [
+    {
+      "reading": "uan11",
+      "book_candidate": "uãn31",
+      "source_char": "萬",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "uan55",
+      "book_candidate": "uãn45",
+      "source_char": "萬",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "落": [
+    {
+      "reading": "lo24",
+      "book_candidate": "lo24",
+      "source_char": "落",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "蒸": [
+    {
+      "reading": "tʂən33",
+      "book_candidate": "tsən33",
+      "source_char": "蒸",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "蓉": [],
+  "蓑": [
+    {
+      "reading": "so33",
+      "book_candidate": "so33",
+      "source_char": "蓑",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "蓝": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "藍",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "蔑": [],
+  "蕨": [],
+  "藕": [
+    {
+      "reading": "ŋəu41",
+      "book_candidate": "ŋəu42",
+      "source_char": "藕",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "藤": [
+    {
+      "reading": "tən13",
+      "book_candidate": "tən13",
+      "source_char": "藤",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蘸": [],
+  "虎": [
+    {
+      "reading": "fu41",
+      "book_candidate": "fu42",
+      "source_char": "虎",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "虫": [
+    {
+      "reading": "tʂoŋ13",
+      "book_candidate": "tsəŋ13",
+      "source_char": "蟲",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "虱": [
+    {
+      "reading": "sə24",
+      "book_candidate": "sɤ24",
+      "source_char": "蝨",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "虹": [
+    {
+      "reading": "kan55",
+      "book_candidate": "kãn45",
+      "source_char": "虹",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "xoŋ13",
+      "book_candidate": "xən13",
+      "source_char": "虹",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "虾": [
+    {
+      "reading": "xa33",
+      "book_candidate": "xᴀ33",
+      "source_char": "蝦",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "ɕia33",
+      "book_candidate": "ɕiᴀ33",
+      "source_char": "蝦",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "kə13",
+      "book_candidate": "kɤ13",
+      "source_char": "蝦",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "ka13",
+      "book_candidate": "kᴀ13",
+      "source_char": "蝦",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "蚁": [
+    {
+      "reading": "ȵi13",
+      "book_candidate": "ȵi13",
+      "source_char": "蟻",
+      "tone_name": "陽平",
+      "mapped": false
+    },
+    {
+      "reading": "ȵi41",
+      "book_candidate": "ȵi42",
+      "source_char": "蟻",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "蚂": [
+    {
+      "reading": "ma41",
+      "book_candidate": "mᴀ42",
+      "source_char": "螞",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "蚊": [
+    {
+      "reading": "mən33",
+      "book_candidate": "mən33",
+      "source_char": "蚊",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "uən13",
+      "book_candidate": "uən13",
+      "source_char": "蚊",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蚌": [
+    {
+      "reading": "pan11",
+      "book_candidate": "pãn31",
+      "source_char": "蚌",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "pan55",
+      "book_candidate": "pãn45",
+      "source_char": "蚌",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "蚕": [
+    {
+      "reading": "tsan13",
+      "book_candidate": "tsãn13",
+      "source_char": "蠶",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "蚣": [],
+  "蚤": [
+    {
+      "reading": "tsau41",
+      "book_candidate": "tsɑu42",
+      "source_char": "蚤",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "蚱": [
+    {
+      "reading": "tsa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "蚱",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "蛆": [
+    {
+      "reading": "tsʰi33",
+      "book_candidate": "tɕʰi33",
+      "source_char": "蛆",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "蛇": [
+    {
+      "reading": "ʂa13",
+      "book_candidate": "sᴀ13",
+      "source_char": "蛇",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "ʂə13",
+      "book_candidate": "sɤ13",
+      "source_char": "蛇",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "蛋": [
+    {
+      "reading": "tan11",
+      "book_candidate": "tãn31",
+      "source_char": "蛋",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tan55",
+      "book_candidate": "tãn45",
+      "source_char": "蛋",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "蛙": [
+    {
+      "reading": "ua33",
+      "book_candidate": "uᴀ33",
+      "source_char": "蛙",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "蛛": [
+    {
+      "reading": "tɕy33",
+      "book_candidate": "tɕy33",
+      "source_char": "蛛",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "蛤": [],
+  "蛹": [],
+  "蛾": [
+    {
+      "reading": "o13",
+      "book_candidate": "o13",
+      "source_char": "蛾",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蜂": [
+    {
+      "reading": "xoŋ33",
+      "book_candidate": "xən33",
+      "source_char": "蜂",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "蜈": [
+    {
+      "reading": "u13",
+      "book_candidate": "u13",
+      "source_char": "蜈",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蜗": [
+    {
+      "reading": "o33",
+      "book_candidate": "o33",
+      "source_char": "蝸",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "蜘": [
+    {
+      "reading": "tʂʅ24",
+      "book_candidate": "tsʅ24",
+      "source_char": "蜘",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "蜜": [
+    {
+      "reading": "mi24",
+      "book_candidate": "mi24",
+      "source_char": "蜜",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "蜡": [
+    {
+      "reading": "la24",
+      "book_candidate": "lᴀ24",
+      "source_char": "蠟",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "蝇": [
+    {
+      "reading": "in13",
+      "book_candidate": "in13",
+      "source_char": "蠅",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蝗": [
+    {
+      "reading": "uan13",
+      "book_candidate": "uãn13",
+      "source_char": "蝗",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "fan13",
+      "book_candidate": "fãn13",
+      "source_char": "蝗",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "蝴": [
+    {
+      "reading": "fu13",
+      "book_candidate": "fu13",
+      "source_char": "蝴",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蝶": [
+    {
+      "reading": "tʰie24",
+      "book_candidate": "tʰiɛ24",
+      "source_char": "蝶",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "螃": [],
+  "融": [
+    {
+      "reading": "ioŋ13",
+      "book_candidate": "ioŋ13",
+      "source_char": "融",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "螺": [
+    {
+      "reading": "lo13",
+      "book_candidate": "lo13",
+      "source_char": "螺",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "蟆": [
+    {
+      "reading": "ma13",
+      "book_candidate": "mᴀ13",
+      "source_char": "蟆",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "蟹": [
+    {
+      "reading": "xai41",
+      "book_candidate": "xai42",
+      "source_char": "蟹",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "血": [
+    {
+      "reading": "ɕie24",
+      "book_candidate": "ɕiɛ24",
+      "source_char": "血",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "街": [
+    {
+      "reading": "kai33",
+      "book_candidate": "kai33",
+      "source_char": "街",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "衣": [
+    {
+      "reading": "ɕi33",
+      "book_candidate": "ɕi33",
+      "source_char": "衣",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "补": [
+    {
+      "reading": "pu41",
+      "book_candidate": "pu42",
+      "source_char": "補",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "表": [
+    {
+      "reading": "piau41",
+      "book_candidate": "piɑu42",
+      "source_char": "表",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "袋": [
+    {
+      "reading": "tai11",
+      "book_candidate": "tai31",
+      "source_char": "袋",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tai55",
+      "book_candidate": "tai45",
+      "source_char": "袋",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "袍": [
+    {
+      "reading": "pau13",
+      "book_candidate": "pɑu13",
+      "source_char": "袍",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "被": [
+    {
+      "reading": "pei11",
+      "book_candidate": "pei31",
+      "source_char": "被",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "pei55",
+      "book_candidate": "pei45",
+      "source_char": "被",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "裁": [
+    {
+      "reading": "tsai13",
+      "book_candidate": "tsai13",
+      "source_char": "裁",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "装": [
+    {
+      "reading": "tɕyan33",
+      "book_candidate": "tɕyãn33",
+      "source_char": "裝",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "裆": [],
+  "裸": [
+    {
+      "reading": "lo41",
+      "book_candidate": "lo42",
+      "source_char": "裸",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "褥": [
+    {
+      "reading": "ʐəu24",
+      "book_candidate": "zəu24",
+      "source_char": "褥",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "西": [
+    {
+      "reading": "si33",
+      "book_candidate": "ɕi33",
+      "source_char": "西",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "角": [
+    {
+      "reading": "tɕio24",
+      "book_candidate": "tɕio24",
+      "source_char": "角",
+      "tone_name": "入聲",
+      "mapped": false
+    },
+    {
+      "reading": "ko24",
+      "book_candidate": "ko24",
+      "source_char": "角",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "解": [
+    {
+      "reading": "kai41",
+      "book_candidate": "kai42",
+      "source_char": "解",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "xai11",
+      "book_candidate": "xai31",
+      "source_char": "解",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "言": [
+    {
+      "reading": "iẽ13",
+      "book_candidate": "iɪ̃13",
+      "source_char": "言",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "讨": [
+    {
+      "reading": "tʰau41",
+      "book_candidate": "tʰɑu42",
+      "source_char": "討",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "讲": [
+    {
+      "reading": "kan41",
+      "book_candidate": "kãn42",
+      "source_char": "講",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕian41",
+      "book_candidate": "tɕiãn42",
+      "source_char": "講",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "讶": [
+    {
+      "reading": "ia41",
+      "book_candidate": "iᴀ42",
+      "source_char": "訝",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "词": [
+    {
+      "reading": "tsɿ13",
+      "book_candidate": "tsɿ13",
+      "source_char": "詞",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "试": [
+    {
+      "reading": "ʂʅ55",
+      "book_candidate": "sɿ45",
+      "source_char": "試",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "话": [
+    {
+      "reading": "fa11",
+      "book_candidate": "fᴀ31",
+      "source_char": "話",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "fa55",
+      "book_candidate": "fᴀ45",
+      "source_char": "話",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "语": [
+    {
+      "reading": "y41",
+      "book_candidate": "y42",
+      "source_char": "語",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "请": [
+    {
+      "reading": "tsʰin41",
+      "book_candidate": "tɕʰin42",
+      "source_char": "請",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "调": [
+    {
+      "reading": "tiau13",
+      "book_candidate": "tiɑu13",
+      "source_char": "調",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tiau55",
+      "book_candidate": "tiɑu45",
+      "source_char": "調",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "谷": [
+    {
+      "reading": "ku24",
+      "book_candidate": "ku24",
+      "source_char": "谷",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "豆": [
+    {
+      "reading": "təu11",
+      "book_candidate": "təu31",
+      "source_char": "豆",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "təu55",
+      "book_candidate": "təu45",
+      "source_char": "豆",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "豉": [
+    {
+      "reading": "ʂʅ33",
+      "book_candidate": "sɿ33",
+      "source_char": "豉",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "豺": [
+    {
+      "reading": "tsai13",
+      "book_candidate": "tsai13",
+      "source_char": "豺",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "财": [
+    {
+      "reading": "tsai13",
+      "book_candidate": "tsai13",
+      "source_char": "財",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "货": [
+    {
+      "reading": "xo55",
+      "book_candidate": "xo45",
+      "source_char": "貨",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "贩": [
+    {
+      "reading": "fan55",
+      "book_candidate": "fãn45",
+      "source_char": "販",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "贼": [
+    {
+      "reading": "tsʰə55",
+      "book_candidate": "tsʰɤ45",
+      "source_char": "賊",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tsei24",
+      "book_candidate": "tsei24",
+      "source_char": "賊",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "赌": [
+    {
+      "reading": "təu41",
+      "book_candidate": "təu42",
+      "source_char": "賭",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "赤": [
+    {
+      "reading": "tʂʰʅ24",
+      "book_candidate": "tsʰʅ24",
+      "source_char": "赤",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "起": [
+    {
+      "reading": "tɕʰi41",
+      "book_candidate": "tɕʰi42",
+      "source_char": "起",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "趾": [
+    {
+      "reading": "tʂʅ41",
+      "book_candidate": "tsʅ42",
+      "source_char": "趾",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "跌": [
+    {
+      "reading": "tie24",
+      "book_candidate": "tiɛ24",
+      "source_char": "跌",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "跟": [
+    {
+      "reading": "kən33",
+      "book_candidate": "kən33",
+      "source_char": "跟",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "跨": [
+    {
+      "reading": "kʰua55",
+      "book_candidate": "kʰuᴀ45",
+      "source_char": "跨",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "路": [
+    {
+      "reading": "ləu11",
+      "book_candidate": "ləu31",
+      "source_char": "路",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ləu55",
+      "book_candidate": "ləu45",
+      "source_char": "路",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "踏": [
+    {
+      "reading": "tʰa24",
+      "book_candidate": "tʰᴀ24",
+      "source_char": "踏",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "蹄": [
+    {
+      "reading": "ti13",
+      "book_candidate": "ti13",
+      "source_char": "蹄",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "身": [
+    {
+      "reading": "ʂən33",
+      "book_candidate": "sən33",
+      "source_char": "身",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "车": [
+    {
+      "reading": "tʂʰə33",
+      "book_candidate": "tsʰɤ33",
+      "source_char": "車",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "tɕy33",
+      "book_candidate": "tɕy33",
+      "source_char": "車",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "轧": [
+    {
+      "reading": "ŋa55",
+      "book_candidate": "ŋᴀ45",
+      "source_char": "軋",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tsa24",
+      "book_candidate": "tsᴀ24",
+      "source_char": "軋",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "转": [
+    {
+      "reading": "tɕyai41",
+      "book_candidate": "tɕyai42",
+      "source_char": "轉",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕyẽ41",
+      "book_candidate": "tɕyẽ42",
+      "source_char": "轉",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tɕyẽ55",
+      "book_candidate": "tɕyẽ45",
+      "source_char": "轉",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "轭": [
+    {
+      "reading": "ŋa55",
+      "book_candidate": "ŋᴀ45",
+      "source_char": "軛",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "ŋə24",
+      "book_candidate": "ŋɤ24",
+      "source_char": "軛",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "轮": [
+    {
+      "reading": "lən13",
+      "book_candidate": "lən13",
+      "source_char": "輪",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "轱": [],
+  "轻": [
+    {
+      "reading": "tɕʰin33",
+      "book_candidate": "tɕʰin33",
+      "source_char": "輕",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "辈": [
+    {
+      "reading": "pei55",
+      "book_candidate": "pei45",
+      "source_char": "輩",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "辣": [
+    {
+      "reading": "la24",
+      "book_candidate": "lᴀ24",
+      "source_char": "辣",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "辫": [],
+  "边": [
+    {
+      "reading": "piẽ33",
+      "book_candidate": "piɪ̃33",
+      "source_char": "邊",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "过": [
+    {
+      "reading": "ko55",
+      "book_candidate": "ko45",
+      "source_char": "過",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "运": [
+    {
+      "reading": "yn55",
+      "book_candidate": "yn45",
+      "source_char": "運",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "近": [
+    {
+      "reading": "tɕin11",
+      "book_candidate": "tɕin31",
+      "source_char": "近",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕin55",
+      "book_candidate": "tɕin45",
+      "source_char": "近",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "返": [],
+  "连": [
+    {
+      "reading": "liẽ13",
+      "book_candidate": "liɪ̃13",
+      "source_char": "連",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "适": [
+    {
+      "reading": "ʂʅ24",
+      "book_candidate": "sɿ24",
+      "source_char": "適",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "通": [
+    {
+      "reading": "tʰoŋ33",
+      "book_candidate": "tʰəŋ33",
+      "source_char": "通",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "道": [
+    {
+      "reading": "tau11",
+      "book_candidate": "tɑu31",
+      "source_char": "道",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tau55",
+      "book_candidate": "tɑu45",
+      "source_char": "道",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "遭": [
+    {
+      "reading": "tsau33",
+      "book_candidate": "tsɑu33",
+      "source_char": "遭",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "那": [
+    {
+      "reading": "lai55",
+      "book_candidate": "lai45",
+      "source_char": "那",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "邻": [
+    {
+      "reading": "lin13",
+      "book_candidate": "lin13",
+      "source_char": "鄰",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "郎": [
+    {
+      "reading": "lan13",
+      "book_candidate": "lãn13",
+      "source_char": "郎",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "部": [
+    {
+      "reading": "pu11",
+      "book_candidate": "pu31",
+      "source_char": "部",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "pu55",
+      "book_candidate": "pu45",
+      "source_char": "部",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "都": [
+    {
+      "reading": "təu33",
+      "book_candidate": "təu33",
+      "source_char": "都",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "酒": [
+    {
+      "reading": "tsiəu41",
+      "book_candidate": "tɕiəu42",
+      "source_char": "酒",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "里": [
+    {
+      "reading": "li41",
+      "book_candidate": "li42",
+      "source_char": "裏",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "li41",
+      "book_candidate": "li42",
+      "source_char": "里",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "重": [
+    {
+      "reading": "tʂoŋ13",
+      "book_candidate": "tsəŋ13",
+      "source_char": "重",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tʂoŋ11",
+      "book_candidate": "tsəŋ31",
+      "source_char": "重",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tʂoŋ55",
+      "book_candidate": "tsəŋ45",
+      "source_char": "重",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "野": [
+    {
+      "reading": "ia41",
+      "book_candidate": "iᴀ42",
+      "source_char": "野",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "ie41",
+      "book_candidate": "iɛ42",
+      "source_char": "野",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "金": [
+    {
+      "reading": "tɕin33",
+      "book_candidate": "tɕin33",
+      "source_char": "金",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "针": [
+    {
+      "reading": "tʂən33",
+      "book_candidate": "tsən33",
+      "source_char": "針",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "钉": [
+    {
+      "reading": "tin33",
+      "book_candidate": "tin33",
+      "source_char": "釘",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "tian55",
+      "book_candidate": "tiãn45",
+      "source_char": "釘",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tin55",
+      "book_candidate": "tin45",
+      "source_char": "釘",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "钥": [
+    {
+      "reading": "io24",
+      "book_candidate": "io24",
+      "source_char": "鑰",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "钩": [
+    {
+      "reading": "kəu33",
+      "book_candidate": "kəu33",
+      "source_char": "鉤",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "钳": [
+    {
+      "reading": "tɕiẽ13",
+      "book_candidate": "tɕiɪ̃13",
+      "source_char": "鉗",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "钵": [
+    {
+      "reading": "po24",
+      "book_candidate": "po24",
+      "source_char": "鉢",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "钻": [
+    {
+      "reading": "tsõ33",
+      "book_candidate": "tsõ33",
+      "source_char": "鑽",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "tsõ55",
+      "book_candidate": "tsõ45",
+      "source_char": "鑽",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "铁": [
+    {
+      "reading": "tʰie24",
+      "book_candidate": "tʰiɛ24",
+      "source_char": "鐵",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "铜": [
+    {
+      "reading": "toŋ13",
+      "book_candidate": "təŋ13",
+      "source_char": "銅",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "铝": [
+    {
+      "reading": "lei41",
+      "book_candidate": "lei42",
+      "source_char": "鋁",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "铲": [
+    {
+      "reading": "tsʰan41",
+      "book_candidate": "tsʰãn42",
+      "source_char": "鏟",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "银": [
+    {
+      "reading": "in13",
+      "book_candidate": "in13",
+      "source_char": "銀",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "铺": [
+    {
+      "reading": "pʰu33",
+      "book_candidate": "pʰu33",
+      "source_char": "鋪",
+      "tone_name": "陰平",
+      "mapped": false
+    },
+    {
+      "reading": "pʰu55",
+      "book_candidate": "pʰu45",
+      "source_char": "鋪",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "锁": [
+    {
+      "reading": "so41",
+      "book_candidate": "so42",
+      "source_char": "鎖",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "锄": [
+    {
+      "reading": "tsəu13",
+      "book_candidate": "tsəu13",
+      "source_char": "鋤",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "锅": [
+    {
+      "reading": "ko33",
+      "book_candidate": "ko33",
+      "source_char": "鍋",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "锡": [
+    {
+      "reading": "si24",
+      "book_candidate": "ɕi24",
+      "source_char": "錫",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "锤": [
+    {
+      "reading": "tɕyei13",
+      "book_candidate": "tɕyei13",
+      "source_char": "錘",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "锯": [
+    {
+      "reading": "kə55",
+      "book_candidate": "kɤ45",
+      "source_char": "鋸",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕy55",
+      "book_candidate": "tɕy45",
+      "source_char": "鋸",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "锹": [
+    {
+      "reading": "tsʰiau33",
+      "book_candidate": "tɕʰiɑu33",
+      "source_char": "鍬",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "镔": [
+    {
+      "reading": "pin33",
+      "book_candidate": "pin33",
+      "source_char": "鑌",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "镜": [
+    {
+      "reading": "tɕin55",
+      "book_candidate": "tɕin45",
+      "source_char": "鏡",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "镰": [
+    {
+      "reading": "liẽ13",
+      "book_candidate": "liɪ̃13",
+      "source_char": "鐮",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "长": [
+    {
+      "reading": "tʂan13",
+      "book_candidate": "tsãn13",
+      "source_char": "長",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "tʂan41",
+      "book_candidate": "tsãn42",
+      "source_char": "長",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "门": [
+    {
+      "reading": "mən11",
+      "book_candidate": "mən31",
+      "source_char": "門",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "mən13",
+      "book_candidate": "mən13",
+      "source_char": "門",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "闪": [
+    {
+      "reading": "ʂə̃41",
+      "book_candidate": "sə̃42",
+      "source_char": "閃",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "闭": [
+    {
+      "reading": "pei55",
+      "book_candidate": "pei45",
+      "source_char": "閉",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "间": [
+    {
+      "reading": "kan33",
+      "book_candidate": "kãn33",
+      "source_char": "間",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "kan55",
+      "book_candidate": "kãn45",
+      "source_char": "間",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "阑": [],
+  "防": [
+    {
+      "reading": "fan13",
+      "book_candidate": "fãn13",
+      "source_char": "防",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "阳": [
+    {
+      "reading": "ian13",
+      "book_candidate": "iãn13",
+      "source_char": "陽",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "阴": [
+    {
+      "reading": "in33",
+      "book_candidate": "in33",
+      "source_char": "陰",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "阵": [
+    {
+      "reading": "tʂən11",
+      "book_candidate": "tsən31",
+      "source_char": "陣",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "tʂən55",
+      "book_candidate": "tsən45",
+      "source_char": "陣",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "阶": [
+    {
+      "reading": "kai33",
+      "book_candidate": "kai33",
+      "source_char": "階",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "陀": [
+    {
+      "reading": "to13",
+      "book_candidate": "to13",
+      "source_char": "陀",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "院": [
+    {
+      "reading": "yẽ55",
+      "book_candidate": "yẽ45",
+      "source_char": "院",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "隔": [
+    {
+      "reading": "kə24",
+      "book_candidate": "kɤ24",
+      "source_char": "隔",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "隙": [
+    {
+      "reading": "ɕi24",
+      "book_candidate": "ɕi24",
+      "source_char": "隙",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "雀": [
+    {
+      "reading": "tsʰio24",
+      "book_candidate": "tɕʰio24",
+      "source_char": "雀",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "雁": [
+    {
+      "reading": "ŋai11",
+      "book_candidate": "ŋai31",
+      "source_char": "雁",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ŋan55",
+      "book_candidate": "ŋãn45",
+      "source_char": "雁",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "雄": [
+    {
+      "reading": "ɕioŋ13",
+      "book_candidate": "ɕioŋ13",
+      "source_char": "雄",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "雨": [
+    {
+      "reading": "y41",
+      "book_candidate": "y42",
+      "source_char": "雨",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "雪": [
+    {
+      "reading": "sie24",
+      "book_candidate": "ɕiɛ24",
+      "source_char": "雪",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "雷": [
+    {
+      "reading": "lei13",
+      "book_candidate": "lei13",
+      "source_char": "雷",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "雾": [
+    {
+      "reading": "u11",
+      "book_candidate": "u31",
+      "source_char": "霧",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "u55",
+      "book_candidate": "u45",
+      "source_char": "霧",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "震": [
+    {
+      "reading": "tʰən41",
+      "book_candidate": "tʰən42",
+      "source_char": "震",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "tʂən55",
+      "book_candidate": "tsən45",
+      "source_char": "震",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "霍": [
+    {
+      "reading": "xo24",
+      "book_candidate": "xo24",
+      "source_char": "霍",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "霜": [
+    {
+      "reading": "ɕyan33",
+      "book_candidate": "ɕyãn33",
+      "source_char": "霜",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "霞": [
+    {
+      "reading": "ɕia13",
+      "book_candidate": "ɕiᴀ13",
+      "source_char": "霞",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "露": [
+    {
+      "reading": "ləu11",
+      "book_candidate": "ləu31",
+      "source_char": "露",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ləu55",
+      "book_candidate": "ləu45",
+      "source_char": "露",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "青": [
+    {
+      "reading": "tsʰin33",
+      "book_candidate": "tɕʰin33",
+      "source_char": "青",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "靠": [
+    {
+      "reading": "kʰau55",
+      "book_candidate": "kʰɑu45",
+      "source_char": "靠",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "鞭": [
+    {
+      "reading": "piẽ33",
+      "book_candidate": "piɪ̃33",
+      "source_char": "鞭",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "顶": [
+    {
+      "reading": "tin41",
+      "book_candidate": "tin42",
+      "source_char": "頂",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "顺": [
+    {
+      "reading": "ɕyn11",
+      "book_candidate": "ɕyn31",
+      "source_char": "順",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "ɕyn55",
+      "book_candidate": "ɕyn45",
+      "source_char": "順",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "须": [
+    {
+      "reading": "si33",
+      "book_candidate": "ɕi33",
+      "source_char": "須",
+      "tone_name": "陰平",
+      "mapped": true
+    },
+    {
+      "reading": "si33",
+      "book_candidate": "ɕi33",
+      "source_char": "鬚",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "颈": [
+    {
+      "reading": "tɕin41",
+      "book_candidate": "tɕin42",
+      "source_char": "頸",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "额": [
+    {
+      "reading": "ŋə24",
+      "book_candidate": "ŋɤ24",
+      "source_char": "額",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "颧": [
+    {
+      "reading": "tɕyẽ13",
+      "book_candidate": "tɕyẽ13",
+      "source_char": "顴",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "风": [
+    {
+      "reading": "xoŋ33",
+      "book_candidate": "xən33",
+      "source_char": "風",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "飘": [
+    {
+      "reading": "pʰiau33",
+      "book_candidate": "pʰiɑu33",
+      "source_char": "飄",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "飞": [
+    {
+      "reading": "fei33",
+      "book_candidate": "fei33",
+      "source_char": "飛",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "食": [
+    {
+      "reading": "ʂʅ24",
+      "book_candidate": "sɿ24",
+      "source_char": "食",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "饭": [
+    {
+      "reading": "fan11",
+      "book_candidate": "fãn31",
+      "source_char": "飯",
+      "tone_name": "陽去",
+      "mapped": true
+    },
+    {
+      "reading": "fan55",
+      "book_candidate": "fãn45",
+      "source_char": "飯",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "饰": [
+    {
+      "reading": "ʂʅ24",
+      "book_candidate": "sɿ24",
+      "source_char": "飾",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "饼": [
+    {
+      "reading": "pin41",
+      "book_candidate": "pin42",
+      "source_char": "餅",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "馋": [
+    {
+      "reading": "tsan13",
+      "book_candidate": "tsãn13",
+      "source_char": "饞",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "香": [
+    {
+      "reading": "ɕian33",
+      "book_candidate": "ɕiãn33",
+      "source_char": "香",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "马": [
+    {
+      "reading": "ma41",
+      "book_candidate": "mᴀ42",
+      "source_char": "馬",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "驰": [],
+  "驴": [
+    {
+      "reading": "li13",
+      "book_candidate": "li13",
+      "source_char": "驢",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "驼": [
+    {
+      "reading": "to13",
+      "book_candidate": "to13",
+      "source_char": "駝",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "驾": [
+    {
+      "reading": "ka55",
+      "book_candidate": "kᴀ45",
+      "source_char": "駕",
+      "tone_name": "陰去",
+      "mapped": true
+    },
+    {
+      "reading": "tɕia55",
+      "book_candidate": "tɕiᴀ45",
+      "source_char": "駕",
+      "tone_name": "陰去",
+      "mapped": true
+    }
+  ],
+  "骚": [
+    {
+      "reading": "sau33",
+      "book_candidate": "sɑu33",
+      "source_char": "騷",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "骤": [
+    {
+      "reading": "tsʰəu24",
+      "book_candidate": "tsʰəu24",
+      "source_char": "驟",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "骨": [
+    {
+      "reading": "ku24",
+      "book_candidate": "ku24",
+      "source_char": "骨",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "鬼": [
+    {
+      "reading": "kuei41",
+      "book_candidate": "kuei42",
+      "source_char": "鬼",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "魔": [
+    {
+      "reading": "mo13",
+      "book_candidate": "mo13",
+      "source_char": "魔",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "鱼": [
+    {
+      "reading": "y13",
+      "book_candidate": "y13",
+      "source_char": "魚",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "鲢": [
+    {
+      "reading": "liẽ13",
+      "book_candidate": "liɪ̃13",
+      "source_char": "鰱",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "鲤": [
+    {
+      "reading": "li41",
+      "book_candidate": "li42",
+      "source_char": "鯉",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "鲨": [],
+  "鲫": [
+    {
+      "reading": "tsi24",
+      "book_candidate": "tɕi24",
+      "source_char": "鯽",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "鳅": [
+    {
+      "reading": "tsʰiəu33",
+      "book_candidate": "tɕʰiəu33",
+      "source_char": "鰍",
+      "tone_name": "陰平",
+      "mapped": true
+    }
+  ],
+  "鳗": [],
+  "鳝": [],
+  "鸟": [
+    {
+      "reading": "tiau41",
+      "book_candidate": "tiɑu42",
+      "source_char": "鳥",
+      "tone_name": "上聲",
+      "mapped": true
+    },
+    {
+      "reading": "ȵiau41",
+      "book_candidate": "ȵiɑu42",
+      "source_char": "鳥",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "鸠": [
+    {
+      "reading": "tɕiəu33",
+      "book_candidate": "tɕiəu33",
+      "source_char": "鳩",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "鸡": [
+    {
+      "reading": "tɕi33",
+      "book_candidate": "tɕi33",
+      "source_char": "雞",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "鸭": [
+    {
+      "reading": "ŋa24",
+      "book_candidate": "ŋᴀ24",
+      "source_char": "鴨",
+      "tone_name": "入聲",
+      "mapped": true
+    },
+    {
+      "reading": "ia24",
+      "book_candidate": "iᴀ24",
+      "source_char": "鴨",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "鸽": [
+    {
+      "reading": "ko24",
+      "book_candidate": "ko24",
+      "source_char": "鴿",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "鸿": [
+    {
+      "reading": "xoŋ13",
+      "book_candidate": "xən13",
+      "source_char": "鴻",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "鹅": [
+    {
+      "reading": "o13",
+      "book_candidate": "o13",
+      "source_char": "鵝",
+      "tone_name": "陽平",
+      "mapped": false
+    }
+  ],
+  "鹊": [
+    {
+      "reading": "tsʰio24",
+      "book_candidate": "tɕʰio24",
+      "source_char": "鵲",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "鹭": [
+    {
+      "reading": "ləu11",
+      "book_candidate": "ləu31",
+      "source_char": "鷺",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "鹰": [
+    {
+      "reading": "in33",
+      "book_candidate": "in33",
+      "source_char": "鷹",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ],
+  "鹿": [
+    {
+      "reading": "ləu24",
+      "book_candidate": "ləu24",
+      "source_char": "鹿",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "麻": [
+    {
+      "reading": "ma13",
+      "book_candidate": "mᴀ13",
+      "source_char": "麻",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "黄": [
+    {
+      "reading": "uan13",
+      "book_candidate": "uãn13",
+      "source_char": "黄",
+      "tone_name": "陽平",
+      "mapped": true
+    },
+    {
+      "reading": "fan13",
+      "book_candidate": "fãn13",
+      "source_char": "黄",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "黏": [
+    {
+      "reading": "ȵia11",
+      "book_candidate": "ȵiᴀ31",
+      "source_char": "黏",
+      "tone_name": "陽去",
+      "mapped": true
+    }
+  ],
+  "黑": [
+    {
+      "reading": "xə24",
+      "book_candidate": "xɤ24",
+      "source_char": "黑",
+      "tone_name": "入聲",
+      "mapped": true
+    }
+  ],
+  "鼠": [
+    {
+      "reading": "ɕy41",
+      "book_candidate": "ɕy42",
+      "source_char": "鼠",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "鼻": [
+    {
+      "reading": "pi24",
+      "book_candidate": "pi24",
+      "source_char": "鼻",
+      "tone_name": "入聲",
+      "mapped": false
+    }
+  ],
+  "齿": [
+    {
+      "reading": "tʂʰʅ41",
+      "book_candidate": "tsʰʅ42",
+      "source_char": "齒",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "龈": [
+    {
+      "reading": "kʰən41",
+      "book_candidate": "kʰən42",
+      "source_char": "齦",
+      "tone_name": "上聲",
+      "mapped": true
+    }
+  ],
+  "龙": [
+    {
+      "reading": "loŋ13",
+      "book_candidate": "ləŋ13",
+      "source_char": "龍",
+      "tone_name": "陽平",
+      "mapped": true
+    }
+  ],
+  "龟": [
+    {
+      "reading": "kuei33",
+      "book_candidate": "kuei33",
+      "source_char": "龜",
+      "tone_name": "陰平",
+      "mapped": false
+    }
+  ]
+}
